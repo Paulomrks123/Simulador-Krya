@@ -273,6 +273,10 @@
   --intro-border: oklch(0.8 0.086 83 / 0.19);
   --intro-on-gold: oklch(0.22 0.023 79);
   --intro-shadow: oklch(0.06 0.005 110 / 0.5);
+  --intro-metal-light: oklch(0.55 0.065 255);
+  --intro-metal-mid: oklch(0.36 0.075 255);
+  --intro-metal-dark: oklch(0.25 0.06 255);
+  --intro-metal-edge: oklch(0.18 0.04 255);
 }
 @theme inline {
   --color-intro-background: var(--intro-background);
@@ -574,7 +578,7 @@
   padding: 0 13px;
   background: var(--intro-input);
   color: var(--intro-foreground);
-  font-size: 12px;
+  font-size: 16px;
   transition:
     border-color 180ms,
     box-shadow 180ms;
@@ -608,15 +612,18 @@
 .intro-primary,
 .intro-secondary {
   width: 100%;
-  min-height: 50px;
+  min-width: 0;
+  min-height: 54px;
   border-radius: 11px;
-  display: flex;
+  display: grid;
+  grid-template-columns: 20px minmax(0, 1fr) 20px;
   align-items: center;
-  justify-content: center;
-  gap: 12px;
-  font-size: 13px;
+  gap: 8px;
+  font-size: 14px;
   font-weight: 600;
-  padding: 12px;
+  line-height: 1.4;
+  padding: 14px 12px;
+  touch-action: manipulation;
   cursor: pointer;
   transition:
     transform 180ms,
@@ -625,20 +632,30 @@
 }
 .intro-primary {
   margin-top: 24px;
-  color: var(--intro-on-gold);
+  color: var(--intro-foreground);
+  border: 1px solid var(--intro-metal-light);
   background: linear-gradient(
-    115deg,
-    var(--intro-gold-light),
-    var(--intro-gold),
-    var(--intro-gold-deep)
+    175deg,
+    var(--intro-metal-light) 0%,
+    var(--intro-metal-mid) 43%,
+    var(--intro-metal-dark) 48%,
+    var(--intro-metal-mid) 100%
   );
   box-shadow:
-    inset 0 1px 0 color-mix(in oklch, var(--intro-gold-light) 60%, transparent),
-    0 8px 25px color-mix(in oklch, var(--intro-gold) 10%, transparent);
+    inset 0 1px 0 color-mix(in oklch, var(--intro-foreground) 35%, transparent),
+    inset 0 -2px 0 var(--intro-metal-dark),
+    0 5px 0 var(--intro-metal-edge),
+    0 10px 22px var(--intro-shadow);
 }
-.intro-primary:hover {
-  transform: translateY(-2px);
-  box-shadow: 0 8px 28px color-mix(in oklch, var(--intro-gold) 20%, transparent);
+.intro-primary::before {
+  content: "";
+}
+.intro-primary > span,
+.intro-secondary > span {
+  min-width: 0;
+  text-align: center;
+  overflow-wrap: anywhere;
+  text-wrap: balance;
 }
 .intro-primary svg,
 .intro-secondary svg {
@@ -677,17 +694,31 @@
   background: var(--intro-border);
 }
 .intro-secondary {
-  background: transparent;
-  border: 1px solid var(--intro-border);
-  color: var(--intro-foreground);
-  font-size: 12px;
+  background: linear-gradient(
+    175deg,
+    var(--intro-gold-light) 0%,
+    var(--intro-gold) 43%,
+    var(--intro-gold-deep) 48%,
+    var(--intro-gold) 100%
+  );
+  border: 1px solid var(--intro-gold-light);
+  color: var(--intro-on-gold);
+  box-shadow:
+    inset 0 1px 0 var(--intro-gold-light),
+    inset 0 -2px 0 var(--intro-gold-deep),
+    0 5px 0 color-mix(in oklch, var(--intro-gold-deep) 55%, var(--intro-background)),
+    0 10px 22px var(--intro-shadow);
 }
-.intro-secondary > span {
-  flex: 1;
-  text-align: center;
+@media (hover: hover) {
+  .intro-primary:hover,
+  .intro-secondary:hover {
+    transform: translateY(-1px);
+    border-color: var(--intro-foreground);
+  }
 }
-.intro-secondary:hover {
-  border-color: var(--intro-gold);
+.intro-primary:active,
+.intro-secondary:active {
+  transform: translateY(3px);
 }
 .intro-contact-note {
   color: var(--intro-muted);
@@ -951,16 +982,18 @@
 
 /* The streamlined home keeps the title and store configurator together. */
 .intro-page-compact .intro-shell {
-  width: min(420px, calc(100% - 40px));
+  width: min(440px, 100%);
+  padding-inline: clamp(12px, 4vw, 20px);
 }
 .intro-page-compact .intro-main {
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  gap: 28px;
+  gap: clamp(20px, 4vw, 28px);
   min-height: 100svh;
-  padding: 36px 0;
+  padding-top: max(24px, env(safe-area-inset-top));
+  padding-bottom: max(28px, env(safe-area-inset-bottom));
 }
 .intro-card-title {
   width: 100%;
@@ -995,6 +1028,25 @@
 }
 .intro-page-compact .intro-config {
   width: 100%;
+  padding: clamp(16px, 5vw, 30px);
+}
+.intro-page-compact .intro-form label {
+  font-size: 12px;
+  line-height: 1.5;
+}
+.intro-page-compact .intro-form-assurance,
+.intro-page-compact .intro-contact-note {
+  font-size: 10px;
+  overflow-wrap: anywhere;
+}
+.intro-page-compact .intro-primary,
+.intro-page-compact .intro-secondary {
+  font-size: 14px;
+  gap: 8px;
+}
+.intro-page-compact .intro-config-kicker {
+  flex-wrap: wrap;
+  gap: 8px;
 }
 .intro-page-compact .intro-light {
   animation: none;
@@ -1004,9 +1056,14 @@
   .intro-card-title-color {
     animation: none;
   }
+  .intro-primary:active,
+  .intro-secondary:active,
+  .intro-secondary:hover {
+    transform: none;
+  }
 }
-@media (max-width: 330px) {
-  .intro-page-compact .intro-shell {
-    width: calc(100% - 28px);
+@media (max-height: 700px) {
+  .intro-page-compact .intro-main {
+    justify-content: flex-start;
   }
 }

@@ -37,3 +37,4 @@ use the editor.
 - Preserve the source's explicit simulation checkout and user-initiated WhatsApp handoff; never claim payment or delivery confirmation.
 
 - Scope landing colors and cinematic CSS to `intro-*` semantic tokens and selectors so redesigns cannot alter simulator themes; honor reduced motion and keep decorative title animation under five seconds without looping, avoiding a pause control.
+- Keep landing action labels in a flexible center column with equal fixed icon columns, fluid card spacing and natural vertical scrolling so narrow screens retain full labels and touch targets.

@@ -94,7 +94,7 @@ export default function LandingConfigurator({
               </button>
               <p className="intro-form-assurance">
                 <Check size={12} aria-hidden="true" />
-                Grátis para experimentar · Sem cadastro
+                <span>Grátis para experimentar · Sem cadastro</span>
               </p>
               <div className="intro-form-divider">
                 <span>Prefere uma mãozinha?</span>
