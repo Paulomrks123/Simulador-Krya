@@ -1,11 +1,13 @@
 {
-  "status": "aguardando autorização de quantidade, custo e momento",
+  "status": "17 capas geradas, aplicadas e verificadas; imagens individuais não geradas",
   "catalogs": [
     {
       "niche": "Hamburgueria",
       "cover": {
         "aspectRatio": "16:9",
-        "prompt": "Fotografia gastronômica hiperrealista de estúdio, textura natural e ingredientes reconhecíveis, iluminação lateral suave, composição editorial premium. Produto centralizado com margem para recortes, sem pessoas, texto sobreposto, logotipos inventados ou marca-dágua. Não adicionar ingredientes que não constam na descrição. Capa exclusiva para o nicho Hamburgueria. Chapa quente, pão selado na manteiga e receitas clássicas feitas na hora. Composição com os produtos principais reais deste catálogo: X-Salada Clássico da Chapa: Brioche selado, hambúrguer artesanal 150g, queijo prato derretido, alface americana, tomate e maionese verde.; Smash Simples Cheddar: Disco smash 90g prensado na chapa com crosta caramelizada, queijo cheddar e picles artesanal.; X-Bacon Crocante Tradicional: Carne 150g suculenta, fatias generosas de bacon dourado, queijo prato e maionese defumada.; X-Tudo Especial da Casa: Pão com gergelim, hambúrguer 160g, mussarela, presunto, bacon, ovo frito, alface e tomate.."
+        "prompt": "Fotografia gastronômica hiperrealista de estúdio, textura natural e ingredientes reconhecíveis, iluminação lateral suave, composição editorial premium. Produto centralizado com margem para recortes, sem pessoas, texto sobreposto, logotipos inventados ou marca-dágua. Não adicionar ingredientes que não constam na descrição. Capa exclusiva para o nicho Hamburgueria. Chapa quente, pão selado na manteiga e receitas clássicas feitas na hora. Composição com os produtos principais reais deste catálogo: X-Salada Clássico da Chapa: Brioche selado, hambúrguer artesanal 150g, queijo prato derretido, alface americana, tomate e maionese verde.; Smash Simples Cheddar: Disco smash 90g prensado na chapa com crosta caramelizada, queijo cheddar e picles artesanal.; X-Bacon Crocante Tradicional: Carne 150g suculenta, fatias generosas de bacon dourado, queijo prato e maionese defumada.; X-Tudo Especial da Casa: Pão com gergelim, hambúrguer 160g, mussarela, presunto, bacon, ovo frito, alface e tomate..",
+        "assetPointer": "src/assets/menu/covers/hamburgueria.webp.asset.json",
+        "status": "gerada e aplicada"
       },
       "products": [
         {
@@ -158,7 +160,9 @@
       "niche": "Pizzaria",
       "cover": {
         "aspectRatio": "16:9",
-        "prompt": "Fotografia gastronômica hiperrealista de estúdio, textura natural e ingredientes reconhecíveis, iluminação lateral suave, composição editorial premium. Produto centralizado com margem para recortes, sem pessoas, texto sobreposto, logotipos inventados ou marca-dágua. Não adicionar ingredientes que não constam na descrição. Capa exclusiva para o nicho Pizzaria. Fermentação natural de 48 horas e forno à lenha em alta temperatura. Composição com os produtos principais reais deste catálogo: Margherita Napoletana DOP: Molho de tomate San Marzano, mozzarella fior di latte, manjericão fresco e azeite extravirgem.; Calabresa Artesanal com Cebola Roxa: Calabresa defumada fatiada fina, cebola roxa marinada, orégano e azeitonas pretas.; Mussarela Clássica ao Forno: Camada generosa de mozzarella derretida sobre molho de tomate pelati e orégano chileno.; Portuguesa Completa Tradicional: Presunto magro, mussarela, ovo cozido, cebola, pimentão colorido e azeitonas.."
+        "prompt": "Fotografia gastronômica hiperrealista de estúdio, textura natural e ingredientes reconhecíveis, iluminação lateral suave, composição editorial premium. Produto centralizado com margem para recortes, sem pessoas, texto sobreposto, logotipos inventados ou marca-dágua. Não adicionar ingredientes que não constam na descrição. Capa exclusiva para o nicho Pizzaria. Fermentação natural de 48 horas e forno à lenha em alta temperatura. Composição com os produtos principais reais deste catálogo: Margherita Napoletana DOP: Molho de tomate San Marzano, mozzarella fior di latte, manjericão fresco e azeite extravirgem.; Calabresa Artesanal com Cebola Roxa: Calabresa defumada fatiada fina, cebola roxa marinada, orégano e azeitonas pretas.; Mussarela Clássica ao Forno: Camada generosa de mozzarella derretida sobre molho de tomate pelati e orégano chileno.; Portuguesa Completa Tradicional: Presunto magro, mussarela, ovo cozido, cebola, pimentão colorido e azeitonas..",
+        "assetPointer": "src/assets/menu/covers/pizzaria.webp.asset.json",
+        "status": "gerada e aplicada"
       },
       "products": [
         {
@@ -311,7 +315,9 @@
       "niche": "Açaíteria & Sorveteria",
       "cover": {
         "aspectRatio": "16:9",
-        "prompt": "Fotografia gastronômica hiperrealista de estúdio, textura natural e ingredientes reconhecíveis, iluminação lateral suave, composição editorial premium. Produto centralizado com margem para recortes, sem pessoas, texto sobreposto, logotipos inventados ou marca-dágua. Não adicionar ingredientes que não constam na descrição. Capa exclusiva para o nicho Açaíteria & Sorveteria. Açaí puro batido na hora com frutas frescas selecionadas e sorvetes cremosos. Composição com os produtos principais reais deste catálogo: Bowl Tropical 500ml: Açaí puro com morango fresco, banana fatiada, granola artesanal crocante e mel.; Copo Clássico 400ml: Açaí cremoso de alta pureza com até 3 acompanhamentos tradicionais inclusos.; Bowl Proteico 500ml com Whey: Açaí zero açúcar batido com banana, pasta de amendoim integral e chia.; Barca de Açaí 1 Litro Compartilhável: 1 litro de açaí puro acompanhado de 5 frutas frescas, paçoca, Ninho e calda à escolha.."
+        "prompt": "Fotografia gastronômica hiperrealista de estúdio, textura natural e ingredientes reconhecíveis, iluminação lateral suave, composição editorial premium. Produto centralizado com margem para recortes, sem pessoas, texto sobreposto, logotipos inventados ou marca-dágua. Não adicionar ingredientes que não constam na descrição. Capa exclusiva para o nicho Açaíteria & Sorveteria. Açaí puro batido na hora com frutas frescas selecionadas e sorvetes cremosos. Composição com os produtos principais reais deste catálogo: Bowl Tropical 500ml: Açaí puro com morango fresco, banana fatiada, granola artesanal crocante e mel.; Copo Clássico 400ml: Açaí cremoso de alta pureza com até 3 acompanhamentos tradicionais inclusos.; Bowl Proteico 500ml com Whey: Açaí zero açúcar batido com banana, pasta de amendoim integral e chia.; Barca de Açaí 1 Litro Compartilhável: 1 litro de açaí puro acompanhado de 5 frutas frescas, paçoca, Ninho e calda à escolha..",
+        "assetPointer": "src/assets/menu/covers/acai.webp.asset.json",
+        "status": "gerada e aplicada"
       },
       "products": [
         {
@@ -464,7 +470,9 @@
       "niche": "Sorveteria",
       "cover": {
         "aspectRatio": "16:9",
-        "prompt": "Fotografia gastronômica hiperrealista de estúdio, textura natural e ingredientes reconhecíveis, iluminação lateral suave, composição editorial premium. Produto centralizado com margem para recortes, sem pessoas, texto sobreposto, logotipos inventados ou marca-dágua. Não adicionar ingredientes que não constam na descrição. Capa exclusiva para o nicho Sorveteria. Gelatos artesanais batidos diariamente com frutas frescas, pistache e chocolate belga. Composição com os produtos principais reais deste catálogo: Cestinha Waffle 2 Bolas Clássicas: Escolha 2 sabores tradicionais em cestinha artesanal crocante feita na hora.; Cascão Crocante 3 Bolas: Cone artesanal banhado na ponta com chocolate e três bolas generosas.; Copo Gelato 1 Sabor Premium: Porção individual de gelato cremoso (pistache, baunilha fava ou morango).; Picolé Artesanal Recheado (Unidade): Picolé cremoso com casquinha de chocolate ao leite e recheio de leite condensado.."
+        "prompt": "Fotografia gastronômica hiperrealista de estúdio, textura natural e ingredientes reconhecíveis, iluminação lateral suave, composição editorial premium. Produto centralizado com margem para recortes, sem pessoas, texto sobreposto, logotipos inventados ou marca-dágua. Não adicionar ingredientes que não constam na descrição. Capa exclusiva para o nicho Sorveteria. Gelatos artesanais batidos diariamente com frutas frescas, pistache e chocolate belga. Composição com os produtos principais reais deste catálogo: Cestinha Waffle 2 Bolas Clássicas: Escolha 2 sabores tradicionais em cestinha artesanal crocante feita na hora.; Cascão Crocante 3 Bolas: Cone artesanal banhado na ponta com chocolate e três bolas generosas.; Copo Gelato 1 Sabor Premium: Porção individual de gelato cremoso (pistache, baunilha fava ou morango).; Picolé Artesanal Recheado (Unidade): Picolé cremoso com casquinha de chocolate ao leite e recheio de leite condensado..",
+        "assetPointer": "src/assets/menu/covers/sorveteria.webp.asset.json",
+        "status": "gerada e aplicada"
       },
       "products": [
         {
@@ -617,7 +625,9 @@
       "niche": "Hot Dog",
       "cover": {
         "aspectRatio": "16:9",
-        "prompt": "Fotografia gastronômica hiperrealista de estúdio, textura natural e ingredientes reconhecíveis, iluminação lateral suave, composição editorial premium. Produto centralizado com margem para recortes, sem pessoas, texto sobreposto, logotipos inventados ou marca-dágua. Não adicionar ingredientes que não constam na descrição. Capa exclusiva para o nicho Hot Dog. Pão macio selado na chapa, salsicha artesanal suculenta e molhos preparados todo dia. Composição com os produtos principais reais deste catálogo: Hot Dog Clássico Americano: Pão brioche selado, salsicha frankfurter grelhada, mostarda amarela, ketchup e cebola crispy.; Hot Dog Brasileiro Tradicional: Molho de tomate temperado, milho verde, ervilha, purê cremoso, batata palha e queijo ralado.; Dog Simples de Frango com Catupiry: Pão macio, salsicha especial, frango desfiado temperado, catupiry e batata palha.; Hot Dog Duplo Clássico: Duas salsichas na chapa, queijo prato derretido, maionese verde e batata palha.."
+        "prompt": "Fotografia gastronômica hiperrealista de estúdio, textura natural e ingredientes reconhecíveis, iluminação lateral suave, composição editorial premium. Produto centralizado com margem para recortes, sem pessoas, texto sobreposto, logotipos inventados ou marca-dágua. Não adicionar ingredientes que não constam na descrição. Capa exclusiva para o nicho Hot Dog. Pão macio selado na chapa, salsicha artesanal suculenta e molhos preparados todo dia. Composição com os produtos principais reais deste catálogo: Hot Dog Clássico Americano: Pão brioche selado, salsicha frankfurter grelhada, mostarda amarela, ketchup e cebola crispy.; Hot Dog Brasileiro Tradicional: Molho de tomate temperado, milho verde, ervilha, purê cremoso, batata palha e queijo ralado.; Dog Simples de Frango com Catupiry: Pão macio, salsicha especial, frango desfiado temperado, catupiry e batata palha.; Hot Dog Duplo Clássico: Duas salsichas na chapa, queijo prato derretido, maionese verde e batata palha..",
+        "assetPointer": "src/assets/menu/covers/hotdog.webp.asset.json",
+        "status": "gerada e aplicada"
       },
       "products": [
         {
@@ -770,7 +780,9 @@
       "niche": "Distribuidora de Bebidas",
       "cover": {
         "aspectRatio": "16:9",
-        "prompt": "Fotografia gastronômica hiperrealista de estúdio, textura natural e ingredientes reconhecíveis, iluminação lateral suave, composição editorial premium. Produto centralizado com margem para recortes, sem pessoas, texto sobreposto, logotipos inventados ou marca-dágua. Não adicionar ingredientes que não constam na descrição. Capa exclusiva para o nicho Distribuidora de Bebidas. Bebidas trincando de geladas, cervejas, destilados e conveniência entregues rápido. Composição com os produtos principais reais deste catálogo: Coca-Cola / Guaraná 2 Litros Gelado: Garrafa PET 2L mantida em câmara fria a 2°C.; Pack 6 Refrigerantes Lata 350ml: Seis latas variadas bem geladas prontas para servir.; Energético 473ml Lata Gelado: Lata grande super gelada ideal para combos e eventos.; Fardo Água Mineral 12x500ml: Fardo lacrado sem gás ou com gás (entregue gelado ou natural).."
+        "prompt": "Fotografia gastronômica hiperrealista de estúdio, textura natural e ingredientes reconhecíveis, iluminação lateral suave, composição editorial premium. Produto centralizado com margem para recortes, sem pessoas, texto sobreposto, logotipos inventados ou marca-dágua. Não adicionar ingredientes que não constam na descrição. Capa exclusiva para o nicho Distribuidora de Bebidas. Bebidas trincando de geladas, cervejas, destilados e conveniência entregues rápido. Composição com os produtos principais reais deste catálogo: Coca-Cola / Guaraná 2 Litros Gelado: Garrafa PET 2L mantida em câmara fria a 2°C.; Pack 6 Refrigerantes Lata 350ml: Seis latas variadas bem geladas prontas para servir.; Energético 473ml Lata Gelado: Lata grande super gelada ideal para combos e eventos.; Fardo Água Mineral 12x500ml: Fardo lacrado sem gás ou com gás (entregue gelado ou natural)..",
+        "assetPointer": "src/assets/menu/covers/distribuidora.webp.asset.json",
+        "status": "gerada e aplicada"
       },
       "products": [
         {
@@ -923,7 +935,9 @@
       "niche": "Restaurante & Marmitaria",
       "cover": {
         "aspectRatio": "16:9",
-        "prompt": "Fotografia gastronômica hiperrealista de estúdio, textura natural e ingredientes reconhecíveis, iluminação lateral suave, composição editorial premium. Produto centralizado com margem para recortes, sem pessoas, texto sobreposto, logotipos inventados ou marca-dágua. Não adicionar ingredientes que não constam na descrição. Capa exclusiva para o nicho Restaurante & Marmitaria. Cozinha brasileira contemporânea feita no dia com ingredientes frescos. Composição com os produtos principais reais deste catálogo: Marmita Executiva Filé Grelhado (G): Arroz soltinho, feijão temperado na hora, filé de frango ou bovino, fritas e salada fresca.; Strogonoff de Filé Mignon com Batata Palha: Cubos macios de filé em molho cremoso, arroz branco e batata palha crocante.; Parmegiana de Carne com Purê & Arroz: Bife empanado crocante, molho de tomate caseiro e mussarela gratinada.; Marmita Fit Low Carb Salmão & Legumes: Posta grelhada acompanhada de legumes salteados na manteiga de ervas e mix de folhas.."
+        "prompt": "Fotografia gastronômica hiperrealista de estúdio, textura natural e ingredientes reconhecíveis, iluminação lateral suave, composição editorial premium. Produto centralizado com margem para recortes, sem pessoas, texto sobreposto, logotipos inventados ou marca-dágua. Não adicionar ingredientes que não constam na descrição. Capa exclusiva para o nicho Restaurante & Marmitaria. Cozinha brasileira contemporânea feita no dia com ingredientes frescos. Composição com os produtos principais reais deste catálogo: Marmita Executiva Filé Grelhado (G): Arroz soltinho, feijão temperado na hora, filé de frango ou bovino, fritas e salada fresca.; Strogonoff de Filé Mignon com Batata Palha: Cubos macios de filé em molho cremoso, arroz branco e batata palha crocante.; Parmegiana de Carne com Purê & Arroz: Bife empanado crocante, molho de tomate caseiro e mussarela gratinada.; Marmita Fit Low Carb Salmão & Legumes: Posta grelhada acompanhada de legumes salteados na manteiga de ervas e mix de folhas..",
+        "assetPointer": "src/assets/menu/covers/restaurante.webp.asset.json",
+        "status": "gerada e aplicada"
       },
       "products": [
         {
@@ -1076,7 +1090,9 @@
       "niche": "Lanchonete & Pastelaria",
       "cover": {
         "aspectRatio": "16:9",
-        "prompt": "Fotografia gastronômica hiperrealista de estúdio, textura natural e ingredientes reconhecíveis, iluminação lateral suave, composição editorial premium. Produto centralizado com margem para recortes, sem pessoas, texto sobreposto, logotipos inventados ou marca-dágua. Não adicionar ingredientes que não constam na descrição. Capa exclusiva para o nicho Lanchonete & Pastelaria. Pastéis sequinhos fritos na hora, salgados dourados e lanches tradicionais. Composição com os produtos principais reais deste catálogo: Pastel Carne Seca com Catupiry: Massa sequinha de 22cm recheada com carne seca desfiada e catupiry original.; Pastel Especial de Pizza com Orégano: Mussarela derretida, presunto fatiado, tomate em cubos e orégano.; Pastel Queijo Minas & Bacon Crocante: Queijo fresco derretido combinado com cubos crocantes de bacon dourado.; Trio de Pastéis Clássicos + Molho Verde: Três pastéis médios (carne moída, queijo e frango) com molho artesanal.."
+        "prompt": "Fotografia gastronômica hiperrealista de estúdio, textura natural e ingredientes reconhecíveis, iluminação lateral suave, composição editorial premium. Produto centralizado com margem para recortes, sem pessoas, texto sobreposto, logotipos inventados ou marca-dágua. Não adicionar ingredientes que não constam na descrição. Capa exclusiva para o nicho Lanchonete & Pastelaria. Pastéis sequinhos fritos na hora, salgados dourados e lanches tradicionais. Composição com os produtos principais reais deste catálogo: Pastel Carne Seca com Catupiry: Massa sequinha de 22cm recheada com carne seca desfiada e catupiry original.; Pastel Especial de Pizza com Orégano: Mussarela derretida, presunto fatiado, tomate em cubos e orégano.; Pastel Queijo Minas & Bacon Crocante: Queijo fresco derretido combinado com cubos crocantes de bacon dourado.; Trio de Pastéis Clássicos + Molho Verde: Três pastéis médios (carne moída, queijo e frango) com molho artesanal..",
+        "assetPointer": "src/assets/menu/covers/pastelaria.webp.asset.json",
+        "status": "gerada e aplicada"
       },
       "products": [
         {
@@ -1229,7 +1245,9 @@
       "niche": "Sushi & Japonesa",
       "cover": {
         "aspectRatio": "16:9",
-        "prompt": "Fotografia gastronômica hiperrealista de estúdio, textura natural e ingredientes reconhecíveis, iluminação lateral suave, composição editorial premium. Produto centralizado com margem para recortes, sem pessoas, texto sobreposto, logotipos inventados ou marca-dágua. Não adicionar ingredientes que não constam na descrição. Capa exclusiva para o nicho Sushi & Japonesa. Peixes frescos selecionados diariamente e preparo tradicional na hora. Composição com os produtos principais reais deste catálogo: Combinado Salmão Premium (18 peças): 6 sashimis de salmão fresco, 8 uramakis salmão com abacate e 4 niguiris maçaricados.; Combinado Casal Completo (32 peças): Sashimis de salmão e atum, niguiris variados, uramakis filadélfia e hot rolls.; Combinado Clássico Individual (14 peças): 4 sashimis de salmão, 4 uramakis filadélfia, 4 hossomakis e 2 niguiris.; Barca Sushi Especial da Casa (40 peças): Seleção completa do sushiman com cortes nobres, ovas e molho ponzu.."
+        "prompt": "Fotografia gastronômica hiperrealista de estúdio, textura natural e ingredientes reconhecíveis, iluminação lateral suave, composição editorial premium. Produto centralizado com margem para recortes, sem pessoas, texto sobreposto, logotipos inventados ou marca-dágua. Não adicionar ingredientes que não constam na descrição. Capa exclusiva para o nicho Sushi & Japonesa. Peixes frescos selecionados diariamente e preparo tradicional na hora. Composição com os produtos principais reais deste catálogo: Combinado Salmão Premium (18 peças): 6 sashimis de salmão fresco, 8 uramakis salmão com abacate e 4 niguiris maçaricados.; Combinado Casal Completo (32 peças): Sashimis de salmão e atum, niguiris variados, uramakis filadélfia e hot rolls.; Combinado Clássico Individual (14 peças): 4 sashimis de salmão, 4 uramakis filadélfia, 4 hossomakis e 2 niguiris.; Barca Sushi Especial da Casa (40 peças): Seleção completa do sushiman com cortes nobres, ovas e molho ponzu..",
+        "assetPointer": "src/assets/menu/covers/sushi.webp.asset.json",
+        "status": "gerada e aplicada"
       },
       "products": [
         {
@@ -1382,7 +1400,9 @@
       "niche": "Doceria & Confeitaria",
       "cover": {
         "aspectRatio": "16:9",
-        "prompt": "Fotografia gastronômica hiperrealista de estúdio, textura natural e ingredientes reconhecíveis, iluminação lateral suave, composição editorial premium. Produto centralizado com margem para recortes, sem pessoas, texto sobreposto, logotipos inventados ou marca-dágua. Não adicionar ingredientes que não constam na descrição. Capa exclusiva para o nicho Doceria & Confeitaria. Bolos recheados, brigadeiros gourmet e sobremesas autorais preparadas no dia. Composição com os produtos principais reais deste catálogo: Fatia Bolo Red Velvet Ninho & Morango: Massa aveludada de cacau suave com duplo recheio de Ninho e geleia de morango.; Fatia Bolo Chocolatudo 3 Camadas: Pão de ló de cacau 100% com brigadeiro cremoso belga e ganache.; Torta Banoffee Artesanal na Fatia: Base crocante de biscoito, doce de leite cozido, banana fresca e chantilly.; Bolo no Pote Prestígio Cremoso (280g): Bolo molhadinho de chocolate com cocada cremosa e ganache.."
+        "prompt": "Fotografia gastronômica hiperrealista de estúdio, textura natural e ingredientes reconhecíveis, iluminação lateral suave, composição editorial premium. Produto centralizado com margem para recortes, sem pessoas, texto sobreposto, logotipos inventados ou marca-dágua. Não adicionar ingredientes que não constam na descrição. Capa exclusiva para o nicho Doceria & Confeitaria. Bolos recheados, brigadeiros gourmet e sobremesas autorais preparadas no dia. Composição com os produtos principais reais deste catálogo: Fatia Bolo Red Velvet Ninho & Morango: Massa aveludada de cacau suave com duplo recheio de Ninho e geleia de morango.; Fatia Bolo Chocolatudo 3 Camadas: Pão de ló de cacau 100% com brigadeiro cremoso belga e ganache.; Torta Banoffee Artesanal na Fatia: Base crocante de biscoito, doce de leite cozido, banana fresca e chantilly.; Bolo no Pote Prestígio Cremoso (280g): Bolo molhadinho de chocolate com cocada cremosa e ganache..",
+        "assetPointer": "src/assets/menu/covers/doceria.webp.asset.json",
+        "status": "gerada e aplicada"
       },
       "products": [
         {
@@ -1535,7 +1555,9 @@
       "niche": "Padaria & Cafeteria",
       "cover": {
         "aspectRatio": "16:9",
-        "prompt": "Fotografia gastronômica hiperrealista de estúdio, textura natural e ingredientes reconhecíveis, iluminação lateral suave, composição editorial premium. Produto centralizado com margem para recortes, sem pessoas, texto sobreposto, logotipos inventados ou marca-dágua. Não adicionar ingredientes que não constam na descrição. Capa exclusiva para o nicho Padaria & Cafeteria. Grãos especiais torrados semanalmente e folhados franceses de manteiga. Composição com os produtos principais reais deste catálogo: Croissant Francês de Manteiga: Folhado leve com 27 camadas douradas e crocantes assado na hora.; Pão de Queijo da Canastra (6 unidades): Receita mineira quentinha feita com queijo curado da Serra da Canastra.; Sourdough Rústico Integral (500g): Pão de fermentação natural com casca crocante e miolo alveolado.; Pain au Chocolat com Recheio Belga: Massa folhada francesa recheada com duas barras de chocolate meio amargo.."
+        "prompt": "Fotografia gastronômica hiperrealista de estúdio, textura natural e ingredientes reconhecíveis, iluminação lateral suave, composição editorial premium. Produto centralizado com margem para recortes, sem pessoas, texto sobreposto, logotipos inventados ou marca-dágua. Não adicionar ingredientes que não constam na descrição. Capa exclusiva para o nicho Padaria & Cafeteria. Grãos especiais torrados semanalmente e folhados franceses de manteiga. Composição com os produtos principais reais deste catálogo: Croissant Francês de Manteiga: Folhado leve com 27 camadas douradas e crocantes assado na hora.; Pão de Queijo da Canastra (6 unidades): Receita mineira quentinha feita com queijo curado da Serra da Canastra.; Sourdough Rústico Integral (500g): Pão de fermentação natural com casca crocante e miolo alveolado.; Pain au Chocolat com Recheio Belga: Massa folhada francesa recheada com duas barras de chocolate meio amargo..",
+        "assetPointer": "src/assets/menu/covers/cafeteria.webp.asset.json",
+        "status": "gerada e aplicada"
       },
       "products": [
         {
@@ -1688,7 +1710,9 @@
       "niche": "Churrascaria & Espetinhos",
       "cover": {
         "aspectRatio": "16:9",
-        "prompt": "Fotografia gastronômica hiperrealista de estúdio, textura natural e ingredientes reconhecíveis, iluminação lateral suave, composição editorial premium. Produto centralizado com margem para recortes, sem pessoas, texto sobreposto, logotipos inventados ou marca-dágua. Não adicionar ingredientes que não constam na descrição. Capa exclusiva para o nicho Churrascaria & Espetinhos. Brasa forte de carvão vegetal, cortes suculentos e acompanhamentos clássicos. Composição com os produtos principais reais deste catálogo: Espetinho de Picanha Argentina: Cubos altos de picanha temperados com sal de parrilla, servidos no ponto.; Espetinho de Alcatra com Bacon: Carne macia envolta em bacon defumado grelhada na brasa.; Espetinho de Kafta Temperada com Hortelã: Carne bovina moída com especiarias árabes assada no carvão.; Espetinho Queijo Coalho com Melado: Queijo coalho dourado na brasa acompanhado de melado de cana.."
+        "prompt": "Fotografia gastronômica hiperrealista de estúdio, textura natural e ingredientes reconhecíveis, iluminação lateral suave, composição editorial premium. Produto centralizado com margem para recortes, sem pessoas, texto sobreposto, logotipos inventados ou marca-dágua. Não adicionar ingredientes que não constam na descrição. Capa exclusiva para o nicho Churrascaria & Espetinhos. Brasa forte de carvão vegetal, cortes suculentos e acompanhamentos clássicos. Composição com os produtos principais reais deste catálogo: Espetinho de Picanha Argentina: Cubos altos de picanha temperados com sal de parrilla, servidos no ponto.; Espetinho de Alcatra com Bacon: Carne macia envolta em bacon defumado grelhada na brasa.; Espetinho de Kafta Temperada com Hortelã: Carne bovina moída com especiarias árabes assada no carvão.; Espetinho Queijo Coalho com Melado: Queijo coalho dourado na brasa acompanhado de melado de cana..",
+        "assetPointer": "src/assets/menu/covers/churrascaria.webp.asset.json",
+        "status": "gerada e aplicada"
       },
       "products": [
         {
@@ -1841,7 +1865,9 @@
       "niche": "Esfiharia & Comida Árabe",
       "cover": {
         "aspectRatio": "16:9",
-        "prompt": "Fotografia gastronômica hiperrealista de estúdio, textura natural e ingredientes reconhecíveis, iluminação lateral suave, composição editorial premium. Produto centralizado com margem para recortes, sem pessoas, texto sobreposto, logotipos inventados ou marca-dágua. Não adicionar ingredientes que não constam na descrição. Capa exclusiva para o nicho Esfiharia & Comida Árabe. Massa leve assada na pedra, tempero sírio tradicional e coalhada fresca. Composição com os produtos principais reais deste catálogo: Combo 10 Esfihas Clássicas: 4 de carne temperada com limão, 4 de mussarela cremosa e 2 de calabresa.; Esfiha Carne Temperada com Limão (4 un): Recheio tradicional com tomate em cubos, cebola e pimenta síria.; Esfiha Mussarela & Zaatar (4 un): Queijo derretido finalizado com ervas tradicionais e gergelim tostado.; Esfiha Carne Seca com Catupiry (3 un): Massa fofinha assada na pedra com recheio cremoso.."
+        "prompt": "Fotografia gastronômica hiperrealista de estúdio, textura natural e ingredientes reconhecíveis, iluminação lateral suave, composição editorial premium. Produto centralizado com margem para recortes, sem pessoas, texto sobreposto, logotipos inventados ou marca-dágua. Não adicionar ingredientes que não constam na descrição. Capa exclusiva para o nicho Esfiharia & Comida Árabe. Massa leve assada na pedra, tempero sírio tradicional e coalhada fresca. Composição com os produtos principais reais deste catálogo: Combo 10 Esfihas Clássicas: 4 de carne temperada com limão, 4 de mussarela cremosa e 2 de calabresa.; Esfiha Carne Temperada com Limão (4 un): Recheio tradicional com tomate em cubos, cebola e pimenta síria.; Esfiha Mussarela & Zaatar (4 un): Queijo derretido finalizado com ervas tradicionais e gergelim tostado.; Esfiha Carne Seca com Catupiry (3 un): Massa fofinha assada na pedra com recheio cremoso..",
+        "assetPointer": "src/assets/menu/covers/arabe.webp.asset.json",
+        "status": "gerada e aplicada"
       },
       "products": [
         {
@@ -1994,7 +2020,9 @@
       "niche": "Massas & Comida Italiana",
       "cover": {
         "aspectRatio": "16:9",
-        "prompt": "Fotografia gastronômica hiperrealista de estúdio, textura natural e ingredientes reconhecíveis, iluminação lateral suave, composição editorial premium. Produto centralizado com margem para recortes, sem pessoas, texto sobreposto, logotipos inventados ou marca-dágua. Não adicionar ingredientes que não constam na descrição. Capa exclusiva para o nicho Massas & Comida Italiana. Massas artesanais cozidas al dente com molhos italianos de longa redução. Composição com os produtos principais reais deste catálogo: Spaghetti à Bolonhesa Clássico: Massa italiana cozida al dente envolvida em molho de carne cozido por 6 horas.; Penne ao Molho Quatro Queijos: Molho cremoso de gorgonzola, parmesão, provolone e mozzarella fresca.; Fettuccine Alfredo com Tiras de Frango: Creme de manteiga e grana padano com peito de frango grelhado.; Spaghetti Carbonara Original: Pancetta crocante, gemas caipiras pasteurizadas, pecorino e pimenta-do-reino.."
+        "prompt": "Fotografia gastronômica hiperrealista de estúdio, textura natural e ingredientes reconhecíveis, iluminação lateral suave, composição editorial premium. Produto centralizado com margem para recortes, sem pessoas, texto sobreposto, logotipos inventados ou marca-dágua. Não adicionar ingredientes que não constam na descrição. Capa exclusiva para o nicho Massas & Comida Italiana. Massas artesanais cozidas al dente com molhos italianos de longa redução. Composição com os produtos principais reais deste catálogo: Spaghetti à Bolonhesa Clássico: Massa italiana cozida al dente envolvida em molho de carne cozido por 6 horas.; Penne ao Molho Quatro Queijos: Molho cremoso de gorgonzola, parmesão, provolone e mozzarella fresca.; Fettuccine Alfredo com Tiras de Frango: Creme de manteiga e grana padano com peito de frango grelhado.; Spaghetti Carbonara Original: Pancetta crocante, gemas caipiras pasteurizadas, pecorino e pimenta-do-reino..",
+        "assetPointer": "src/assets/menu/covers/massas.webp.asset.json",
+        "status": "gerada e aplicada"
       },
       "products": [
         {
@@ -2147,7 +2175,9 @@
       "niche": "Comida Saudável & Saladas",
       "cover": {
         "aspectRatio": "16:9",
-        "prompt": "Fotografia gastronômica hiperrealista de estúdio, textura natural e ingredientes reconhecíveis, iluminação lateral suave, composição editorial premium. Produto centralizado com margem para recortes, sem pessoas, texto sobreposto, logotipos inventados ou marca-dágua. Não adicionar ingredientes que não constam na descrição. Capa exclusiva para o nicho Comida Saudável & Saladas. Ingredientes orgânicos, proteínas grelhadas e molhos naturais sem conservantes. Composição com os produtos principais reais deste catálogo: Bowl Salmão, Quinoa & Manga: Salmão fresco em cubos, quinoa tricolor, manga palmer, pepino japonês e molho cítrico.; Salada Caesar Crocante com Frango: Alface romana fresca, peito de frango em ervas, lascas de parmesão e molho leve.; Bowl Vegano Grão-de-Bico & Abóbora Assada: Grão-de-bico crocante com páprica, abóbora cabotiá, mix de folhas e tahine.; Bowl Mediterrâneo Atum & Tomate Confit: Arroz integral negro, atum selado, azeitonas pretas, tomate cereja e azeite de ervas.."
+        "prompt": "Fotografia gastronômica hiperrealista de estúdio, textura natural e ingredientes reconhecíveis, iluminação lateral suave, composição editorial premium. Produto centralizado com margem para recortes, sem pessoas, texto sobreposto, logotipos inventados ou marca-dágua. Não adicionar ingredientes que não constam na descrição. Capa exclusiva para o nicho Comida Saudável & Saladas. Ingredientes orgânicos, proteínas grelhadas e molhos naturais sem conservantes. Composição com os produtos principais reais deste catálogo: Bowl Salmão, Quinoa & Manga: Salmão fresco em cubos, quinoa tricolor, manga palmer, pepino japonês e molho cítrico.; Salada Caesar Crocante com Frango: Alface romana fresca, peito de frango em ervas, lascas de parmesão e molho leve.; Bowl Vegano Grão-de-Bico & Abóbora Assada: Grão-de-bico crocante com páprica, abóbora cabotiá, mix de folhas e tahine.; Bowl Mediterrâneo Atum & Tomate Confit: Arroz integral negro, atum selado, azeitonas pretas, tomate cereja e azeite de ervas..",
+        "assetPointer": "src/assets/menu/covers/saladas.webp.asset.json",
+        "status": "gerada e aplicada"
       },
       "products": [
         {
@@ -2300,7 +2330,9 @@
       "niche": "Frutos do Mar & Peixaria",
       "cover": {
         "aspectRatio": "16:9",
-        "prompt": "Fotografia gastronômica hiperrealista de estúdio, textura natural e ingredientes reconhecíveis, iluminação lateral suave, composição editorial premium. Produto centralizado com margem para recortes, sem pessoas, texto sobreposto, logotipos inventados ou marca-dágua. Não adicionar ingredientes que não constam na descrição. Capa exclusiva para o nicho Frutos do Mar & Peixaria. Pescados frescos, porções crocantes e pratos típicos do litoral. Composição com os produtos principais reais deste catálogo: Iscas de Tilápia Crocante + Fritas: Tilápia fresca empanada na panko temperada com limão e molho tártaro.; Camarão Empanado Crocante com Limão (400g): Camarões médios empanados e dourados na hora com molho rosé.; Anéis de Lula à Dorê: Lulas macias empanadas levemente acompanhadas de aioli de alho e limão.; Bolinho de Bacalhau Tradicional (8 un): Crocantes por fora e recheados com bacalhau do Porto desfiado.."
+        "prompt": "Fotografia gastronômica hiperrealista de estúdio, textura natural e ingredientes reconhecíveis, iluminação lateral suave, composição editorial premium. Produto centralizado com margem para recortes, sem pessoas, texto sobreposto, logotipos inventados ou marca-dágua. Não adicionar ingredientes que não constam na descrição. Capa exclusiva para o nicho Frutos do Mar & Peixaria. Pescados frescos, porções crocantes e pratos típicos do litoral. Composição com os produtos principais reais deste catálogo: Iscas de Tilápia Crocante + Fritas: Tilápia fresca empanada na panko temperada com limão e molho tártaro.; Camarão Empanado Crocante com Limão (400g): Camarões médios empanados e dourados na hora com molho rosé.; Anéis de Lula à Dorê: Lulas macias empanadas levemente acompanhadas de aioli de alho e limão.; Bolinho de Bacalhau Tradicional (8 un): Crocantes por fora e recheados com bacalhau do Porto desfiado..",
+        "assetPointer": "src/assets/menu/covers/frutos-mar.webp.asset.json",
+        "status": "gerada e aplicada"
       },
       "products": [
         {
@@ -2453,7 +2485,9 @@
       "niche": "Bebidas & Conveniência",
       "cover": {
         "aspectRatio": "16:9",
-        "prompt": "Fotografia gastronômica hiperrealista de estúdio, textura natural e ingredientes reconhecíveis, iluminação lateral suave, composição editorial premium. Produto centralizado com margem para recortes, sem pessoas, texto sobreposto, logotipos inventados ou marca-dágua. Não adicionar ingredientes que não constam na descrição. Capa exclusiva para o nicho Bebidas & Conveniência. Bebidas trincando de geladas, combos práticos e conveniência entregues rápido. Composição com os produtos principais reais deste catálogo: Soda Artesanal Limão & Hortelã (500ml): Preparada na hora, super gelada e refrescante.; Refrigerante 2 Litros Gelado: Cola, guaraná ou laranja da câmara fria.; Energético Tradicional ou Tropical 473ml: Lata grande super gelada.; Água Tônica & Água Mineral Pack (4 un): Quatro garrafas ou latas selecionadas bem geladas.."
+        "prompt": "Fotografia gastronômica hiperrealista de estúdio, textura natural e ingredientes reconhecíveis, iluminação lateral suave, composição editorial premium. Produto centralizado com margem para recortes, sem pessoas, texto sobreposto, logotipos inventados ou marca-dágua. Não adicionar ingredientes que não constam na descrição. Capa exclusiva para o nicho Bebidas & Conveniência. Bebidas trincando de geladas, combos práticos e conveniência entregues rápido. Composição com os produtos principais reais deste catálogo: Soda Artesanal Limão & Hortelã (500ml): Preparada na hora, super gelada e refrescante.; Refrigerante 2 Litros Gelado: Cola, guaraná ou laranja da câmara fria.; Energético Tradicional ou Tropical 473ml: Lata grande super gelada.; Água Tônica & Água Mineral Pack (4 un): Quatro garrafas ou latas selecionadas bem geladas..",
+        "assetPointer": "src/assets/menu/covers/conveniencia.webp.asset.json",
+        "status": "gerada e aplicada"
       },
       "products": [
         {

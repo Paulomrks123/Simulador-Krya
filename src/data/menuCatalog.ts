@@ -1,3 +1,20 @@
+import catalogCover0 from "../assets/menu/covers/hamburgueria.webp.asset.json";
+import catalogCover1 from "../assets/menu/covers/pizzaria.webp.asset.json";
+import catalogCover2 from "../assets/menu/covers/acai.webp.asset.json";
+import catalogCover3 from "../assets/menu/covers/sorveteria.webp.asset.json";
+import catalogCover4 from "../assets/menu/covers/hotdog.webp.asset.json";
+import catalogCover5 from "../assets/menu/covers/distribuidora.webp.asset.json";
+import catalogCover6 from "../assets/menu/covers/restaurante.webp.asset.json";
+import catalogCover7 from "../assets/menu/covers/pastelaria.webp.asset.json";
+import catalogCover8 from "../assets/menu/covers/sushi.webp.asset.json";
+import catalogCover9 from "../assets/menu/covers/doceria.webp.asset.json";
+import catalogCover10 from "../assets/menu/covers/cafeteria.webp.asset.json";
+import catalogCover11 from "../assets/menu/covers/churrascaria.webp.asset.json";
+import catalogCover12 from "../assets/menu/covers/arabe.webp.asset.json";
+import catalogCover13 from "../assets/menu/covers/massas.webp.asset.json";
+import catalogCover14 from "../assets/menu/covers/saladas.webp.asset.json";
+import catalogCover15 from "../assets/menu/covers/frutos-mar.webp.asset.json";
+import catalogCover16 from "../assets/menu/covers/conveniencia.webp.asset.json";
 import menuImage0 from "../assets/menu/niche_burger_studio_1797105348301.jpg.asset.json";
 import menuImage1 from "../assets/menu/product_xtudo_artesanal_1797105720675.jpg.asset.json";
 import menuImage2 from "../assets/menu/product_combo_fritas_1797105720029.jpg.asset.json";
@@ -130,6 +147,26 @@ const IMG_HOTDOG = menuImage14.url;
 const IMG_SORVETE = menuImage15.url;
 const IMG_DISTRIB = menuImage16.url;
 
+const CATALOG_COVERS: Record<StoreNiche, string> = {
+  "Hamburgueria": catalogCover0.url,
+  "Pizzaria": catalogCover1.url,
+  "Açaíteria & Sorveteria": catalogCover2.url,
+  "Sorveteria": catalogCover3.url,
+  "Hot Dog": catalogCover4.url,
+  "Distribuidora de Bebidas": catalogCover5.url,
+  "Restaurante & Marmitaria": catalogCover6.url,
+  "Lanchonete & Pastelaria": catalogCover7.url,
+  "Sushi & Japonesa": catalogCover8.url,
+  "Doceria & Confeitaria": catalogCover9.url,
+  "Padaria & Cafeteria": catalogCover10.url,
+  "Churrascaria & Espetinhos": catalogCover11.url,
+  "Esfiharia & Comida Árabe": catalogCover12.url,
+  "Massas & Comida Italiana": catalogCover13.url,
+  "Comida Saudável & Saladas": catalogCover14.url,
+  "Frutos do Mar & Peixaria": catalogCover15.url,
+  "Bebidas & Conveniência": catalogCover16.url,
+};
+
 type RawItem = [
   name: string,
   description: string,
@@ -176,7 +213,7 @@ function buildFourByFourCatalog(
   return {
     niche,
     tagline,
-    heroImage,
+    heroImage: CATALOG_COVERS[niche] ?? heroImage,
     defaultHours,
     promoTitle,
     promoSubtitle,

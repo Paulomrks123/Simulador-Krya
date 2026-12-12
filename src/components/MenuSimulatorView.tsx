@@ -470,8 +470,8 @@ export default function MenuSimulatorView({
               <img
                 src={item.image}
                 loading="lazy"
-                width={768}
-                height={768}
+                width={1792}
+                height={1008}
                 alt={item.name}
                 referrerPolicy="no-referrer"
                 className="w-full h-full object-cover transition-transform duration-300 group-hover:scale-[1.04]"
@@ -768,8 +768,8 @@ export default function MenuSimulatorView({
                     <img
                       src={catalog.heroImage}
                       fetchPriority="high"
-                      width={768}
-                      height={768}
+                      width={1792}
+                      height={1008}
                       alt={`Vitrine de ${config.name}`}
                       referrerPolicy="no-referrer"
                       onError={() => setHeroImgFailed(true)}
@@ -796,8 +796,8 @@ export default function MenuSimulatorView({
               <img
                 src={catalog.heroImage}
                 fetchPriority="high"
-                width={768}
-                height={768}
+                width={1792}
+                height={1008}
                 alt={`Vitrine de ${config.name}`}
                 referrerPolicy="no-referrer"
                 onError={() => setHeroImgFailed(true)}

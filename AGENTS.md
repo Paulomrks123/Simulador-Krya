@@ -39,3 +39,4 @@ use the editor.
 - Scope landing colors and cinematic CSS to `intro-*` semantic tokens and selectors so redesigns cannot alter simulator themes; honor reduced motion and keep decorative title animation under five seconds without looping, avoiding a pause control.
 - Keep landing action labels in a flexible center column with equal fixed icon columns, fluid card spacing and natural vertical scrolling so narrow screens retain full labels and touch targets.
 - Keep offline image-generation manifests under `.lovable/media`, keyed by catalog niche and product ID; do not import generation prompts into runtime bundles.
+- Keep generated catalog covers in a niche-keyed map separate from product image constants so replacing a cover never changes individual item photos.
