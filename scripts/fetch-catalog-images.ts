@@ -42,9 +42,9 @@ function hamming(a: number[], b: number[]) {
 async function wait(ms: number) { return new Promise((resolve) => setTimeout(resolve, ms)); }
 async function searchImage(query: string) {
   const params = new URLSearchParams({ q: query, license_type: "commercial", category: "photograph", size: "large", filter_dead: "true", page_size: "30" });
-  for (let attempt = 0; attempt < 3; attempt++) {
-    const response = await fetch(`https://api.openverse.org/v1/images/?${params}`, { headers: { "User-Agent": "KRYA-CatalogImageBot/1.0 (licensed food catalog photography)" }, signal: AbortSignal.timeout(20000) });
-    if (response.status === 429 || response.status >= 500) { await wait(1500 * (attempt + 1)); continue; }
+  for (let attempt = 0; attempt < 2; attempt++) {
+    const response = await fetch(`https://api.openverse.org/v1/images/?${params}`, { headers: { "User-Agent": "KRYA-CatalogImageBot/1.0 (licensed food catalog photography)" }, signal: AbortSignal.timeout(10000) });
+    if (response.status === 429 || response.status >= 500) { await wait(700 * (attempt + 1)); continue; }
     if (!response.ok) throw new Error(`Openverse HTTP ${response.status}`);
     const data = await response.json() as { results?: Array<Record<string, any>> };
     return data.results ?? [];
@@ -65,10 +65,10 @@ for (const product of products) {
     let candidate: Record<string, any> | undefined;
     let bytes: Buffer | undefined;
     let imageFingerprint: number[] | undefined;
-    for (const option of ranked.slice(0, 20)) {
+    for (const option of ranked.slice(0, 10)) {
       let response: Response;
       try {
-        response = await fetch(option.item.url, { redirect: "follow", signal: AbortSignal.timeout(12000) });
+        response = await fetch(option.item.url, { redirect: "follow", signal: AbortSignal.timeout(8000) });
       } catch {
         continue;
       }
@@ -117,7 +117,7 @@ for (const product of products) {
     await writeFile("public/menu-products/MISSING-IMAGES.json", JSON.stringify(missing, null, 2) + "\n");
     console.log(`Processados: ${processed}/${products.length} | imagens válidas: ${completed} | pendentes: ${missing.length}`);
   }
-  await wait(300);
+  await wait(200);
 }
 await writeFile("src/data/catalog-image-manifest.json", JSON.stringify(manifest, null, 2) + "\n");
 await writeFile("public/menu-products/ATTRIBUTION.json", JSON.stringify(credits, null, 2) + "\n");
