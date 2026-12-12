@@ -46,19 +46,19 @@ async function searchImage(query: string) {
   const params = new URLSearchParams({
     action: "query",
     generator: "search",
-    gsrsearch: `filetype:bitmap ${query}`,
+    gsrsearch: query,
     gsrnamespace: "6",
-    gsrlimit: "50",
+    gsrlimit: "30",
     prop: "imageinfo",
     iiprop: "url|size|extmetadata",
     iiurlwidth: "1600",
     format: "json",
     origin: "*",
   });
-  for (let attempt = 0; attempt < 4; attempt++) {
+  for (let attempt = 0; attempt < 2; attempt++) {
     const response = await fetch(`https://commons.wikimedia.org/w/api.php?${params}`, {
-      headers: { "User-Agent": "KRYA-CatalogImageBot/1.0 (catalog photography; contact: repository owner)" },
-      signal: AbortSignal.timeout(15000),
+      headers: { "User-Agent": "KRYA-CatalogImageBot/1.0 (https://github.com/Paulomrks123/simulador-krya)" },
+      signal: AbortSignal.timeout(10000),
     });
     if (response.status === 429 || response.status >= 500) {
       await wait(1200 * (attempt + 1));
@@ -96,12 +96,12 @@ async function searchImage(query: string) {
 let completed = 0;
 const missing: Array<{ id: string; name: string; niche: string; reason: string }> = [];
 for (const product of products) {
-  const query = `${product.name} ${product.category} ${product.niche} food`;
+  const query = product.name;
   try {
     const results = await searchImage(query);
     const ranked = results.filter((item) => item.url && item.id && !used.has(item.id) && !usedUrls.has(String(item.url).split("?")[0]) && ["cc0","pdm","by","by-sa"].includes(String(item.license).toLowerCase()) && Number(item.width ?? 0) >= 700 && Number(item.height ?? 0) >= 500)
       .map((item) => ({ item, relevance: relevanceScore(product, item) }))
-      .filter(({ relevance }) => relevance.nameMatches.length >= 1 && relevance.matches.length >= 2)
+      .filter(({ relevance }) => relevance.nameMatches.length >= 1 && relevance.matches.length >= 1)
       .sort((a, b) => b.relevance.score - a.relevance.score);
     let selected: (typeof ranked)[number] | undefined;
     let candidate: Record<string, any> | undefined;
