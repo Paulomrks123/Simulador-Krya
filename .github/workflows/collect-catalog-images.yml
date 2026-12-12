@@ -10,7 +10,7 @@ on:
 permissions:
   contents: write
 concurrency:
-  group: catalog-image-collection
+  group: catalog-image-collection-v2
   cancel-in-progress: true
 jobs:
   collect:
