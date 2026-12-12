@@ -1,4 +1,4 @@
-# Limpeza da página principal
-- [x] Remover os textos indicados, etapas e rodapé.
-- [x] Centralizar o formulário sem alterar seu funcionamento.
-- [x] Verificar a página e os dois botões em celular e computador.
+# Imagens exclusivas dos catálogos
+- [x] Analisar os 17 catálogos e os 272 produtos e preparar orientações individuais.
+- [ ] Gerar o conjunto de imagens — aguarda escolha de quantidade, autorização do custo e confirmação do momento.
+- [ ] Aplicar e verificar as imagens nos catálogos — aguarda a geração autorizada.
