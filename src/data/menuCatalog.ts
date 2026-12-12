@@ -1,3 +1,4 @@
+import catalogImageManifest from "./catalog-image-manifest.json";
 import catalogCover0 from "../assets/menu/covers/hamburgueria.webp.asset.json";
 import catalogCover1 from "../assets/menu/covers/pizzaria.webp.asset.json";
 import catalogCover2 from "../assets/menu/covers/acai.webp.asset.json";
@@ -184,13 +185,11 @@ type RawItem = [
  * O parâmetro lock mantém a seleção consistente entre recargas.
  */
 function getCinematicProductImage(
-  niche: StoreNiche,
-  category: string,
-  productName: string,
+  productId: string,
+  fallbackImage: string,
 ): string {
-  const query = [niche, category, productName, "cinematic", "food"].join(",");
-  const seed = [...query].reduce((hash, char) => ((hash * 31) + char.charCodeAt(0)) >>> 0, 7);
-  return `https://loremflickr.com/1000/1000/${encodeURIComponent(query)}?lock=${seed}`;
+  const manifest = catalogImageManifest as Record<string, string>;
+  return manifest[productId] ?? fallbackImage;
 }
 
 function buildFourByFourCatalog(
@@ -219,7 +218,7 @@ function buildFourByFourCatalog(
         prepTime,
         available: true,
         featured: Boolean(featured),
-        image: getCinematicProductImage(niche, group.category, name),
+        image: getCinematicProductImage(`${prefix}-${gIdx + 1}-${iIdx + 1}`, image),
         ...(addons ? { addons } : {}),
       });
     });
