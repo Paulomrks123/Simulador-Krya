@@ -32,21 +32,12 @@ export default function LandingConfigurator({
 
       <div className="intro-shell">
         <div className="intro-main">
-          <section className="intro-config" aria-labelledby="intro-config-title">
+          <section className="intro-config" aria-label="Dados da loja">
             <div className="intro-config-shine" aria-hidden="true" />
             <div className="intro-config-kicker">
               <span>COMECE POR AQUI</span>
               <span>01 / 03</span>
             </div>
-            <h2 id="intro-config-title">
-              Sua loja, em uma
-              <br />
-              <em>nova apresentação.</em>
-            </h2>
-            <p className="intro-config-description">
-              Conte um pouco sobre seu negócio.
-              <br />O próximo passo é experimentar.
-            </p>
             <form
               onSubmit={(event) => {
                 event.preventDefault();
