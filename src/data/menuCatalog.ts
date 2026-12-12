@@ -178,6 +178,22 @@ type RawItem = [
   addons?: MenuAddon[],
 ];
 
+/**
+ * Imagens externas gratuitas por produto. Cada item recebe uma URL própria,
+ * com busca temática e chave estável para evitar repetir a mesma foto nos cards.
+ * O parâmetro lock mantém a seleção consistente entre recargas.
+ */
+function getCinematicProductImage(
+  niche: StoreNiche,
+  category: string,
+  productName: string,
+  fallback: string,
+): string {
+  const query = [niche, category, productName, "food photography"].join(",");
+  const seed = [...query].reduce((hash, char) => ((hash * 31) + char.charCodeAt(0)) >>> 0, 7);
+  return `https://loremflickr.com/1000/1000/${encodeURIComponent(query)}?lock=${seed}`;
+}
+
 function buildFourByFourCatalog(
   niche: StoreNiche,
   tagline: string,
@@ -204,7 +220,7 @@ function buildFourByFourCatalog(
         prepTime,
         available: true,
         featured: Boolean(featured),
-        image,
+        image: getCinematicProductImage(niche, group.category, name, image),
         ...(addons ? { addons } : {}),
       });
     });
