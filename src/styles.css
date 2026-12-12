@@ -948,3 +948,25 @@
     display: none;
   }
 }
+
+/* The streamlined home keeps only the store configurator. */
+.intro-page-compact .intro-shell {
+  width: min(420px, calc(100% - 40px));
+}
+.intro-page-compact .intro-main {
+  display: flex;
+  justify-content: center;
+  min-height: 100svh;
+  padding: 36px 0;
+}
+.intro-page-compact .intro-config {
+  width: 100%;
+}
+.intro-page-compact .intro-light {
+  animation: none;
+}
+@media (max-width: 330px) {
+  .intro-page-compact .intro-shell {
+    width: calc(100% - 28px);
+  }
+}

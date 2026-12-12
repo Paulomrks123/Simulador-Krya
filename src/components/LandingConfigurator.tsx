@@ -1,5 +1,4 @@
-import { ArrowRight, Check, ChevronDown, MessageCircle, Pause, Play, Sparkles } from "lucide-react";
-import { useState } from "react";
+import { ArrowRight, Check, ChevronDown, MessageCircle } from "lucide-react";
 import { STORE_NICHES, type StoreNiche } from "../data/menuCatalog";
 
 interface LandingConfiguratorProps {
@@ -23,10 +22,8 @@ export default function LandingConfigurator({
   onCreateStore,
   onOpenBuilderCard,
 }: LandingConfiguratorProps) {
-  const [motionPaused, setMotionPaused] = useState(false);
-
   return (
-    <main className="intro-page" data-motion={motionPaused ? "paused" : "playing"}>
+    <main className="intro-page intro-page-compact">
       <div className="intro-atmosphere" aria-hidden="true">
         <div className="intro-light intro-light-gold" />
         <div className="intro-light intro-light-sage" />
@@ -34,71 +31,7 @@ export default function LandingConfigurator({
       </div>
 
       <div className="intro-shell">
-        <div className="intro-topbar">
-          <div className="intro-wordmark">
-            <Sparkles size={19} aria-hidden="true" />
-            <span>
-              Simulador de cardápio<span className="intro-wordmark-dot">.</span>
-            </span>
-          </div>
-          <span className="intro-topnote">Seu sabor. Sua identidade.</span>
-        </div>
-
         <div className="intro-main">
-          <header className="intro-story">
-            <p className="intro-eyebrow">
-              <span aria-hidden="true" />
-              UMA NOVA FORMA DE APRESENTAR SEU SABOR
-            </p>
-            <h1 className="intro-title" aria-label="Simulador de cardápio.">
-              <span className="intro-title-mask" aria-hidden="true">
-                <span className="intro-title-line">Simulador</span>
-              </span>
-              <span className="intro-title-mask" aria-hidden="true">
-                <span className="intro-title-line intro-title-line-gold">
-                  de cardápio<span className="intro-title-period">.</span>
-                </span>
-              </span>
-            </h1>
-            <div className="intro-title-rule" aria-hidden="true">
-              <span />
-            </div>
-            <h2 className="intro-promise">
-              O primeiro ingrediente
-              <br />é uma boa impressão.
-            </h2>
-            <p className="intro-description">
-              Dê vida ao cardápio da sua loja. Explore estilos, descubra combinações e veja seu
-              negócio em uma vitrine feita para abrir o apetite.
-            </p>
-            <div className="intro-facts" aria-label="Recursos do simulador">
-              <div>
-                <strong>17</strong>
-                <span>nichos gastronômicos</span>
-              </div>
-              <div>
-                <strong>3</strong>
-                <span>estilos para explorar</span>
-              </div>
-              <div>
-                <strong>Você</strong>
-                <span>no centro da experiência</span>
-              </div>
-            </div>
-            <button
-              type="button"
-              className="intro-motion-control"
-              onClick={() => setMotionPaused((paused) => !paused)}
-            >
-              {motionPaused ? (
-                <Play size={13} aria-hidden="true" />
-              ) : (
-                <Pause size={13} aria-hidden="true" />
-              )}
-              {motionPaused ? "Retomar animação" : "Pausar animação"}
-            </button>
-          </header>
-
           <section className="intro-config" aria-labelledby="intro-config-title">
             <div className="intro-config-shine" aria-hidden="true" />
             <div className="intro-config-kicker">
@@ -182,34 +115,6 @@ export default function LandingConfigurator({
             </form>
           </section>
         </div>
-
-        <section className="intro-steps" aria-label="Como funciona">
-          <div className="intro-step">
-            <span className="intro-step-number">01</span>
-            <div>
-              <h3>Imagine sua loja</h3>
-              <p>Seu nome, seu endereço, seu segmento.</p>
-            </div>
-          </div>
-          <div className="intro-step">
-            <span className="intro-step-number">02</span>
-            <div>
-              <h3>Encontre seu estilo</h3>
-              <p>Padrão, Luxo ou Minimalista. Explore os três.</p>
-            </div>
-          </div>
-          <div className="intro-step">
-            <span className="intro-step-number">03</span>
-            <div>
-              <h3>Experimente de verdade</h3>
-              <p>Monte a sacola e simule um pedido, sem cobrança.</p>
-            </div>
-          </div>
-        </section>
-        <footer className="intro-footer">
-          <span>Feito para dar destaque ao que você faz de melhor.</span>
-          <span>Uma demonstração. Muitas possibilidades.</span>
-        </footer>
       </div>
     </main>
   );
