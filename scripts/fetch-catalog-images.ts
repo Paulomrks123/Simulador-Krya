@@ -43,13 +43,53 @@ function hamming(a: number[], b: number[]) {
 }
 async function wait(ms: number) { return new Promise((resolve) => setTimeout(resolve, ms)); }
 async function searchImage(query: string) {
-  const params = new URLSearchParams({ q: query, license_type: "commercial", category: "photograph", size: "large", filter_dead: "true", page_size: "30" });
-  for (let attempt = 0; attempt < 2; attempt++) {
-    const response = await fetch(`https://api.openverse.org/v1/images/?${params}`, { headers: { "User-Agent": "KRYA-CatalogImageBot/1.0 (licensed food catalog photography)" }, signal: AbortSignal.timeout(10000) });
-    if (response.status === 429 || response.status >= 500) { await wait(700 * (attempt + 1)); continue; }
-    if (!response.ok) throw new Error(`Openverse HTTP ${response.status}`);
-    const data = await response.json() as { results?: Array<Record<string, any>> };
-    return data.results ?? [];
+  const params = new URLSearchParams({
+    action: "query",
+    generator: "search",
+    gsrsearch: `filetype:bitmap ${query}`,
+    gsrnamespace: "6",
+    gsrlimit: "50",
+    prop: "imageinfo",
+    iiprop: "url|size|extmetadata",
+    iiurlwidth: "1600",
+    format: "json",
+    origin: "*",
+  });
+  for (let attempt = 0; attempt < 4; attempt++) {
+    const response = await fetch(`https://commons.wikimedia.org/w/api.php?${params}`, {
+      headers: { "User-Agent": "KRYA-CatalogImageBot/1.0 (catalog photography; contact: repository owner)" },
+      signal: AbortSignal.timeout(15000),
+    });
+    if (response.status === 429 || response.status >= 500) {
+      await wait(1200 * (attempt + 1));
+      continue;
+    }
+    if (!response.ok) throw new Error(`Wikimedia Commons HTTP ${response.status}`);
+    const data = await response.json() as { query?: { pages?: Record<string, any> } };
+    return Object.values(data.query?.pages ?? {}).flatMap((page: any) => {
+      const info = page.imageinfo?.[0];
+      if (!info?.url) return [];
+      const meta = info.extmetadata ?? {};
+      const rawLicense = String(meta.LicenseShortName?.value ?? "").toLowerCase();
+      const license = rawLicense.includes("by-sa") ? "by-sa"
+        : rawLicense.includes("cc0") ? "cc0"
+        : rawLicense.includes("public domain") || rawLicense.includes("pdm") ? "pdm"
+        : rawLicense.includes("cc by") ? "by" : "";
+      const plain = (value: any) => String(value?.value ?? value ?? "").replace(/<[^>]*>/g, " ").replace(/&nbsp;/g, " ").trim();
+      return [{
+        id: String(page.pageid),
+        url: info.url,
+        title: String(page.title ?? "").replace(/^File:/, ""),
+        description: plain(meta.ImageDescription),
+        creator: plain(meta.Artist),
+        license,
+        license_url: plain(meta.LicenseUrl),
+        foreign_landing_url: String(page.fullurl ?? `https://commons.wikimedia.org/wiki/${encodeURIComponent(page.title ?? "")}`),
+        attribution: plain(meta.Attribution),
+        width: Number(info.width ?? 0),
+        height: Number(info.height ?? 0),
+      }];
+    });
   }
   return [];
 }
@@ -125,4 +165,4 @@ await writeFile("src/data/catalog-image-manifest.json", JSON.stringify(manifest,
 await writeFile("public/menu-products/ATTRIBUTION.json", JSON.stringify(credits, null, 2) + "\n");
 await writeFile("public/menu-products/MISSING-IMAGES.json", JSON.stringify(missing, null, 2) + "\n");
 console.log(`Concluído: ${completed} imagens únicas e aprovadas de ${products.length} produtos.`);
-console.log(`Pendentes: ${missing.length}. Não foi usada a mesma foto em dois produtos.`);
+console.log(`Pendentes: ${missing.length}. Não foi usada a mesma foto em dois produtos.`);\nif (completed === 0) throw new Error("Nenhuma imagem foi coletada. Verifique a fonte de imagens e os filtros; não marcar esta execução como sucesso.");
