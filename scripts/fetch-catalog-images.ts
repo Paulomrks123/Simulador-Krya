@@ -65,14 +65,24 @@ for (const product of products) {
     let candidate: Record<string, any> | undefined;
     let bytes: Buffer | undefined;
     let imageFingerprint: number[] | undefined;
-    for (const option of ranked) {
-      const response = await fetch(option.item.url, { redirect: "follow", signal: AbortSignal.timeout(20000) });
+    for (const option of ranked.slice(0, 20)) {
+      let response: Response;
+      try {
+        response = await fetch(option.item.url, { redirect: "follow", signal: AbortSignal.timeout(12000) });
+      } catch {
+        continue;
+      }
       if (!response.ok) continue;
       const data = Buffer.from(await response.arrayBuffer());
       if (data.length < 10_000 || data.length > 20_000_000) continue;
       const hash = createHash("sha256").update(data).digest("hex");
       if (usedHashes.has(hash)) continue;
-      const fp = await fingerprint(data);
+      let fp: number[];
+      try {
+        fp = await fingerprint(data);
+      } catch {
+        continue;
+      }
       if (usedFingerprints.some((old) => hamming(old, fp) <= 5)) continue;
       selected = option;
       candidate = option.item;
@@ -100,8 +110,14 @@ for (const product of products) {
     missing.push({ id: product.id, name: product.name, niche: product.niche, reason: String(error) });
     console.warn(`Falha em ${product.id}: ${String(error)}`);
   }
-  if (completed > 0 && completed % 10 === 0) console.log(`Imagens únicas e relacionadas: ${completed}/${products.length}`);
-  await wait(500);
+  const processed = completed + missing.length;
+  if (processed > 0 && processed % 10 === 0) {
+    await writeFile("src/data/catalog-image-manifest.json", JSON.stringify(manifest, null, 2) + "\n");
+    await writeFile("public/menu-products/ATTRIBUTION.json", JSON.stringify(credits, null, 2) + "\n");
+    await writeFile("public/menu-products/MISSING-IMAGES.json", JSON.stringify(missing, null, 2) + "\n");
+    console.log(`Processados: ${processed}/${products.length} | imagens válidas: ${completed} | pendentes: ${missing.length}`);
+  }
+  await wait(300);
 }
 await writeFile("src/data/catalog-image-manifest.json", JSON.stringify(manifest, null, 2) + "\n");
 await writeFile("public/menu-products/ATTRIBUTION.json", JSON.stringify(credits, null, 2) + "\n");
