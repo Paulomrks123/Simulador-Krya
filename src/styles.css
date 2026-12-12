@@ -949,21 +949,61 @@
   }
 }
 
-/* The streamlined home keeps only the store configurator. */
+/* The streamlined home keeps the title and store configurator together. */
 .intro-page-compact .intro-shell {
   width: min(420px, calc(100% - 40px));
 }
 .intro-page-compact .intro-main {
   display: flex;
+  flex-direction: column;
+  align-items: center;
   justify-content: center;
+  gap: 28px;
   min-height: 100svh;
   padding: 36px 0;
+}
+.intro-card-title {
+  width: 100%;
+  margin: 0;
+  text-align: center;
+  font-family: var(--font-display);
+  font-size: clamp(30px, 7.5vw, 46px);
+  font-weight: 500;
+  line-height: 1.15;
+  letter-spacing: -0.035em;
+  text-wrap: balance;
+}
+.intro-card-title-opening,
+.intro-card-title-color {
+  display: block;
+  animation: intro-text-arrive 1.3s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+.intro-card-title-color {
+  background: linear-gradient(
+    105deg,
+    var(--intro-gold-light),
+    var(--intro-gold),
+    var(--intro-sage),
+    var(--intro-gold-light)
+  );
+  background-size: 240% 100%;
+  background-clip: text;
+  color: transparent;
+  animation:
+    intro-text-arrive 1.5s 0.12s cubic-bezier(0.16, 1, 0.3, 1) both,
+    intro-title-light 3s 1.6s ease-in-out both;
 }
 .intro-page-compact .intro-config {
   width: 100%;
 }
 .intro-page-compact .intro-light {
   animation: none;
+}
+@media (prefers-reduced-motion: reduce) {
+  .intro-card-title-opening,
+  .intro-card-title-color {
+    animation: none;
+  }
 }
 @media (max-width: 330px) {
   .intro-page-compact .intro-shell {
