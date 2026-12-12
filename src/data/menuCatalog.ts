@@ -188,7 +188,7 @@ function getCinematicProductImage(
   category: string,
   productName: string,
 ): string {
-  const query = [niche, category, productName, "food photography"].join(",");
+  const query = [niche, category, productName, "cinematic", "food"].join(",");
   const seed = [...query].reduce((hash, char) => ((hash * 31) + char.charCodeAt(0)) >>> 0, 7);
   return `https://loremflickr.com/1000/1000/${encodeURIComponent(query)}?lock=${seed}`;
 }
