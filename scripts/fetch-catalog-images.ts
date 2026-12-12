@@ -13,6 +13,8 @@ const usedFingerprints: number[][] = [];
 const manifest: Record<string, string> = {};
 const credits: Array<Record<string, string>> = [];
 const products = Object.values(NICHE_CATALOGS).flatMap((catalog) => catalog.items.map((item) => ({ ...item, niche: catalog.niche })));
+// Prioritize the pizza catalog so its repeated product photos are replaced first.
+products.sort((a, b) => Number(b.niche === "Pizzaria") - Number(a.niche === "Pizzaria"));
 const stopWords = new Set(["com","sem","da","de","do","das","dos","ao","aos","na","no","nas","nos","e","ou","para","por","um","uma","the","and","with","food","fresh","classico","tradicional","especial","casa","artesanal","gelado","gelada","grande","pequeno","media","medio","fatia","porcao","combo","delicioso"]);
 function normalize(value: string) { return value.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase(); }
 function tokens(value: string) { return normalize(value).split(/[^a-z0-9]+/).filter((word) => word.length > 2 && !stopWords.has(word)); }
