@@ -1,6 +1,5 @@
-import { ArrowDown, ArrowRight, ArrowUpRight, Check, ChevronDown, MessageCircle, Pause, Play, Sparkles } from "lucide-react";
-import { NICHE_CATALOGS, STORE_NICHES, type StoreNiche } from "../data/menuCatalog";
-import { useCinematicScene } from "../hooks/use-cinematic-scene";
+import { ArrowRight, ChevronDown, MessageCircle } from "lucide-react";
+import { STORE_NICHES, StoreNiche } from "../data/menuCatalog";
 
 interface LandingConfiguratorProps {
   storeName: string;
@@ -13,64 +12,201 @@ interface LandingConfiguratorProps {
   onOpenBuilderCard: () => void;
 }
 
-export default function LandingConfigurator({ storeName, storeAddress, niche, onChangeStoreName, onChangeStoreAddress, onChangeNiche, onCreateStore, onOpenBuilderCard }: LandingConfiguratorProps) {
-  const { ref, paused, toggleMotion } = useCinematicScene();
-  const catalog = NICHE_CATALOGS[niche];
-  const scrollToForm = () => document.getElementById("configure-store")?.scrollIntoView({ behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "instant" : "smooth", block: "center" });
+function SparkleMark() {
   return (
-    <div ref={ref} className="premium-landing">
-      <header className="studio-nav">
-        <button type="button" className="studio-wordmark" onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}>Simulador<span> / </span>cardápio.</button>
-        <nav aria-label="Navegação do simulador">
-          <a href="#possibilities">Explore os nichos</a>
-          <button type="button" onClick={scrollToForm}>Sua demonstração <ArrowUpRight size={15} /></button>
-        </nav>
-        <button type="button" className="motion-control" aria-label={paused ? "Ativar efeitos visuais" : "Pausar efeitos visuais"} aria-pressed={paused} onClick={toggleMotion}>{paused ? <Play size={15} /> : <Pause size={15} />}</button>
-      </header>
-      <main>
-        <section className="studio-hero" data-scene aria-label="Simulador de cardápio">
-          <div className="hero-editorial">
-            <div className="editorial-photo cinematic-image" key={niche}>
-              <img src={catalog.heroImage} alt={`Inspiração para ${niche}`} width={768} height={768} fetchPriority="high" />
-            </div>
-            <div className="editorial-shade" />
-            <div className="cinematic-light" aria-hidden="true" />
-            <span className="hero-orbit" aria-hidden="true" />
-            <div className="editorial-copy cinematic-copy">
-              <p className="eyebrow"><span className="status-dot" /> UMA NOVA FORMA DE APRESENTAR SABOR</p>
-              <h1>Simulador de<br /><em>cardápio.</em></h1>
-              <p className="hero-description">O sabor é seu.<br />A experiência começa aqui.</p>
-              <div className="hero-caption"><span>{niche}</span><span>Vitrine interativa <ArrowUpRight size={16} /></span></div>
-            </div>
-            <div className="floating-note cinematic-float"><Sparkles size={18} /><span>Feito para despertar<br /><strong>o próximo pedido.</strong></span></div>
+    <svg
+      width="24"
+      height="24"
+      viewBox="0 0 24 24"
+      fill="none"
+      aria-hidden="true"
+      className="shrink-0 text-[#DFC286]"
+    >
+      <path
+        d="M9.5 3.5L11.05 8.15L15.7 9.7L11.05 11.25L9.5 15.9L7.95 11.25L3.3 9.7L7.95 8.15L9.5 3.5Z"
+        stroke="currentColor"
+        strokeWidth="1.5"
+        strokeLinejoin="round"
+      />
+      <path
+        d="M17.5 13.5L18.3 15.7L20.5 16.5L18.3 17.3L17.5 19.5L16.7 17.3L14.5 16.5L16.7 15.7L17.5 13.5Z"
+        stroke="currentColor"
+        strokeWidth="1.4"
+        strokeLinejoin="round"
+      />
+      <circle cx="18" cy="5.5" r="1.1" fill="currentColor" />
+    </svg>
+  );
+}
+
+export default function LandingConfigurator({
+  storeName,
+  storeAddress,
+  niche,
+  onChangeStoreName,
+  onChangeStoreAddress,
+  onChangeNiche,
+  onCreateStore,
+  onOpenBuilderCard,
+}: LandingConfiguratorProps) {
+  const handleSubmit = (e: React.FormEvent) => {
+    e.preventDefault();
+    onCreateStore();
+  };
+
+  return (
+    <main className="relative min-h-screen w-full bg-[#090907] flex flex-col items-center justify-center px-5 py-8 sm:py-12 overflow-x-hidden">
+      {/* Subtle warm radial atmosphere */}
+      <div
+        aria-hidden="true"
+        className="pointer-events-none fixed inset-0"
+        style={{
+          background:
+            "radial-gradient(ellipse 68% 44% at 50% 24%, rgba(212, 182, 118, 0.085) 0%, rgba(124, 152, 128, 0.03) 45%, rgba(9, 9, 7, 0) 78%)",
+        }}
+      />
+
+      <div className="relative z-10 w-full max-w-[390px] sm:max-w-[412px] flex flex-col items-center">
+        {/* Hero Title */}
+        <header className="w-full flex flex-col items-center mb-6">
+          <h1
+            className="hero-gradient-title font-bold text-center text-[42px] sm:text-[46px] leading-[1.06] tracking-[-0.02em] select-none"
+            style={{ fontFamily: "var(--font-display)" }}
+          >
+            Simulador de
+            <br />
+            cardápio.
+          </h1>
+          <div className="mt-3.5 w-[236px] flex justify-start">
+            <span
+              aria-hidden="true"
+              className="gold-accent-bar block w-[124px] h-[3.5px] rounded-full"
+            />
           </div>
-          <div className="configuration-panel" id="configure-store">
-            <div className="panel-topline"><span>SEU CARDÁPIO, SUA IDENTIDADE</span><span>01 / 03</span></div>
-            <div className="panel-heading"><span className="studio-icon"><Sparkles size={22} /></span><h2>Personalize sua<br /><em>demonstração.</em></h2></div>
-            <p className="panel-description">Dê o primeiro passo. Experimente o cardápio com a cara do seu negócio.</p>
-            <form onSubmit={(event) => { event.preventDefault(); onCreateStore(); }} className="configuration-form">
-              <div className="studio-field"><label htmlFor="store-name"><span>01</span>Nome da loja</label><input id="store-name" autoComplete="organization" value={storeName} onChange={(e) => onChangeStoreName(e.target.value)} placeholder="Ex.: Casa do Sabor" /></div>
-              <div className="studio-field"><label htmlFor="store-address"><span>02</span>Endereço da loja</label><input id="store-address" autoComplete="street-address" value={storeAddress} onChange={(e) => onChangeStoreAddress(e.target.value)} placeholder="Ex.: Rua das Flores, 123" /></div>
-              <div className="studio-field"><label htmlFor="store-niche"><span>03</span>Nicho do estabelecimento</label><div className="studio-select"><select id="store-niche" value={niche} onChange={(e) => onChangeNiche(e.target.value as StoreNiche)}>{STORE_NICHES.map((item) => <option key={item} value={item}>{item}</option>)}</select><ChevronDown size={16} aria-hidden="true" /></div></div>
-              <button className="studio-primary" type="submit"><span>Criar minha loja</span><ArrowRight size={19} /></button>
-              <button className="studio-secondary" type="button" onClick={onOpenBuilderCard}><MessageCircle size={18} /><span>Construa minha loja</span><ArrowUpRight size={18} /></button>
+        </header>
+
+        {/* Main Card Wrapper with subtle top border shimmer */}
+        <div className="relative w-full">
+          <div
+            aria-hidden="true"
+            className="card-top-shimmer pointer-events-none absolute -top-[0.5px] left-1/2 -translate-x-1/2 w-[156px] h-[1.5px] rounded-full z-20"
+          />
+
+          <section
+            aria-label="Personalize sua demonstração"
+            className="card-surface relative w-full rounded-[24px] border border-[#C6B386]/22 px-6 py-6 sm:px-7 sm:py-7 shadow-[0_24px_64px_rgba(0,0,0,0.72)]"
+          >
+            {/* Card Header */}
+            <div className="flex items-center gap-3.5">
+              <SparkleMark />
+              <p className="text-[15.5px] font-medium leading-[1.28] text-[#E6CB92]">
+                Personalize sua
+                <br />
+                demonstração
+              </p>
+            </div>
+
+            <div className="my-5 h-px w-full bg-white/[0.08]" />
+
+            {/* Form */}
+            <form onSubmit={handleSubmit} className="space-y-4">
+              <div>
+                <label
+                  htmlFor="store-name"
+                  className="block text-[13.5px] font-semibold text-[#F4F2ED] mb-2"
+                >
+                  Nome da loja
+                </label>
+                <input
+                  id="store-name"
+                  type="text"
+                  value={storeName}
+                  onChange={(e) => onChangeStoreName(e.target.value)}
+                  placeholder="Ex.: Casa do Sabor"
+                  className="w-full h-[52px] px-4 rounded-[14px] bg-[#0B0B09] border border-[#C6B386]/20 text-[15px] text-[#F4F2ED] placeholder:text-[#8E8C84] focus:outline-none focus:border-[#DFC286]/65 focus:ring-2 focus:ring-[#DFC286]/15 transition-colors"
+                />
+              </div>
+
+              <div>
+                <label
+                  htmlFor="store-address"
+                  className="block text-[13.5px] font-semibold text-[#F4F2ED] mb-2"
+                >
+                  Endereço da loja
+                </label>
+                <input
+                  id="store-address"
+                  type="text"
+                  value={storeAddress}
+                  onChange={(e) => onChangeStoreAddress(e.target.value)}
+                  placeholder="Ex.: Rua das Flores, 123"
+                  className="w-full h-[52px] px-4 rounded-[14px] bg-[#0B0B09] border border-[#C6B386]/20 text-[15px] text-[#F4F2ED] placeholder:text-[#8E8C84] focus:outline-none focus:border-[#DFC286]/65 focus:ring-2 focus:ring-[#DFC286]/15 transition-colors"
+                />
+              </div>
+
+              <div>
+                <label
+                  htmlFor="store-niche"
+                  className="block text-[13.5px] font-semibold text-[#F4F2ED] mb-2"
+                >
+                  Nicho do estabelecimento
+                </label>
+                <div className="relative">
+                  <select
+                    id="store-niche"
+                    value={niche}
+                    onChange={(e) => onChangeNiche(e.target.value as StoreNiche)}
+                    className="w-full h-[52px] pl-4 pr-11 rounded-[14px] bg-[#0B0B09] border border-[#C6B386]/20 text-[15px] text-[#F4F2ED] appearance-none cursor-pointer focus:outline-none focus:border-[#DFC286]/65 focus:ring-2 focus:ring-[#DFC286]/15 transition-colors"
+                  >
+                    {STORE_NICHES.map((item) => (
+                      <option key={item} value={item} className="bg-[#12120F] text-[#F4F2ED]">
+                        {item}
+                      </option>
+                    ))}
+                  </select>
+                  <ChevronDown
+                    aria-hidden="true"
+                    className="pointer-events-none absolute right-4 top-1/2 -translate-y-1/2 w-4 h-4 text-[#D6D3CB]"
+                  />
+                </div>
+              </div>
+
+              {/* Actions */}
+              <div className="pt-2 space-y-3.5">
+                <button
+                  type="submit"
+                  className="cta-gold w-full h-[54px] px-5 rounded-[16px] text-[#17130B] font-semibold text-[16px] flex items-center justify-center gap-2.5 cursor-pointer transition-all duration-150 active:scale-[0.985] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#F3DDAD] focus-visible:ring-offset-2 focus-visible:ring-offset-[#12120E]"
+                >
+                  <span className="whitespace-nowrap">Criar minha loja</span>
+                  <ArrowRight aria-hidden="true" className="w-[18px] h-[18px] stroke-[2.2]" />
+                </button>
+
+                <button
+                  type="button"
+                  onClick={onOpenBuilderCard}
+                  className="cta-blue w-full min-h-[56px] px-5 py-2.5 rounded-[16px] border border-[#60A5FA]/30 text-white font-semibold text-[15.5px] flex items-center justify-between gap-3 cursor-pointer transition-all duration-150 active:scale-[0.985] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#60A5FA] focus-visible:ring-offset-2 focus-visible:ring-offset-[#12120E]"
+                >
+                  <MessageCircle aria-hidden="true" className="w-5 h-5 shrink-0 opacity-90" />
+                  <span className="text-center leading-snug whitespace-nowrap">
+                    Construa minha loja
+                  </span>
+                  <ArrowRight aria-hidden="true" className="w-5 h-5 shrink-0 stroke-[2.2]" />
+                </button>
+              </div>
             </form>
-            <div className="panel-footnote"><span><Check size={13} /> Grátis para experimentar</span><span><Check size={13} /> Sem cadastro</span></div>
-            <p className="panel-help">Prefere ajuda? Preencha seus dados no cartão que será aberto.</p>
-          </div>
-        </section>
-        <div className="studio-summary"><span>DA SUA IDEIA À PRIMEIRA EXPERIÊNCIA</span><div><span>17 nichos</span><i /><span>3 estilos</span><i /><span>Infinitas possibilidades</span></div><a href="#possibilities" aria-label="Explorar possibilidades"><ArrowDown size={18} /></a></div>
-        <section className="possibilities studio-section" id="possibilities" data-reveal>
-          <div className="section-editorial"><div><p className="eyebrow">CADA NEGÓCIO TEM UM SABOR</p><h2>Um universo de opções.<br /><em>Uma identidade sua.</em></h2></div><p>Da primeira mordida ao último detalhe.<br />Escolha um universo e veja seu cardápio ganhar vida.</p></div>
-          <div className="niche-showcase">{(["Hamburgueria", "Pizzaria", "Sushi & Japonesa", "Padaria & Cafeteria"] as StoreNiche[]).map((item, index) => <button type="button" key={item} className="niche-tile" aria-label={`Explorar ${item}`} onClick={() => { onChangeNiche(item); scrollToForm(); }}><img src={NICHE_CATALOGS[item].heroImage} alt={item} width={768} height={768} loading="lazy" /><div className="niche-shade" /><span className="niche-index">0{index + 1}</span><div><h3>{item}</h3><span>Explorar o cardápio <ArrowUpRight size={17} /></span></div></button>)}</div>
-          <div className="all-niches" aria-label="Todos os nichos disponíveis">{STORE_NICHES.map((item) => <button type="button" key={item} aria-pressed={niche === item} onClick={() => { onChangeNiche(item); scrollToForm(); }}>{item}<ArrowUpRight size={12} /></button>)}</div>
-        </section>
-        <section className="experience-section studio-section" data-reveal>
-          <div><p className="eyebrow">ALÉM DE UM CARDÁPIO</p><h2>Uma experiência<br /><em>em cada detalhe.</em></h2><button className="studio-text-button" type="button" onClick={scrollToForm}>Experimentar meu cardápio <ArrowUpRight size={18} /></button></div>
-          <div className="experience-list">{[{ number: "01", title: "Sua identidade, em três estilos", text: "Padrão, Luxo ou Minimalista. Troque a apresentação e encontre a que combina com seu negócio." }, { number: "02", title: "Do desejo à sacola", text: "Explore produtos, escolha adicionais e personalize cada item com suas observações." }, { number: "03", title: "Experimente, sem compromisso", text: "Simule entrega ou retirada e prepare seu pedido para o WhatsApp. Sem cobrança na demonstração." }].map((item) => <article key={item.number}><span>{item.number}</span><div><h3>{item.title}</h3><p>{item.text}</p></div><ArrowUpRight size={19} /></article>)}</div>
-        </section>
-      </main>
-      <footer className="studio-footer"><span>Simulador de cardápio.</span><p>Seu próximo capítulo começa com uma boa apresentação.</p><button type="button" onClick={onOpenBuilderCard}>Vamos criar? <ArrowUpRight size={16} /></button></footer>
-    </div>
+
+            {/* Helper Footer */}
+            <div className="mt-4 pt-0.5 text-center">
+              <p className="text-[13px] leading-[1.45] text-[#A29F97] max-w-[260px] mx-auto">
+                Preencha seus dados no cartão que será aberto.
+              </p>
+              <p className="mt-3 text-[13px] leading-[1.45] text-[#8E8B83] max-w-[260px] mx-auto">
+                Grátis para experimentar · Sem cadastro
+              </p>
+            </div>
+          </section>
+        </div>
+      </div>
+    </main>
   );
 }
