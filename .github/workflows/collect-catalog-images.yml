@@ -1,5 +1,10 @@
 name: Collect free catalog images
 on:
+  push:
+    paths:
+      - '.github/workflows/collect-catalog-images.yml'
+      - 'scripts/fetch-catalog-images.ts'
+      - 'src/data/menuCatalog.ts'
   workflow_dispatch:
   workflow_call:
 permissions:
