@@ -208,5 +208,21 @@
   "saud-4-3": "https://images.unsplash.com/photo-1533383915223-f99474794bd3?auto=format&fit=crop&w=900&q=88",
   "saud-4-4": "https://images.unsplash.com/photo-1728636945305-67a629484ff7?auto=format&fit=crop&w=900&q=88",
   "rest-4-3": "https://unsplash.com/photos/a0deAnzlgY4/download?force=true",
-  "rest-4-4": "https://unsplash.com/photos/-PyQXB6thwU/download?force=true"
+  "rest-4-4": "https://unsplash.com/photos/-PyQXB6thwU/download?force=true",
+  "arab-1-1": "https://mistersheik.com.br/images/franquia/diferencial-esfiha.jpg",
+  "arab-1-2": "https://d3hbe0kmbam4a5.cloudfront.net/photos/5e9d3cf6-33f3-42c4-b5a4-a56680791873.jpg",
+  "arab-1-3": "https://www.receitasnestle.com.br/sites/default/files/styles/recipe_detail_desktop_new/public/srh_recipes/af836d5e7509040ff9b000bce3427315.jpg?itok=HswkwTDV",
+  "arab-1-4": "https://receitatodahora.com.br/wp-content/uploads/2023/06/esfiha-aberta-19-06.jpg",
+  "arab-2-1": "https://www.arise-app.com/images/dishes/pt/esfiha-aberta-de-carne-com-mussarela-1og84k.webp",
+  "arab-2-2": "https://static.itdg.com.br/images/auto-auto/54fe2a1a2cea5963f65d7f10d1d34568/esfirra-aberta.jpg",
+  "arab-2-3": "https://mir-s3-cdn-cf.behance.net/project_modules/max_1200/6a2c3085308025.5d77f018b2f4d.jpg",
+  "arab-2-4": "https://recipesblob.blob.core.windows.net/assets/0b7a266463ca46f6a4f52fc661dade26/964x526/esfiha.webp",
+  "arab-3-1": "https://tb-static.uber.com/prod/image-proc/processed_images/95bf69b34fa7580e2ed5ae65621f9b72/268ee1a1296808aa6eae11eb597de84d.jpeg",
+  "arab-3-2": "https://amazingfoodanddrink.com/wp-content/uploads/2022/06/Authentic-Syrian-Cuisine-20-Traditional-Recipes-from-Every-Region.jpeg",
+  "arab-3-3": "https://pluto-production.owner-com-restaurant-domains.workers.dev/images/funnel/images/c7014f35-aa0e-4dcb-82eb-db82d1feb8f9?fit=cover&w=1920",
+  "arab-3-4": "https://saraskitchen518.com/pluto-images/funnel/images/99f273ae-31fb-48f2-b9e6-d60c782a8051?fit=cover&quality=60&w=1920",
+  "arab-4-1": "https://tb-static.uber.com/prod/image-proc/processed_images/a36b687c3a2026d560bccb3b60365233/0e8f477e8f858732b95bd74b5e07a538.jpeg",
+  "arab-4-2": "https://img.cdn4dd.com/cdn-cgi/image/fit%3Dcontain%2Cwidth%3D1200%2Cheight%3D672%2Cformat%3Dauto/https%3A/doordash-static.s3.amazonaws.com/media/store/header/cd18d229-fd19-4389-a1ca-ac021e6084f9.jpg",
+  "arab-4-3": "https://rs-menus-api.roocdn.com/images/5bc775c9-988d-40d3-b9f3-81148467db43/image.jpeg",
+  "arab-4-4": "https://images.squarespace-cdn.com/content/v1/56a1acf7d82d5ee027b340cb/1497402775198-OHWLIXF3ND8N57QHHPJG/image-asset.jpeg"
 }
