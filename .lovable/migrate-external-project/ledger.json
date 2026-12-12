@@ -1,0 +1,55 @@
+{
+  "source": "uploaded-code-archive",
+  "capabilities": [
+    {
+      "capability": "code",
+      "source": "React app and three components",
+      "outcome": "adapt to TanStack Start preserving all screens",
+      "status": "verified",
+      "next_action": null
+    },
+    {
+      "capability": "schema and records",
+      "source": "fixed demonstration catalog; no database call sites",
+      "outcome": "preserve supplied sample catalog",
+      "status": "not_applicable",
+      "next_action": null
+    },
+    {
+      "capability": "auth identities and authorization",
+      "source": "no sign-in or protected data",
+      "outcome": "preserve registration-free demo",
+      "status": "not_applicable",
+      "next_action": null
+    },
+    {
+      "capability": "uploaded file bytes",
+      "source": "17 menu photos",
+      "outcome": "Lovable Assets pointers",
+      "status": "verified",
+      "next_action": null
+    },
+    {
+      "capability": "external providers and secrets",
+      "source": "WhatsApp links and Google Maps links; no API model calls",
+      "outcome": "WhatsApp destination confirmed by owner; request URLs tested; Google Maps URLs preserved. No external messages sent during verification.",
+      "status": "verified",
+      "next_action": null
+    },
+    {
+      "capability": "endpoints callbacks webhooks schedules",
+      "source": "no server handlers or schedules",
+      "outcome": "none required",
+      "status": "not_applicable",
+      "next_action": null
+    },
+    {
+      "capability": "verification and cutover",
+      "source": "local simulator",
+      "outcome": "Four tests passed; mobile 390x844 and desktop 1280x1800 flows verified. Publishing remains owner-controlled.",
+      "status": "verified",
+      "next_action": null
+    }
+  ],
+  "scope": "Complete imported simulator; no real payments, persistent store publishing, authentication or admin panel exists in source."
+}

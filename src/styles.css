@@ -30,6 +30,8 @@
  */
 
 @theme inline {
+  --font-display: "Playfair Display", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, sans-serif;
   --radius-sm: calc(var(--radius) - 4px);
   --radius-md: calc(var(--radius) - 2px);
   --radius-lg: var(--radius);
@@ -152,5 +154,107 @@
   body {
     background-color: var(--color-background);
     color: var(--color-foreground);
+  }
+}
+
+@layer base {
+  html,
+  body {
+    font-family: var(--font-sans);
+    background-color: oklch(0.14 0.008 110);
+    color: oklch(0.96 0.007 90);
+  }
+  button,
+  a,
+  input,
+  select,
+  textarea {
+    touch-action: manipulation;
+  }
+}
+.hero-gradient-title {
+  background: linear-gradient(100deg, #b8d2be 0%, #dce1ca 44%, #f2d49b 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.gold-accent-bar {
+  background: linear-gradient(
+    90deg,
+    #e2be78 0%,
+    rgba(226, 190, 120, 0.35) 68%,
+    rgba(226, 190, 120, 0) 100%
+  );
+}
+
+.card-top-shimmer {
+  background: linear-gradient(
+    90deg,
+    rgba(226, 190, 120, 0) 0%,
+    rgba(226, 190, 120, 0.72) 45%,
+    rgba(166, 200, 180, 0.58) 65%,
+    rgba(166, 200, 180, 0) 100%
+  );
+}
+
+.card-surface {
+  background: linear-gradient(180deg, rgba(25, 25, 19, 0.96) 0%, rgba(15, 15, 11, 0.99) 100%);
+}
+
+.cta-gold {
+  background: linear-gradient(135deg, #f3ddad 0%, #dfbc78 55%, #c89f54 100%);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.45),
+    0 10px 26px rgba(217, 180, 107, 0.16);
+}
+
+.cta-gold:hover {
+  background: linear-gradient(135deg, #f6e4bc 0%, #e4c484 55%, #d0a85e 100%);
+}
+
+.cta-blue {
+  background: linear-gradient(180deg, #1d69df 0%, #0d429b 100%);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.22),
+    0 10px 26px rgba(13, 66, 155, 0.35);
+}
+
+.cta-blue:hover {
+  background: linear-gradient(180deg, #2573ec 0%, #124cad 100%);
+}
+
+@keyframes wave-drift-slow {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+@keyframes wave-drift-reverse {
+  0% {
+    transform: translate3d(-50%, 0, 0);
+  }
+  100% {
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+.animate-wave-slow {
+  animation: wave-drift-slow 14s linear infinite;
+  will-change: transform;
+}
+
+.animate-wave-reverse {
+  animation: wave-drift-reverse 10s linear infinite;
+  will-change: transform;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-wave-slow,
+  .animate-wave-reverse {
+    animation: none;
   }
 }

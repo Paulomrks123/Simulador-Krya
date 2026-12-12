@@ -28,3 +28,10 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Application architecture
+- Keep the imported configurator at `src/routes/index.tsx` and presentation screens in `src/components`; TanStack Start owns routing and SSR.
+- Keep the supplied fixed demonstration catalogs in `src/data/menuCatalog.ts`; this is sample data, not a growing production inventory.
+- Import image URLs from Lovable Assets JSON pointers; source filesystem URLs do not survive publication.
+- Store catalog filters in TanStack URL search state so navigation retains filter selections.
+- Preserve the source's explicit simulation checkout and user-initiated WhatsApp handoff; never claim payment or delivery confirmation.
