@@ -35,3 +35,5 @@ use the editor.
 - Import image URLs from Lovable Assets JSON pointers; source filesystem URLs do not survive publication.
 - Store catalog filters in TanStack URL search state so navigation retains filter selections.
 - Preserve the source's explicit simulation checkout and user-initiated WhatsApp handoff; never claim payment or delivery confirmation.
+
+- Scope landing colors and cinematic CSS to `intro-*` semantic tokens and selectors so redesigns cannot alter simulator themes; honor reduced motion and expose a pause control.
