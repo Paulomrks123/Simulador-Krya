@@ -187,7 +187,6 @@ function getCinematicProductImage(
   niche: StoreNiche,
   category: string,
   productName: string,
-  fallback: string,
 ): string {
   const query = [niche, category, productName, "food photography"].join(",");
   const seed = [...query].reduce((hash, char) => ((hash * 31) + char.charCodeAt(0)) >>> 0, 7);
@@ -220,7 +219,7 @@ function buildFourByFourCatalog(
         prepTime,
         available: true,
         featured: Boolean(featured),
-        image: getCinematicProductImage(niche, group.category, name, image),
+        image: getCinematicProductImage(niche, group.category, name),
         ...(addons ? { addons } : {}),
       });
     });
