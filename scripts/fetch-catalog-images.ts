@@ -96,7 +96,7 @@ async function searchImage(query: string) {
 let completed = 0;
 const missing: Array<{ id: string; name: string; niche: string; reason: string }> = [];
 for (const product of products) {
-  const query = `${product.name} ${product.category} ${product.niche} ${product.description} food photograph`;
+  const query = `${product.name} ${product.category} ${product.niche} food`;
   try {
     const results = await searchImage(query);
     const ranked = results.filter((item) => item.url && item.id && !used.has(item.id) && !usedUrls.has(String(item.url).split("?")[0]) && ["cc0","pdm","by","by-sa"].includes(String(item.license).toLowerCase()) && Number(item.width ?? 0) >= 700 && Number(item.height ?? 0) >= 500)
