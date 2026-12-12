@@ -36,4 +36,4 @@ use the editor.
 - Store catalog filters in TanStack URL search state so navigation retains filter selections.
 - Preserve the source's explicit simulation checkout and user-initiated WhatsApp handoff; never claim payment or delivery confirmation.
 
-- Scope landing colors and cinematic CSS to `intro-*` semantic tokens and selectors so redesigns cannot alter simulator themes; honor reduced motion and expose a pause control.
+- Scope landing colors and cinematic CSS to `intro-*` semantic tokens and selectors so redesigns cannot alter simulator themes; honor reduced motion; the compact landing uses finite cinematic animations rather than continuous effects.

@@ -1,4 +1,4 @@
-# Página principal cinematográfica
-- [x] Renovar o layout e os textos sem alterar o simulador.
-- [x] Criar entrada cinematográfica e dança de luz no título, com pausa e respeito à redução de movimento.
-- [x] Verificar celular, tela estreita, computador e os dois caminhos do formulário.
+# Simplificação da página principal
+- [x] Manter somente título e cartão de preenchimento.
+- [x] Aplicar azul-marinho e acabamento metálico 3D aos botões.
+- [ ] Verificar visual e os dois caminhos do cartão.
