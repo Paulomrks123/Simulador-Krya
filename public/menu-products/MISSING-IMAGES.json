@@ -1,0 +1,1634 @@
+[
+  {
+    "id": "piz-1-1",
+    "name": "Margherita Napoletana DOP",
+    "niche": "Pizzaria",
+    "reason": "Error: Openverse HTTP 401"
+  },
+  {
+    "id": "piz-1-2",
+    "name": "Calabresa Artesanal com Cebola Roxa",
+    "niche": "Pizzaria",
+    "reason": "Error: Openverse HTTP 401"
+  },
+  {
+    "id": "piz-1-3",
+    "name": "Mussarela Clássica ao Forno",
+    "niche": "Pizzaria",
+    "reason": "Error: Openverse HTTP 401"
+  },
+  {
+    "id": "piz-1-4",
+    "name": "Portuguesa Completa Tradicional",
+    "niche": "Pizzaria",
+    "reason": "Error: Openverse HTTP 401"
+  },
+  {
+    "id": "piz-2-1",
+    "name": "Quatro Queijos da Serra",
+    "niche": "Pizzaria",
+    "reason": "Error: Openverse HTTP 401"
+  },
+  {
+    "id": "piz-2-2",
+    "name": "Parma, Rúcula & Tomate Seco",
+    "niche": "Pizzaria",
+    "reason": "Error: Openverse HTTP 401"
+  },
+  {
+    "id": "piz-2-3",
+    "name": "Pepperoni Americano & Mel Picante",
+    "niche": "Pizzaria",
+    "reason": "Error: Openverse HTTP 401"
+  },
+  {
+    "id": "piz-2-4",
+    "name": "Carne Seca com Catupiry Original",
+    "niche": "Pizzaria",
+    "reason": "Error: Openverse HTTP 401"
+  },
+  {
+    "id": "piz-3-1",
+    "name": "Refrigerante 2 Litros Gelado",
+    "niche": "Pizzaria",
+    "reason": "Error: Openverse HTTP 401"
+  },
+  {
+    "id": "piz-3-2",
+    "name": "Soda Cítrica Italiana (350ml)",
+    "niche": "Pizzaria",
+    "reason": "Error: Openverse HTTP 401"
+  },
+  {
+    "id": "piz-3-3",
+    "name": "Cerveja Long Neck Gelada (330ml)",
+    "niche": "Pizzaria",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "piz-3-4",
+    "name": "Suco de Uva Integral (500ml)",
+    "niche": "Pizzaria",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "piz-4-1",
+    "name": "Pizza Broto Chocolate com Morango",
+    "niche": "Pizzaria",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "piz-4-2",
+    "name": "Pizza Broto Romeu & Julieta",
+    "niche": "Pizzaria",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "piz-4-3",
+    "name": "Brownie Quente com Sorvete",
+    "niche": "Pizzaria",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "piz-4-4",
+    "name": "Pizza Broto Banana com Canela & Doce de Leite",
+    "niche": "Pizzaria",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "burg-1-1",
+    "name": "X-Salada Clássico da Chapa",
+    "niche": "Hamburgueria",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "burg-1-2",
+    "name": "Smash Simples Cheddar",
+    "niche": "Hamburgueria",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "burg-1-3",
+    "name": "X-Bacon Crocante Tradicional",
+    "niche": "Hamburgueria",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "burg-1-4",
+    "name": "X-Tudo Especial da Casa",
+    "niche": "Hamburgueria",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "burg-2-1",
+    "name": "Smash Duplo Cheddar & Molho Secreto",
+    "niche": "Hamburgueria",
+    "reason": "Error: Openverse HTTP 401"
+  },
+  {
+    "id": "burg-2-2",
+    "name": "Braseiro 180g com Molho Gorgonzola",
+    "niche": "Hamburgueria",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "burg-2-3",
+    "name": "BBQ Bacon com Molho Ranch & Fritas",
+    "niche": "Hamburgueria",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "burg-2-4",
+    "name": "Alho Negro & Provolone Maçaricado",
+    "niche": "Hamburgueria",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "burg-3-1",
+    "name": "Refrigerante Lata 350ml Gelado",
+    "niche": "Hamburgueria",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "burg-3-2",
+    "name": "Refrigerante 2 Litros Família",
+    "niche": "Hamburgueria",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "burg-3-3",
+    "name": "Soda Italiana Limão Siciliano",
+    "niche": "Hamburgueria",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "burg-3-4",
+    "name": "Chá Gelado Pêssego & Hortelã (400ml)",
+    "niche": "Hamburgueria",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "burg-4-1",
+    "name": "Milkshake Chocolate Belga 450ml",
+    "niche": "Hamburgueria",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "burg-4-2",
+    "name": "Brownie Quente com Sorvete de Creme",
+    "niche": "Hamburgueria",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "burg-4-3",
+    "name": "Milkshake Ovomaltine Crocante 450ml",
+    "niche": "Hamburgueria",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "burg-4-4",
+    "name": "Cookie Recheado com Nutella",
+    "niche": "Hamburgueria",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "acai-1-1",
+    "name": "Bowl Tropical 500ml",
+    "niche": "Açaíteria & Sorveteria",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "acai-1-2",
+    "name": "Copo Clássico 400ml",
+    "niche": "Açaíteria & Sorveteria",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "acai-1-3",
+    "name": "Bowl Proteico 500ml com Whey",
+    "niche": "Açaíteria & Sorveteria",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "acai-1-4",
+    "name": "Barca de Açaí 1 Litro Compartilhável",
+    "niche": "Açaíteria & Sorveteria",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "acai-2-1",
+    "name": "Açaí Ninho com Morango & Nutella 500ml",
+    "niche": "Açaíteria & Sorveteria",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "acai-2-2",
+    "name": "Casadinho Cupuaçu & Açaí 500ml",
+    "niche": "Açaíteria & Sorveteria",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "acai-2-3",
+    "name": "Bowl Pistache & Chocolate Branco",
+    "niche": "Açaíteria & Sorveteria",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "acai-2-4",
+    "name": "Açaí Ouro Branco & Paçoca 400ml",
+    "niche": "Açaíteria & Sorveteria",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "acai-3-1",
+    "name": "Pote Sorvete Gelato Pistache 500ml",
+    "niche": "Açaíteria & Sorveteria",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "acai-3-2",
+    "name": "Pote Família Açaí Puro 1 Litro",
+    "niche": "Açaíteria & Sorveteria",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "acai-3-3",
+    "name": "Pote Ninho Trufado 1 Litro",
+    "niche": "Açaíteria & Sorveteria",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "acai-3-4",
+    "name": "Pote Morango & Baunilha 2 Litros",
+    "niche": "Açaíteria & Sorveteria",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "acai-4-1",
+    "name": "Milkshake Chocolate Belga 450ml",
+    "niche": "Açaíteria & Sorveteria",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "acai-4-2",
+    "name": "Chá Gelado Limão & Hortelã (400ml)",
+    "niche": "Açaíteria & Sorveteria",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "acai-4-3",
+    "name": "Água Mineral Sem Gás ou Com Gás 500ml",
+    "niche": "Açaíteria & Sorveteria",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "acai-4-4",
+    "name": "Brownie Quente com Bola de Creme",
+    "niche": "Açaíteria & Sorveteria",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "sorv-1-1",
+    "name": "Cestinha Waffle 2 Bolas Clássicas",
+    "niche": "Sorveteria",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "sorv-1-2",
+    "name": "Cascão Crocante 3 Bolas",
+    "niche": "Sorveteria",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "sorv-1-3",
+    "name": "Copo Gelato 1 Sabor Premium",
+    "niche": "Sorveteria",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "sorv-1-4",
+    "name": "Picolé Artesanal Recheado (Unidade)",
+    "niche": "Sorveteria",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "sorv-2-1",
+    "name": "Taça Waffle Pistache, Morango & Chocolate",
+    "niche": "Sorveteria",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "sorv-2-2",
+    "name": "Banana Split Tradicional da Casa",
+    "niche": "Sorveteria",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "sorv-2-3",
+    "name": "Sundae Brownie & Caramelo Salgado",
+    "niche": "Sorveteria",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "sorv-2-4",
+    "name": "Grand Gateau com Picolé & Frutas",
+    "niche": "Sorveteria",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "sorv-3-1",
+    "name": "Sorvete em Pote 500ml (2 Sabores)",
+    "niche": "Sorveteria",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "sorv-3-2",
+    "name": "Sorvete em Pote 1 Litro Família",
+    "niche": "Sorveteria",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "sorv-3-3",
+    "name": "Sorvete em Pote 2 Litros Festa",
+    "niche": "Sorveteria",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "sorv-3-4",
+    "name": "Pote Zero Açúcar 500ml Frutas Vermelhas",
+    "niche": "Sorveteria",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "sorv-4-1",
+    "name": "Milkshake Chocolate Belga 450ml",
+    "niche": "Sorveteria",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "sorv-4-2",
+    "name": "Milkshake Morango com Leite Ninho 450ml",
+    "niche": "Sorveteria",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "sorv-4-3",
+    "name": "Kit 4 Casquinhas Crocantes + Calda",
+    "niche": "Sorveteria",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "sorv-4-4",
+    "name": "Água Mineral & Soda Cítrica Gelada",
+    "niche": "Sorveteria",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "dog-1-1",
+    "name": "Hot Dog Clássico Americano",
+    "niche": "Hot Dog",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "dog-1-2",
+    "name": "Hot Dog Brasileiro Tradicional",
+    "niche": "Hot Dog",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "dog-1-3",
+    "name": "Dog Simples de Frango com Catupiry",
+    "niche": "Hot Dog",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "dog-1-4",
+    "name": "Hot Dog Duplo Clássico",
+    "niche": "Hot Dog",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "dog-2-1",
+    "name": "Dog Cheddar Cremoso & Bacon Crocante",
+    "niche": "Hot Dog",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "dog-2-2",
+    "name": "Dog Prensado Carne Seca & Aioli",
+    "niche": "Hot Dog",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "dog-2-3",
+    "name": "Dog Costela BBQ & Molho Ranch",
+    "niche": "Hot Dog",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "dog-2-4",
+    "name": "Dog Quatro Queijos Gratinado",
+    "niche": "Hot Dog",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "dog-3-1",
+    "name": "Refrigerante Lata 350ml Gelado",
+    "niche": "Hot Dog",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "dog-3-2",
+    "name": "Refrigerante 2 Litros Família",
+    "niche": "Hot Dog",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "dog-3-3",
+    "name": "Soda Cítrica com Hortelã (400ml)",
+    "niche": "Hot Dog",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "dog-3-4",
+    "name": "Suco Natural de Laranja ou Maracujá (400ml)",
+    "niche": "Hot Dog",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "dog-4-1",
+    "name": "Porção de Batata Frita com Cheddar & Bacon",
+    "niche": "Hot Dog",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "dog-4-2",
+    "name": "Porção de Onion Rings Crocantes",
+    "niche": "Hot Dog",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "dog-4-3",
+    "name": "Milkshake Chocolate Belga 400ml",
+    "niche": "Hot Dog",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "dog-4-4",
+    "name": "Brownie Quente com Sorvete",
+    "niche": "Hot Dog",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "dist-1-1",
+    "name": "Coca-Cola / Guaraná 2 Litros Gelado",
+    "niche": "Distribuidora de Bebidas",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "dist-1-2",
+    "name": "Pack 6 Refrigerantes Lata 350ml",
+    "niche": "Distribuidora de Bebidas",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "dist-1-3",
+    "name": "Energético 473ml Lata Gelado",
+    "niche": "Distribuidora de Bebidas",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "dist-1-4",
+    "name": "Fardo Água Mineral 12x500ml",
+    "niche": "Distribuidora de Bebidas",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "dist-2-1",
+    "name": "Pack 6 Long Neck Puro Malte Premium",
+    "niche": "Distribuidora de Bebidas",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "dist-2-2",
+    "name": "Fardo 12 Latas Puro Malte 350ml",
+    "niche": "Distribuidora de Bebidas",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "dist-2-3",
+    "name": "Cerveja Artesanal IPA 500ml",
+    "niche": "Distribuidora de Bebidas",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "dist-2-4",
+    "name": "Pack 6 Latões Duplo Malte 473ml",
+    "niche": "Distribuidora de Bebidas",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "dist-3-1",
+    "name": "Combo Vodka 1L + 4 Energéticos + Gelo",
+    "niche": "Distribuidora de Bebidas",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "dist-3-2",
+    "name": "Combo Gin London Dry + 4 Tônicas + Especiarias",
+    "niche": "Distribuidora de Bebidas",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "dist-3-3",
+    "name": "Whisky Escocês 12 Anos (1 Litro)",
+    "niche": "Distribuidora de Bebidas",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "dist-3-4",
+    "name": "Vinho Tinto Seco Reserva 750ml",
+    "niche": "Distribuidora de Bebidas",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "dist-4-1",
+    "name": "Saco de Carvão Vegetal Eucalipto 4kg",
+    "niche": "Distribuidora de Bebidas",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "dist-4-2",
+    "name": "Saco de Gelo Filtrado em Cubos 5kg",
+    "niche": "Distribuidora de Bebidas",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "dist-4-3",
+    "name": "Kit Snacks: Amendoim + Salgadinho + Limão",
+    "niche": "Distribuidora de Bebidas",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "dist-4-4",
+    "name": "Kit Churrasco: Sal Grosso + Acendedor + Copos",
+    "niche": "Distribuidora de Bebidas",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "rest-1-1",
+    "name": "Marmita Executiva Filé Grelhado (G)",
+    "niche": "Restaurante & Marmitaria",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "rest-1-2",
+    "name": "Strogonoff de Filé Mignon com Batata Palha",
+    "niche": "Restaurante & Marmitaria",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "rest-1-3",
+    "name": "Parmegiana de Carne com Purê & Arroz",
+    "niche": "Restaurante & Marmitaria",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "rest-1-4",
+    "name": "Marmita Fit Low Carb Salmão & Legumes",
+    "niche": "Restaurante & Marmitaria",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "rest-2-1",
+    "name": "Picanha na Brasa com Chimichurri",
+    "niche": "Restaurante & Marmitaria",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "rest-2-2",
+    "name": "Bife Ancho Argentino (350g)",
+    "niche": "Restaurante & Marmitaria",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "rest-2-3",
+    "name": "Costela Bovina Assada 12h com Mandioca",
+    "niche": "Restaurante & Marmitaria",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "rest-2-4",
+    "name": "Cupim Casqueirado para 2 Pessoas",
+    "niche": "Restaurante & Marmitaria",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "rest-3-1",
+    "name": "Soda Cítrica Natural & Hortelã",
+    "niche": "Restaurante & Marmitaria",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "rest-3-2",
+    "name": "Refrigerante Lata 350ml Gelado",
+    "niche": "Restaurante & Marmitaria",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "rest-3-3",
+    "name": "Suco Natural da Fruta 400ml",
+    "niche": "Restaurante & Marmitaria",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "rest-3-4",
+    "name": "Refrigerante 2 Litros Família",
+    "niche": "Restaurante & Marmitaria",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "rest-4-1",
+    "name": "Pudim de Leite Condensado Tradicional",
+    "niche": "Restaurante & Marmitaria",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "rest-4-2",
+    "name": "Brownie Quente com Sorvete de Creme",
+    "niche": "Restaurante & Marmitaria",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "rest-4-3",
+    "name": "Mousse de Maracujá com Sementes",
+    "niche": "Restaurante & Marmitaria",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "rest-4-4",
+    "name": "Petit Gateau com Baunilha",
+    "niche": "Restaurante & Marmitaria",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "lanc-1-1",
+    "name": "Pastel Carne Seca com Catupiry",
+    "niche": "Lanchonete & Pastelaria",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "lanc-1-2",
+    "name": "Pastel Especial de Pizza com Orégano",
+    "niche": "Lanchonete & Pastelaria",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "lanc-1-3",
+    "name": "Pastel Queijo Minas & Bacon Crocante",
+    "niche": "Lanchonete & Pastelaria",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "lanc-1-4",
+    "name": "Trio de Pastéis Clássicos + Molho Verde",
+    "niche": "Lanchonete & Pastelaria",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "lanc-2-1",
+    "name": "X-Salada Prensado na Chapa",
+    "niche": "Lanchonete & Pastelaria",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "lanc-2-2",
+    "name": "Misto Quente Especial no Brioche",
+    "niche": "Lanchonete & Pastelaria",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "lanc-2-3",
+    "name": "Americano Completo com Ovo & Bacon",
+    "niche": "Lanchonete & Pastelaria",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "lanc-2-4",
+    "name": "Bauru Tradicional com Molho da Casa",
+    "niche": "Lanchonete & Pastelaria",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "lanc-3-1",
+    "name": "Caldo de Cana com Limão (500ml)",
+    "niche": "Lanchonete & Pastelaria",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "lanc-3-2",
+    "name": "Refrigerante Lata 350ml Gelado",
+    "niche": "Lanchonete & Pastelaria",
+    "reason": "Error: Openverse HTTP 401"
+  },
+  {
+    "id": "lanc-3-3",
+    "name": "Soda Cítrica Gelada (400ml)",
+    "niche": "Lanchonete & Pastelaria",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "lanc-3-4",
+    "name": "Suco Natural de Laranja 400ml",
+    "niche": "Lanchonete & Pastelaria",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "lanc-4-1",
+    "name": "Porção de Batata Frita Crocante",
+    "niche": "Lanchonete & Pastelaria",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "lanc-4-2",
+    "name": "Coxinha de Frango com Catupiry (2 un)",
+    "niche": "Lanchonete & Pastelaria",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "lanc-4-3",
+    "name": "Pastel Doce Banana com Canela & Chocolate",
+    "niche": "Lanchonete & Pastelaria",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "lanc-4-4",
+    "name": "Milkshake Baunilha ou Chocolate 400ml",
+    "niche": "Lanchonete & Pastelaria",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "sushi-1-1",
+    "name": "Combinado Salmão Premium (18 peças)",
+    "niche": "Sushi & Japonesa",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "sushi-1-2",
+    "name": "Combinado Casal Completo (32 peças)",
+    "niche": "Sushi & Japonesa",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "sushi-1-3",
+    "name": "Combinado Clássico Individual (14 peças)",
+    "niche": "Sushi & Japonesa",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "sushi-1-4",
+    "name": "Barca Sushi Especial da Casa (40 peças)",
+    "niche": "Sushi & Japonesa",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "sushi-2-1",
+    "name": "Hot Filadélfia Crocante (10 peças)",
+    "niche": "Sushi & Japonesa",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "sushi-2-2",
+    "name": "Sashimi de Salmão Trufado (12 fatias)",
+    "niche": "Sushi & Japonesa",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "sushi-2-3",
+    "name": "Temaki Salmão Completo com Cream Cheese",
+    "niche": "Sushi & Japonesa",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "sushi-2-4",
+    "name": "Djô de Salmão Maçaricado & Geleiinha de Pimenta",
+    "niche": "Sushi & Japonesa",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "sushi-3-1",
+    "name": "Chá Verde Gelado Limão Siciliano (350ml)",
+    "niche": "Sushi & Japonesa",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "sushi-3-2",
+    "name": "Refrigerante Lata 350ml Gelado",
+    "niche": "Sushi & Japonesa",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "sushi-3-3",
+    "name": "Cerveja Long Neck Japonesa / Puro Malte",
+    "niche": "Sushi & Japonesa",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "sushi-3-4",
+    "name": "Água Tônica com Limão & Gengibre",
+    "niche": "Sushi & Japonesa",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "sushi-4-1",
+    "name": "Harumaki Romeu & Julieta (2 un)",
+    "niche": "Sushi & Japonesa",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "sushi-4-2",
+    "name": "Brownie com Sorvete de Creme",
+    "niche": "Sushi & Japonesa",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "sushi-4-3",
+    "name": "Hot Roll Doce Banana com Nutella (8 peças)",
+    "niche": "Sushi & Japonesa",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "sushi-4-4",
+    "name": "Mousse de Chocolate Belga Individual",
+    "niche": "Sushi & Japonesa",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "doc-1-1",
+    "name": "Fatia Bolo Red Velvet Ninho & Morango",
+    "niche": "Doceria & Confeitaria",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "doc-1-2",
+    "name": "Fatia Bolo Chocolatudo 3 Camadas",
+    "niche": "Doceria & Confeitaria",
+    "reason": "Error: Openverse HTTP 401"
+  },
+  {
+    "id": "doc-1-3",
+    "name": "Torta Banoffee Artesanal na Fatia",
+    "niche": "Doceria & Confeitaria",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "doc-1-4",
+    "name": "Bolo no Pote Prestígio Cremoso (280g)",
+    "niche": "Doceria & Confeitaria",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "doc-2-1",
+    "name": "Brownie Quente com Sorvete & Ganache",
+    "niche": "Doceria & Confeitaria",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "doc-2-2",
+    "name": "Copo da Felicidade Morango com Ninho",
+    "niche": "Doceria & Confeitaria",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "doc-2-3",
+    "name": "Cheesecake de Frutas Vermelhas",
+    "niche": "Doceria & Confeitaria",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "doc-2-4",
+    "name": "Torta Holandesa Individual",
+    "niche": "Doceria & Confeitaria",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "doc-3-1",
+    "name": "Cappuccino Cremoso Artesanal",
+    "niche": "Doceria & Confeitaria",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "doc-3-2",
+    "name": "Chocolate Quente Belga Europeu",
+    "niche": "Doceria & Confeitaria",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "doc-3-3",
+    "name": "Soda Italiana Maçã Verde / Limão",
+    "niche": "Doceria & Confeitaria",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "doc-3-4",
+    "name": "Água Mineral Sem Gás 500ml",
+    "niche": "Doceria & Confeitaria",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "doc-4-1",
+    "name": "Caixa com 6 Brigadeiros Gourmet",
+    "niche": "Doceria & Confeitaria",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "doc-4-2",
+    "name": "Caixa Presente 12 Doces Finos",
+    "niche": "Doceria & Confeitaria",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "doc-4-3",
+    "name": "Pote Brownie Recheado para Compartilhar (450g)",
+    "niche": "Doceria & Confeitaria",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "doc-4-4",
+    "name": "Mini Bolo Bentô Cake Personalizado (500g)",
+    "niche": "Doceria & Confeitaria",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "cafe-1-1",
+    "name": "Croissant Francês de Manteiga",
+    "niche": "Padaria & Cafeteria",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "cafe-1-2",
+    "name": "Pão de Queijo da Canastra (6 unidades)",
+    "niche": "Padaria & Cafeteria",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "cafe-1-3",
+    "name": "Sourdough Rústico Integral (500g)",
+    "niche": "Padaria & Cafeteria",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "cafe-1-4",
+    "name": "Pain au Chocolat com Recheio Belga",
+    "niche": "Padaria & Cafeteria",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "cafe-2-1",
+    "name": "Combo Cappuccino & Croissant Francês",
+    "niche": "Padaria & Cafeteria",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "cafe-2-2",
+    "name": "Croissant Recheado Parma, Brie & Mel",
+    "niche": "Padaria & Cafeteria",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "cafe-2-3",
+    "name": "Toast de Abacate & Ovo Pochê no Sourdough",
+    "niche": "Padaria & Cafeteria",
+    "reason": "Error: Openverse HTTP 401"
+  },
+  {
+    "id": "cafe-2-4",
+    "name": "Ciabatta Peito de Peru & Cream Cheese",
+    "niche": "Padaria & Cafeteria",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "cafe-3-1",
+    "name": "Flat White Duplo (180ml)",
+    "niche": "Padaria & Cafeteria",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "cafe-3-2",
+    "name": "Iced Latte Caramelo Salgado (350ml)",
+    "niche": "Padaria & Cafeteria",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "cafe-3-3",
+    "name": "Soda Cítrica Refrescante",
+    "niche": "Padaria & Cafeteria",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "cafe-3-4",
+    "name": "Suco Natural de Laranja 400ml",
+    "niche": "Padaria & Cafeteria",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "cafe-4-1",
+    "name": "Brownie Belga com Sorvete",
+    "niche": "Padaria & Cafeteria",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "cafe-4-2",
+    "name": "Fatia Bolo de Cenoura com Brigadeiro",
+    "niche": "Padaria & Cafeteria",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "cafe-4-3",
+    "name": "Tartelete de Limão Siciliano Merengada",
+    "niche": "Padaria & Cafeteria",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "cafe-4-4",
+    "name": "Cookie Gotas de Chocolate Belga",
+    "niche": "Padaria & Cafeteria",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "chur-1-1",
+    "name": "Espetinho de Picanha Argentina",
+    "niche": "Churrascaria & Espetinhos",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "chur-1-2",
+    "name": "Espetinho de Alcatra com Bacon",
+    "niche": "Churrascaria & Espetinhos",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "chur-1-3",
+    "name": "Espetinho de Kafta Temperada com Hortelã",
+    "niche": "Churrascaria & Espetinhos",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "chur-1-4",
+    "name": "Espetinho Queijo Coalho com Melado",
+    "niche": "Churrascaria & Espetinhos",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "chur-2-1",
+    "name": "Combo 4 Espetos Nobres + Jantinha Completa",
+    "niche": "Churrascaria & Espetinhos",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "chur-2-2",
+    "name": "Picanha Fatiada na Chapa (400g)",
+    "niche": "Churrascaria & Espetinhos",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "chur-2-3",
+    "name": "Jantinha Individual + 1 Espeto à Escolha",
+    "niche": "Churrascaria & Espetinhos",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "chur-2-4",
+    "name": "Costelinha Suína BBQ na Brasa",
+    "niche": "Churrascaria & Espetinhos",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "chur-3-1",
+    "name": "Cerveja Long Neck Puro Malte Gelada",
+    "niche": "Churrascaria & Espetinhos",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "chur-3-2",
+    "name": "Refrigerante 2 Litros Gelado",
+    "niche": "Churrascaria & Espetinhos",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "chur-3-3",
+    "name": "Chá Cítrico com Limão & Gelo",
+    "niche": "Churrascaria & Espetinhos",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "chur-3-4",
+    "name": "Pack 4 Latas Cerveja Duplo Malte 350ml",
+    "niche": "Churrascaria & Espetinhos",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "chur-4-1",
+    "name": "Pão de Alho Recheado na Brasa (2 un)",
+    "niche": "Churrascaria & Espetinhos",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "chur-4-2",
+    "name": "Porção de Mandioca Cozida com Manteiga",
+    "niche": "Churrascaria & Espetinhos",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "chur-4-3",
+    "name": "Espetinho Doce Banana Caramelizada",
+    "niche": "Churrascaria & Espetinhos",
+    "reason": "Error: Openverse HTTP 401"
+  },
+  {
+    "id": "chur-4-4",
+    "name": "Pudim Tradicional de Leite Condensado",
+    "niche": "Churrascaria & Espetinhos",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "arab-1-1",
+    "name": "Combo 10 Esfihas Clássicas",
+    "niche": "Esfiharia & Comida Árabe",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "arab-1-2",
+    "name": "Esfiha Carne Temperada com Limão (4 un)",
+    "niche": "Esfiharia & Comida Árabe",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "arab-1-3",
+    "name": "Esfiha Mussarela & Zaatar (4 un)",
+    "niche": "Esfiharia & Comida Árabe",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "arab-1-4",
+    "name": "Esfiha Carne Seca com Catupiry (3 un)",
+    "niche": "Esfiharia & Comida Árabe",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "arab-2-1",
+    "name": "Porção de Kibes Fritos com Limão (6 un)",
+    "niche": "Esfiharia & Comida Árabe",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "arab-2-2",
+    "name": "Combo Árabe Completo (Coalhada, Homus, Kibe Cru & Pão Sírio)",
+    "niche": "Esfiharia & Comida Árabe",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "arab-2-3",
+    "name": "Beirute Especial de Rosbife na Pedra",
+    "niche": "Esfiharia & Comida Árabe",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "arab-2-4",
+    "name": "Kibe Assado Recheado com Coalhada (Porção)",
+    "niche": "Esfiharia & Comida Árabe",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "arab-3-1",
+    "name": "Limonada Árabe com Hortelã (400ml)",
+    "niche": "Esfiharia & Comida Árabe",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "arab-3-2",
+    "name": "Refrigerante Lata 350ml Gelado",
+    "niche": "Esfiharia & Comida Árabe",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "arab-3-3",
+    "name": "Refrigerante 2 Litros Família",
+    "niche": "Esfiharia & Comida Árabe",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "arab-3-4",
+    "name": "Chá Gelado Flor de Laranjeira & Limão",
+    "niche": "Esfiharia & Comida Árabe",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "arab-4-1",
+    "name": "Esfiha Doce Chocolate Belga com Morango (2 un)",
+    "niche": "Esfiharia & Comida Árabe",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "arab-4-2",
+    "name": "Esfiha Doce Banana, Canela & Leite Condensado (2 un)",
+    "niche": "Esfiharia & Comida Árabe",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "arab-4-3",
+    "name": "Trio de Pastas: Coalhada, Homus & Babaganuche",
+    "niche": "Esfiharia & Comida Árabe",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "arab-4-4",
+    "name": "Ataif de Nozes com Calda de Flor de Laranjeira (2 un)",
+    "niche": "Esfiharia & Comida Árabe",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "mass-1-1",
+    "name": "Spaghetti à Bolonhesa Clássico",
+    "niche": "Massas & Comida Italiana",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "mass-1-2",
+    "name": "Penne ao Molho Quatro Queijos",
+    "niche": "Massas & Comida Italiana",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "mass-1-3",
+    "name": "Fettuccine Alfredo com Tiras de Frango",
+    "niche": "Massas & Comida Italiana",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "mass-1-4",
+    "name": "Spaghetti Carbonara Original",
+    "niche": "Massas & Comida Italiana",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "mass-2-1",
+    "name": "Fettuccine ao Ragu de Costela 12h",
+    "niche": "Massas & Comida Italiana",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "mass-2-2",
+    "name": "Lasanha Bolonhesa Gratinada",
+    "niche": "Massas & Comida Italiana",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "mass-2-3",
+    "name": "Nhoque de Batata Recheado ao Sugo",
+    "niche": "Massas & Comida Italiana",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "mass-2-4",
+    "name": "Ravioli de Mussarela de Búfala ao Pesto",
+    "niche": "Massas & Comida Italiana",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "mass-3-1",
+    "name": "Soda Italiana de Limão Siciliano",
+    "niche": "Massas & Comida Italiana",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "mass-3-2",
+    "name": "Vinho Tinto Chianti / Cabernet 750ml",
+    "niche": "Massas & Comida Italiana",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "mass-3-3",
+    "name": "Refrigerante Lata 350ml Gelado",
+    "niche": "Massas & Comida Italiana",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "mass-3-4",
+    "name": "Água Com Gás & Limão 500ml",
+    "niche": "Massas & Comida Italiana",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "mass-4-1",
+    "name": "Tiramisù Tradicional com Mascarpone",
+    "niche": "Massas & Comida Italiana",
+    "reason": "Error: Openverse HTTP 401"
+  },
+  {
+    "id": "mass-4-2",
+    "name": "Torta Quente de Chocolate & Sorvete",
+    "niche": "Massas & Comida Italiana",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "mass-4-3",
+    "name": "Panna Cotta com Calda de Frutas Vermelhas",
+    "niche": "Massas & Comida Italiana",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "mass-4-4",
+    "name": "Cannoli Siciliano Recheado (2 un)",
+    "niche": "Massas & Comida Italiana",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "saud-1-1",
+    "name": "Bowl Salmão, Quinoa & Manga",
+    "niche": "Comida Saudável & Saladas",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "saud-1-2",
+    "name": "Salada Caesar Crocante com Frango",
+    "niche": "Comida Saudável & Saladas",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "saud-1-3",
+    "name": "Bowl Vegano Grão-de-Bico & Abóbora Assada",
+    "niche": "Comida Saudável & Saladas",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "saud-1-4",
+    "name": "Bowl Mediterrâneo Atum & Tomate Confit",
+    "niche": "Comida Saudável & Saladas",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "saud-2-1",
+    "name": "Frango Grelhado & Chips de Batata Doce",
+    "niche": "Comida Saudável & Saladas",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "saud-2-2",
+    "name": "Wrap Integral Filé Mignon & Pesto Fit",
+    "niche": "Comida Saudável & Saladas",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "saud-2-3",
+    "name": "Tilápia Grelhada ao Molho de Maracujá",
+    "niche": "Comida Saudável & Saladas",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "saud-2-4",
+    "name": "Omelete Proteico 3 Claras com Espinafre",
+    "niche": "Comida Saudável & Saladas",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "saud-3-1",
+    "name": "Chá Gelado Detox Limão & Hortelã",
+    "niche": "Comida Saudável & Saladas",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "saud-3-2",
+    "name": "Suco Verde Couve, Maçã & Gengibre (400ml)",
+    "niche": "Comida Saudável & Saladas",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "saud-3-3",
+    "name": "Kombucha Artesanal Hibisco & Frutas",
+    "niche": "Comida Saudável & Saladas",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "saud-3-4",
+    "name": "Água de Coco Verde Natural 500ml",
+    "niche": "Comida Saudável & Saladas",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "saud-4-1",
+    "name": "Bowl Açaí Zero Açúcar com Granola",
+    "niche": "Comida Saudável & Saladas",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "saud-4-2",
+    "name": "Brownie Fit Cacau 70% Sem Glúten",
+    "niche": "Comida Saudável & Saladas",
+    "reason": "Error: Openverse HTTP 401"
+  },
+  {
+    "id": "saud-4-3",
+    "name": "Pudim de Chia com Manga & Coco",
+    "niche": "Comida Saudável & Saladas",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "saud-4-4",
+    "name": "Mousse Proteico de Chocolate com Whey",
+    "niche": "Comida Saudável & Saladas",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "mar-1-1",
+    "name": "Iscas de Tilápia Crocante + Fritas",
+    "niche": "Frutos do Mar & Peixaria",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "mar-1-2",
+    "name": "Camarão Empanado Crocante com Limão (400g)",
+    "niche": "Frutos do Mar & Peixaria",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "mar-1-3",
+    "name": "Anéis de Lula à Dorê",
+    "niche": "Frutos do Mar & Peixaria",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "mar-1-4",
+    "name": "Bolinho de Bacalhau Tradicional (8 un)",
+    "niche": "Frutos do Mar & Peixaria",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "mar-2-1",
+    "name": "Salmão Grelhado com Legumes & Ervas",
+    "niche": "Frutos do Mar & Peixaria",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "mar-2-2",
+    "name": "Moqueca Baiana de Peixe & Camarão (Individual)",
+    "niche": "Frutos do Mar & Peixaria",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "mar-2-3",
+    "name": "Risoto de Camarão com Limão Siciliano",
+    "niche": "Frutos do Mar & Peixaria",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "mar-2-4",
+    "name": "Peixe Grelhado com Alcaparras & Arroz à Grega",
+    "niche": "Frutos do Mar & Peixaria",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "mar-3-1",
+    "name": "Soda Cítrica com Limão Siciliano",
+    "niche": "Frutos do Mar & Peixaria",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "mar-3-2",
+    "name": "Cerveja Long Neck Puro Malte Gelada",
+    "niche": "Frutos do Mar & Peixaria",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "mar-3-3",
+    "name": "Refrigerante Lata 350ml Gelado",
+    "niche": "Frutos do Mar & Peixaria",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "mar-3-4",
+    "name": "Vinho Branco Sauvignon Blanc 750ml",
+    "niche": "Frutos do Mar & Peixaria",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "mar-4-1",
+    "name": "Pirão de Peixe Temperado (Porção)",
+    "niche": "Frutos do Mar & Peixaria",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "mar-4-2",
+    "name": "Porção de Arroz com Brócolis & Alho",
+    "niche": "Frutos do Mar & Peixaria",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "mar-4-3",
+    "name": "Sorvete com Brownie Artesanal",
+    "niche": "Frutos do Mar & Peixaria",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "mar-4-4",
+    "name": "Cocada Mole Cremosa com Sorvete",
+    "niche": "Frutos do Mar & Peixaria",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "beb-1-1",
+    "name": "Soda Artesanal Limão & Hortelã (500ml)",
+    "niche": "Bebidas & Conveniência",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "beb-1-2",
+    "name": "Refrigerante 2 Litros Gelado",
+    "niche": "Bebidas & Conveniência",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "beb-1-3",
+    "name": "Energético Tradicional ou Tropical 473ml",
+    "niche": "Bebidas & Conveniência",
+    "reason": "Error: Openverse HTTP 401"
+  },
+  {
+    "id": "beb-1-4",
+    "name": "Água Tônica & Água Mineral Pack (4 un)",
+    "niche": "Bebidas & Conveniência",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "beb-2-1",
+    "name": "Pack 6 Long Neck Puro Malte",
+    "niche": "Bebidas & Conveniência",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "beb-2-2",
+    "name": "Caixa 12 Latas Puro Malte 350ml",
+    "niche": "Bebidas & Conveniência",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "beb-2-3",
+    "name": "Cerveja Artesanal Weiss ou IPA 500ml",
+    "niche": "Bebidas & Conveniência",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "beb-2-4",
+    "name": "Pack 6 Latões 473ml Gelados",
+    "niche": "Bebidas & Conveniência",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "beb-3-1",
+    "name": "Combo 2 Sodas Cítricas + Batata Rústica",
+    "niche": "Bebidas & Conveniência",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "beb-3-2",
+    "name": "Espresso Tônica Gelado",
+    "niche": "Bebidas & Conveniência",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "beb-3-3",
+    "name": "Kit Gin Tônica Completo (Garrafa + 4 Latas)",
+    "niche": "Bebidas & Conveniência",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "beb-3-4",
+    "name": "Milkshake Cremoso Chocolate Belga",
+    "niche": "Bebidas & Conveniência",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "beb-4-1",
+    "name": "Saco de Gelo Filtrado 5kg",
+    "niche": "Bebidas & Conveniência",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "beb-4-2",
+    "name": "Saco de Carvão Vegetal 4kg",
+    "niche": "Bebidas & Conveniência",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "beb-4-3",
+    "name": "Batata Chips & Amendoim Japonês",
+    "niche": "Bebidas & Conveniência",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  },
+  {
+    "id": "beb-4-4",
+    "name": "Pacote 25 Copos Descartáveis 400ml + Guardanapos",
+    "niche": "Bebidas & Conveniência",
+    "reason": "Nenhuma imagem com metadados suficientemente relacionados"
+  }
+]
