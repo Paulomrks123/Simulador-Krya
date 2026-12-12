@@ -1,11 +1,15 @@
 import { mkdir, writeFile } from "node:fs/promises";
 import path from "node:path";
+import { createHash } from "node:crypto";
 import sharp from "sharp";
 import { NICHE_CATALOGS } from "../src/data/menuCatalog";
 
 const outputDir = path.resolve("public/menu-products");
 await mkdir(outputDir, { recursive: true });
 const used = new Set<string>();
+const usedUrls = new Set<string>();
+const usedHashes = new Set<string>();
+const usedFingerprints: number[][] = [];
 const manifest: Record<string, string> = {};
 const credits: Array<Record<string, string>> = [];
 const products = Object.values(NICHE_CATALOGS).flatMap((catalog) => catalog.items.map((item) => ({ ...item, niche: catalog.niche })));
@@ -23,6 +27,17 @@ function relevanceScore(product: any, candidate: Record<string, any>) {
   const nameTokens = tokens(product.name);
   const nameMatches = nameTokens.filter((word) => text.includes(word));
   return { score: matches.length + nameMatches.length * 2, matches, nameMatches };
+}
+async function fingerprint(bytes: Buffer) {
+  const pixels = await sharp(bytes).resize(9, 8, { fit: "fill" }).greyscale().raw().toBuffer();
+  const bits: number[] = [];
+  for (let y = 0; y < 8; y++) {
+    for (let x = 0; x < 8; x++) bits.push(pixels[y * 9 + x] > pixels[y * 9 + x + 1] ? 1 : 0);
+  }
+  return bits;
+}
+function hamming(a: number[], b: number[]) {
+  return a.reduce((sum, bit, index) => sum + (bit !== b[index] ? 1 : 0), 0);
 }
 async function wait(ms: number) { return new Promise((resolve) => setTimeout(resolve, ms)); }
 async function searchImage(query: string) {
@@ -42,25 +57,42 @@ for (const product of products) {
   const query = `${product.name} ${product.category} ${product.niche} ${product.description} food photograph`;
   try {
     const results = await searchImage(query);
-    const ranked = results.filter((item) => item.url && item.id && !used.has(item.id) && ["cc0","pdm","by","by-sa"].includes(String(item.license).toLowerCase()) && Number(item.width ?? 0) >= 700 && Number(item.height ?? 0) >= 500)
+    const ranked = results.filter((item) => item.url && item.id && !used.has(item.id) && !usedUrls.has(String(item.url).split("?")[0]) && ["cc0","pdm","by","by-sa"].includes(String(item.license).toLowerCase()) && Number(item.width ?? 0) >= 700 && Number(item.height ?? 0) >= 500)
       .map((item) => ({ item, relevance: relevanceScore(product, item) }))
       .filter(({ relevance }) => relevance.nameMatches.length >= 1 && relevance.matches.length >= 2)
       .sort((a, b) => b.relevance.score - a.relevance.score);
-    const selected = ranked[0];
-    if (!selected) {
+    let selected: (typeof ranked)[number] | undefined;
+    let candidate: Record<string, any> | undefined;
+    let bytes: Buffer | undefined;
+    let imageFingerprint: number[] | undefined;
+    for (const option of ranked) {
+      const response = await fetch(option.item.url, { redirect: "follow" });
+      if (!response.ok) continue;
+      const data = Buffer.from(await response.arrayBuffer());
+      if (data.length < 10_000 || data.length > 20_000_000) continue;
+      const hash = createHash("sha256").update(data).digest("hex");
+      if (usedHashes.has(hash)) continue;
+      const fp = await fingerprint(data);
+      if (usedFingerprints.some((old) => hamming(old, fp) <= 5)) continue;
+      selected = option;
+      candidate = option.item;
+      bytes = data;
+      imageFingerprint = fp;
+      break;
+    }
+    if (!selected || !candidate || !bytes || !imageFingerprint) {
       missing.push({ id: product.id, name: product.name, niche: product.niche, reason: "Nenhuma imagem com metadados suficientemente relacionados" });
       console.warn(`Sem imagem coerente: ${product.id} | ${product.name}`);
       await wait(500);
       continue;
     }
-    const candidate = selected.item;
-    const imageResponse = await fetch(candidate.url, { redirect: "follow" });
-    if (!imageResponse.ok) throw new Error(`Download HTTP ${imageResponse.status}`);
-    const bytes = Buffer.from(await imageResponse.arrayBuffer());
-    if (bytes.length < 10_000 || bytes.length > 20_000_000) throw new Error("Tamanho de imagem inválido");
+    
     const filename = `${product.id}.webp`;
     await sharp(bytes).rotate().resize(1200, 1200, { fit: "inside", withoutEnlargement: true }).webp({ quality: 84, effort: 5 }).toFile(path.join(outputDir, filename));
     used.add(candidate.id);
+    usedUrls.add(String(candidate.url).split("?")[0]);
+    usedHashes.add(createHash("sha256").update(bytes).digest("hex"));
+    usedFingerprints.push(imageFingerprint);
     manifest[product.id] = `/menu-products/${filename}`;
     credits.push({ productId: product.id, productName: product.name, category: product.category, niche: product.niche, matchedTerms: selected.relevance.matches, sourceTitle: String(candidate.title ?? ""), creator: String(candidate.creator ?? ""), license: String(candidate.license ?? ""), licenseUrl: String(candidate.license_url ?? ""), sourceUrl: String(candidate.foreign_landing_url ?? ""), imageId: String(candidate.id), attribution: String(candidate.attribution ?? "") });
     completed++;
