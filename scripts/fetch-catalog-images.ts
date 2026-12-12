@@ -165,4 +165,5 @@ await writeFile("src/data/catalog-image-manifest.json", JSON.stringify(manifest,
 await writeFile("public/menu-products/ATTRIBUTION.json", JSON.stringify(credits, null, 2) + "\n");
 await writeFile("public/menu-products/MISSING-IMAGES.json", JSON.stringify(missing, null, 2) + "\n");
 console.log(`Concluído: ${completed} imagens únicas e aprovadas de ${products.length} produtos.`);
-console.log(`Pendentes: ${missing.length}. Não foi usada a mesma foto em dois produtos.`);\nif (completed === 0) throw new Error("Nenhuma imagem foi coletada. Verifique a fonte de imagens e os filtros; não marcar esta execução como sucesso.");
+console.log(`Pendentes: ${missing.length}. Não foi usada a mesma foto em dois produtos.`);
+if (completed === 0) throw new Error("Nenhuma imagem foi coletada. Verifique a fonte de imagens e os filtros; não marcar esta execução como sucesso.");
