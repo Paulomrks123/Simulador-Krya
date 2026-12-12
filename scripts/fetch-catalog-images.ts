@@ -22,7 +22,7 @@ function candidateText(item: Record<string, any>) {
 }
 function relevanceScore(product: any, candidate: Record<string, any>) {
   const text = candidateText(candidate);
-  const keyTokens = [...new Set(tokens(`${product.name} ${product.category} ${product.description}`))];
+  const keyTokens = [...new Set(tokens(`${product.niche} ${product.name} ${product.category} ${product.description}`))];
   const matches = keyTokens.filter((word) => text.includes(word));
   const nameTokens = tokens(product.name);
   const nameMatches = nameTokens.filter((word) => text.includes(word));
@@ -42,9 +42,9 @@ function hamming(a: number[], b: number[]) {
 async function wait(ms: number) { return new Promise((resolve) => setTimeout(resolve, ms)); }
 async function searchImage(query: string) {
   const params = new URLSearchParams({ q: query, license_type: "commercial", category: "photograph", size: "large", filter_dead: "true", page_size: "30" });
-  for (let attempt = 0; attempt < 5; attempt++) {
-    const response = await fetch(`https://api.openverse.org/v1/images/?${params}`, { headers: { "User-Agent": "KRYA-CatalogImageBot/1.0 (licensed food catalog photography)" } });
-    if (response.status === 429 || response.status >= 500) { await wait(2500 * (attempt + 1)); continue; }
+  for (let attempt = 0; attempt < 3; attempt++) {
+    const response = await fetch(`https://api.openverse.org/v1/images/?${params}`, { headers: { "User-Agent": "KRYA-CatalogImageBot/1.0 (licensed food catalog photography)" }, signal: AbortSignal.timeout(20000) });
+    if (response.status === 429 || response.status >= 500) { await wait(1500 * (attempt + 1)); continue; }
     if (!response.ok) throw new Error(`Openverse HTTP ${response.status}`);
     const data = await response.json() as { results?: Array<Record<string, any>> };
     return data.results ?? [];
@@ -66,7 +66,7 @@ for (const product of products) {
     let bytes: Buffer | undefined;
     let imageFingerprint: number[] | undefined;
     for (const option of ranked) {
-      const response = await fetch(option.item.url, { redirect: "follow" });
+      const response = await fetch(option.item.url, { redirect: "follow", signal: AbortSignal.timeout(20000) });
       if (!response.ok) continue;
       const data = Buffer.from(await response.arrayBuffer());
       if (data.length < 10_000 || data.length > 20_000_000) continue;
