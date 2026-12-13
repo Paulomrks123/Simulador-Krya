@@ -1226,3 +1226,34 @@ body,
     filter: none !important;
   }
 }
+
+
+/* CTA principal da landing: WhatsApp compacto em formato de pílula. */
+.intro-page-compact .intro-primary {
+  display: inline-flex;
+  width: fit-content;
+  min-width: 0;
+  min-height: 40px;
+  margin: 18px auto 0;
+  padding: 9px 18px;
+  gap: 8px;
+  grid-template-columns: none;
+  justify-content: center;
+  border: 1px solid #35df78;
+  border-radius: 999px;
+  color: #062b16;
+  background: linear-gradient(180deg, #32e477 0%, #20bd5a 100%);
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.35), 0 5px 14px rgba(37,211,102,.2);
+  text-decoration: none;
+  font-size: 12px;
+}
+.intro-page-compact .intro-primary:hover {
+  border-color: #75f5a6;
+  background: linear-gradient(180deg, #43ed88 0%, #25c765 100%);
+}
+.intro-page-compact .intro-primary:active {
+  transform: translateY(2px);
+}
+.intro-page-compact .intro-primary > span {
+  white-space: nowrap;
+}
