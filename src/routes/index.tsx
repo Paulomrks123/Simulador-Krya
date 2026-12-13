@@ -42,7 +42,6 @@ function Index() {
   const [niche, setNiche] = useState<StoreNiche>("Hamburgueria");
   const [layoutTheme, setLayoutTheme] = useState<LayoutThemeId>("padrao");
   const [contactName, setContactName] = useState("");
-  const [contactPhone, setContactPhone] = useState("");
 
   const [view, setView] = useState<"landing" | "simulator">("landing");
   const [builderOpen, setBuilderOpen] = useState(false);
@@ -66,20 +65,14 @@ function Index() {
       name: storeName.trim() || "Casa do Sabor",
       address: storeAddress.trim() || "Rua das Flores, 123",
       niche,
-      whatsapp: contactPhone.trim() || prev.whatsapp,
       openingHours: NICHE_CATALOGS[niche].defaultHours,
     }));
     setView("simulator");
   };
 
-  const handleContactChange = (nextName: string, nextPhone: string) => {
+  const handleContactChange = (nextName: string) => {
     setContactName(nextName);
-    setContactPhone(nextPhone);
-    setActiveConfig((prev) => ({
-      ...prev,
-      ownerName: nextName.trim(),
-      whatsapp: nextPhone.trim() || "(61) 99308-6986",
-    }));
+    setActiveConfig((prev) => ({ ...prev, ownerName: nextName.trim() }));
   };
 
   return (
@@ -120,7 +113,6 @@ function Index() {
         selectedNiche={view === "simulator" ? activeConfig.niche : niche}
         storeName={view === "simulator" ? activeConfig.name : storeName}
         initialName={contactName}
-        initialPhone={contactPhone}
         onContactChange={handleContactChange}
         onClose={() => setBuilderOpen(false)}
       />
