@@ -36,9 +36,31 @@ export default function LandingConfigurator({
             <span className="intro-card-title-opening">Veja sua loja</span>{" "}
             <span className="intro-card-title-color">pronto</span>
           </h1>
-          <p className="mt-3 max-w-xl text-base font-semibold leading-snug text-orange-400 sm:text-lg">
+          <p className="intro-subtitle-motion mx-auto mt-3 max-w-2xl text-center text-lg font-semibold leading-snug text-orange-400 sm:text-xl md:text-2xl">
             Chega de pagar mensalidade, tenha seu próprio aplicativo.
           </p>
+          <style>{`
+            @keyframes introSubtitleEntrance {
+              from {
+                opacity: 0;
+                transform: translateY(18px);
+                filter: blur(6px);
+              }
+              to {
+                opacity: 1;
+                transform: translateY(0);
+                filter: blur(0);
+              }
+            }
+            .intro-subtitle-motion {
+              animation: introSubtitleEntrance 850ms cubic-bezier(0.22, 1, 0.36, 1) 220ms both;
+            }
+            @media (prefers-reduced-motion: reduce) {
+              .intro-subtitle-motion {
+                animation: none;
+              }
+            }
+          `}</style>
           <section className="intro-config intro-config-motion" aria-label="Dados da loja">
             <div className="intro-config-shine" aria-hidden="true" />
             <div className="intro-config-kicker">
