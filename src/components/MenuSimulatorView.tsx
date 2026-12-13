@@ -616,50 +616,24 @@ export default function MenuSimulatorView({
 
   return (
     <div
-      className={`menu-spotlight-scope min-h-screen flex flex-col overflow-x-clip transition-colors duration-200 ${t.pageBg} ${t.pageText}`}
-      onPointerMove={(event) => {
-        if (event.pointerType === "touch") return;
-        const button = (event.target as HTMLElement).closest("button");
-        if (!button || !event.currentTarget.contains(button) || button.disabled) return;
-        const rect = button.getBoundingClientRect();
-        button.style.setProperty("--spotlight-x", `${event.clientX - rect.left}px`);
-        button.style.setProperty("--spotlight-y", `${event.clientY - rect.top}px`);
-        button.dataset.spotlightActive = "true";
-      }}
-      onPointerLeave={(event) => {
-        event.currentTarget.querySelectorAll<HTMLButtonElement>('button[data-spotlight-active="true"]').forEach((button) => {
-          delete button.dataset.spotlightActive;
-        });
-      }}
-      onPointerDown={(event) => {
-        const button = (event.target as HTMLElement).closest("button");
-        if (!button || !event.currentTarget.contains(button) || button.disabled) return;
-        const rect = button.getBoundingClientRect();
-        button.style.setProperty("--spotlight-x", `${event.clientX - rect.left}px`);
-        button.style.setProperty("--spotlight-y", `${event.clientY - rect.top}px`);
-        button.dataset.spotlightActive = "true";
-      }}
-      onPointerUp={(event) => {
-        const button = (event.target as HTMLElement).closest("button");
-        if (button) delete button.dataset.spotlightActive;
-      }}
+      className={`min-h-screen flex flex-col overflow-x-clip transition-colors duration-200 ${t.pageBg} ${t.pageText}`}
     >
       {/* Sticky Top Navigation Bar (Dark Navy Blue above Hero) */}
       <header className="sticky top-0 z-40 border-b border-blue-400/25 bg-[#08152E] text-white">
-        <div className="max-w-7xl mx-auto px-3 sm:px-6 min-h-12 sm:min-h-14 py-1.5 flex flex-wrap items-center justify-between gap-1.5 sm:gap-5">
-          <div className="flex items-center gap-2 sm:gap-3 min-w-0">
+        <div className="max-w-7xl mx-auto w-full px-2 sm:px-6 h-10 sm:h-12 flex flex-nowrap items-center justify-between gap-1 sm:gap-4">
+          <div className="flex items-center gap-1 sm:gap-3 min-w-0 flex-1">
             <button
               type="button"
               onClick={onBack}
               aria-label="Voltar para página principal"
-              className="inline-flex items-center justify-center w-8 h-9 sm:w-9 rounded-xl text-blue-200 hover:text-white hover:bg-white/10 transition-colors cursor-pointer shrink-0"
+              className="inline-flex items-center justify-center w-7 h-8 sm:w-9 sm:h-9 rounded-lg text-blue-200 hover:text-white hover:bg-white/10 transition-colors cursor-pointer shrink-0"
             >
               <ArrowLeft className="w-4 h-4" />
             </button>
             <button
               type="button"
               onClick={() => scrollToSection("hero")}
-              className="text-sm sm:text-xl font-semibold tracking-tight whitespace-nowrap truncate max-w-[110px] sm:max-w-none text-left text-white cursor-pointer"
+              className="text-xs sm:text-xl font-semibold tracking-tight whitespace-nowrap truncate max-w-[76px] min-[400px]:max-w-[108px] sm:max-w-none text-left text-white cursor-pointer"
               style={{ fontFamily: "var(--font-display)" }}
             >
               {config.name}
@@ -693,11 +667,11 @@ export default function MenuSimulatorView({
             </button>
           </nav>
 
-          <div className="flex items-center gap-1.5 sm:gap-2.5 shrink-0">
+          <div className="flex items-center gap-1 sm:gap-2.5 shrink-0 flex-nowrap">
             <div
               role="group"
               aria-label="Estilos de layout"
-              className="inline-flex items-center p-0.5 sm:p-1 rounded-xl gap-0.5 sm:gap-1 bg-[#050D1E] border border-blue-300/25"
+              className="inline-flex flex-nowrap items-center p-0.5 sm:p-1 rounded-lg gap-0 sm:gap-1 bg-[#050D1E] border border-blue-300/25 shrink-0"
             >
               {LAYOUT_THEMES.map((item) => {
                 const isActive = layoutTheme === item.id;
@@ -709,7 +683,7 @@ export default function MenuSimulatorView({
                     aria-pressed={isActive}
                     aria-label={`${item.number}. ${item.label}`}
                     title={`${item.number}. ${item.label}`}
-                    className={`w-8 h-8 sm:w-9 sm:h-9 rounded-lg text-xs sm:text-sm tabular-nums transition-all cursor-pointer flex items-center justify-center ${
+                    className={`w-7 h-7 sm:w-9 sm:h-9 rounded-md sm:rounded-lg text-[11px] sm:text-sm tabular-nums transition-all cursor-pointer flex items-center justify-center ${
                       isActive
                         ? "bg-white text-[#08152E] font-bold shadow-xs"
                         : "text-blue-200 hover:text-white hover:bg-white/10 font-medium"
@@ -725,7 +699,7 @@ export default function MenuSimulatorView({
               type="button"
               onClick={() => setCartOpen(true)}
               aria-label={`Abrir sacola com ${totalCount} itens`}
-              className="cta-blue inline-flex items-center gap-1 sm:gap-2 rounded-xl border border-blue-400/35 px-2.5 sm:px-4 py-1.5 text-xs sm:text-sm font-semibold text-white shadow-xs transition-opacity whitespace-nowrap shrink-0 min-h-[36px] cursor-pointer"
+              className="cta-blue inline-flex items-center gap-1 sm:gap-2 rounded-xl border border-blue-400/35 px-2 sm:px-4 py-1 text-[11px] sm:text-sm font-semibold text-white shadow-xs transition-opacity whitespace-nowrap shrink-0 min-h-[30px] sm:min-h-[36px] cursor-pointer"
             >
               <ShoppingBag aria-hidden="true" className="w-4 h-4" />
               <span className="hidden min-[360px]:inline">Sacola</span>
