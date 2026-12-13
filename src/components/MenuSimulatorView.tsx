@@ -621,51 +621,16 @@ export default function MenuSimulatorView({
       {/* Sticky Top Navigation Bar (Dark Navy Blue above Hero) */}
       <header className="sticky top-0 z-40 border-b border-blue-400/25 bg-[#08152E] text-white">
         <div className="max-w-7xl mx-auto w-full px-2 sm:px-6 h-10 sm:h-12 flex flex-nowrap items-center justify-between gap-1 sm:gap-4">
-          <div className="flex items-center gap-1 sm:gap-3 min-w-0 flex-1">
+          <div className="flex items-center min-w-0 flex-1">
             <button
               type="button"
               onClick={onBack}
               aria-label="Voltar para página principal"
-              className="inline-flex items-center justify-center w-7 h-8 sm:w-9 sm:h-9 rounded-lg text-blue-200 hover:text-white hover:bg-white/10 transition-colors cursor-pointer shrink-0"
+              className="inline-flex items-center justify-center w-8 h-8 sm:w-9 sm:h-9 rounded-lg text-white hover:bg-white/10 transition-colors cursor-pointer shrink-0"
             >
-              <ArrowLeft className="w-4 h-4" />
-            </button>
-            <button
-              type="button"
-              onClick={() => scrollToSection("hero")}
-              className="text-xs sm:text-xl font-semibold tracking-tight whitespace-nowrap truncate max-w-[76px] min-[400px]:max-w-[108px] sm:max-w-none text-left text-white cursor-pointer"
-              style={{ fontFamily: "var(--font-display)" }}
-            >
-              {config.name}
+              <ArrowLeft aria-hidden="true" className="w-5 h-5 sm:w-[22px] sm:h-[22px]" strokeWidth={3} />
             </button>
           </div>
-
-          <nav
-            aria-label="Navegação principal"
-            className="hidden md:flex items-center gap-6 text-sm font-medium text-blue-100/80"
-          >
-            <button
-              type="button"
-              onClick={() => scrollToSection("destaques")}
-              className="hover:text-white transition-colors whitespace-nowrap shrink-0 hover:underline underline-offset-4 cursor-pointer"
-            >
-              Destaques
-            </button>
-            <button
-              type="button"
-              onClick={() => scrollToSection("catalogo")}
-              className="hover:text-white transition-colors whitespace-nowrap shrink-0 hover:underline underline-offset-4 cursor-pointer"
-            >
-              Catálogo
-            </button>
-            <button
-              type="button"
-              onClick={onBack}
-              className="hover:text-white transition-colors whitespace-nowrap shrink-0 hover:underline underline-offset-4 cursor-pointer"
-            >
-              Ajustar dados
-            </button>
-          </nav>
 
           <div className="flex items-center gap-1 sm:gap-2.5 shrink-0 flex-nowrap">
             <div
@@ -702,7 +667,6 @@ export default function MenuSimulatorView({
               className="cta-blue inline-flex items-center gap-1 sm:gap-2 rounded-xl border border-blue-400/35 px-2 sm:px-4 py-1 text-[11px] sm:text-sm font-semibold text-white shadow-xs transition-opacity whitespace-nowrap shrink-0 min-h-[30px] sm:min-h-[36px] cursor-pointer"
             >
               <ShoppingBag aria-hidden="true" className="w-4 h-4" />
-              <span className="hidden min-[360px]:inline">Sacola</span>
               <span className="tabular-nums">({totalCount})</span>
             </button>
           </div>
