@@ -1228,8 +1228,8 @@ body,
 }
 
 
-/* CTA principal da landing: WhatsApp compacto em formato de pílula. */
-.intro-page-compact .intro-primary {
+/* CTA de WhatsApp no botão inferior da landing. */
+.intro-page-compact .intro-whatsapp-secondary {
   display: inline-flex;
   width: fit-content;
   min-width: 0;
@@ -1247,13 +1247,13 @@ body,
   text-decoration: none;
   font-size: 12px;
 }
-.intro-page-compact .intro-primary:hover {
+.intro-page-compact .intro-whatsapp-secondary:hover {
   border-color: #75f5a6;
   background: linear-gradient(180deg, #43ed88 0%, #25c765 100%);
 }
-.intro-page-compact .intro-primary:active {
+.intro-page-compact .intro-whatsapp-secondary:active {
   transform: translateY(2px);
 }
-.intro-page-compact .intro-primary > span {
+.intro-page-compact .intro-whatsapp-secondary > span {
   white-space: nowrap;
 }
