@@ -89,7 +89,7 @@ export default function LandingConfigurator({
                 </div>
               </div>
               <button type="submit" className="intro-primary">
-                <span>Criar minha loja</span>
+                <span>Catálogo escolhido</span>
                 <ArrowRight size={19} aria-hidden="true" />
               </button>
               <p className="intro-form-assurance">
