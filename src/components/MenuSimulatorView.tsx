@@ -838,91 +838,9 @@ export default function MenuSimulatorView({
             </div>
           </div>
 
-          {/* Store Info Strip */}
-          <div
-            className={`relative z-20 border-b transition-colors ${t.infoStripBg} ${t.infoStripBorder}`}
-          >
-            <div className="max-w-7xl mx-auto px-4 sm:px-6 py-3.5 sm:py-4 flex flex-col lg:flex-row lg:items-center lg:justify-between gap-3">
-              <div
-                className={`grid grid-cols-1 sm:grid-cols-3 gap-2.5 sm:gap-6 text-xs sm:text-sm ${t.mutedText}`}
-              >
-                <div className="flex items-center gap-2">
-                  <MapPin aria-hidden="true" className={`w-4 h-4 shrink-0 ${t.infoIcon}`} />
-                  <span className="truncate">{config.address}</span>
-                </div>
-                <div className="flex items-center gap-2">
-                  <Clock aria-hidden="true" className={`w-4 h-4 shrink-0 ${t.infoIcon}`} />
-                  <span className="truncate">{config.openingHours}</span>
-                </div>
-                <div className={`tabular-nums font-medium ${t.headingText}`}>
-                  Entrega {config.estimatedMinutes} · Frete grátis acima de{" "}
-                  {formatBRL(config.freeDeliveryMin)}
-                </div>
-              </div>
 
-              <button
-                type="button"
-                onClick={onBack}
-                className={`sm:hidden self-start text-xs font-medium underline underline-offset-4 cursor-pointer ${t.headingText}`}
-              >
-                Ajustar dados da loja
-              </button>
-            </div>
-          </div>
         </section>
       )}
-
-      {/* Categories Bar Immediately Below Hero (All Menus & All 3 Layouts) */}
-      <section
-        aria-label="Categorias do cardápio"
-        className={`border-b transition-colors ${t.switcherBarBg} ${t.switcherBarBorder}`}
-      >
-        <div className="max-w-7xl mx-auto px-3 sm:px-6 py-3 sm:py-3.5 flex flex-wrap items-center gap-2 sm:gap-2.5">
-          <span
-            className={`text-xs font-semibold shrink-0 pr-1 ${t.sectionSubtext}`}
-          >
-            Categorias:
-          </span>
-
-          <button
-            type="button"
-            onClick={() => {
-              onChangeFilters({ category: "all", offers: false });
-              scrollToSection("catalogo");
-            }}
-            className={`px-3.5 py-2 text-xs sm:text-sm font-medium ${
-              isMinimal ? "rounded-md" : "rounded-xl"
-            } transition-colors whitespace-normal text-center min-h-[38px] cursor-pointer ${
-              selectedCategory === "all" && !onlyOffers ? t.tabActive : t.tabInactive
-            }`}
-          >
-            Todos ({catalog.items.length})
-          </button>
-
-          {catalog.categories.map((cat) => {
-            const count = catalog.items.filter((i) => i.category === cat).length;
-            if (count === 0) return null;
-            const isSelected = selectedCategory === cat;
-            return (
-              <button
-                key={`hero-cat-${cat}`}
-                type="button"
-                onClick={() => {
-                  onChangeFilters({ category: cat, offers: false });
-                  scrollToSection("catalogo");
-                }}
-                className={`px-3.5 py-2 text-xs sm:text-sm font-medium ${
-                  isMinimal ? "rounded-md" : "rounded-xl"
-                } transition-colors whitespace-nowrap shrink-0 min-h-[38px] cursor-pointer ${
-                  isSelected ? t.tabActive : t.tabInactive
-                }`}
-              >
-                {cat} ({count})
-              </button>
-            );
-          })}
-        </div>
-      </section>
 
       {/* Main Catalog Content */}
       <main className="flex-1 max-w-7xl w-full mx-auto px-3 sm:px-6 pb-8 sm:pb-12">
