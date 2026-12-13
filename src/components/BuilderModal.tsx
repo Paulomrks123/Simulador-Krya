@@ -64,6 +64,7 @@ export default function BuilderModal({
       "",
       "Gostei desse catálogo",
       "vamos personalizar para ficar a cara da minha empresa",
+    ];
     return `https://wa.me/5561993086986?text=${encodeURIComponent(lines.join("\n"))}`;
   }, [activeLayoutSpec, selectedNiche, storeName, personName]);
 
