@@ -713,16 +713,6 @@ export default function MenuSimulatorView({
                 </button>
               </div>
 
-              <div className="pt-4 border-t border-[#D6DFD9] grid grid-cols-1 sm:grid-cols-2 gap-2.5 text-xs sm:text-sm text-[#475569]">
-                <div className="flex items-center gap-2">
-                  <MapPin aria-hidden="true" className="w-4 h-4 shrink-0 text-[#0F5132]" />
-                  <span className="truncate">{config.address}</span>
-                </div>
-                <div className="flex items-center gap-2">
-                  <Clock aria-hidden="true" className="w-4 h-4 shrink-0 text-[#0F5132]" />
-                  <span className="truncate">{config.openingHours}</span>
-                </div>
-              </div>
             </div>
 
             <div className="lg:col-span-6">
@@ -742,12 +732,6 @@ export default function MenuSimulatorView({
                   ) : (
                     <div className="w-full h-full bg-[#D6DFD9]" />
                   )}
-                </div>
-                <div className="px-4 py-3 bg-[#F5F8F6] border-t border-[#D6DFD9] flex flex-wrap items-center justify-between gap-2 text-xs text-[#475569] tabular-nums">
-                  <span className="font-semibold text-[#0F172A]">
-                    {initials} · Entrega {config.estimatedMinutes}
-                  </span>
-                  <span>Frete grátis acima de {formatBRL(config.freeDeliveryMin)}</span>
                 </div>
               </div>
             </div>
@@ -795,16 +779,6 @@ export default function MenuSimulatorView({
               >
                 Personalize variações e monte seu pedido em segundos
               </p>
-              <div className="mt-3 pt-3 border-t border-white/15 flex items-center justify-between text-xs text-stone-200 tabular-nums">
-                <span>Entrega {config.estimatedMinutes}</span>
-                <button
-                  type="button"
-                  onClick={() => scrollToSection("catalogo")}
-                  className="underline underline-offset-4 hover:text-white font-medium cursor-pointer"
-                >
-                  Ver itens
-                </button>
-              </div>
             </div>
 
             {/* Bottom-left hero text */}
