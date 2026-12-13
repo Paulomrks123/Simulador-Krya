@@ -100,7 +100,7 @@ export default function BuilderModal({
               Construa sua loja
             </h2>
             <p className="mt-2 text-base sm:text-lg font-semibold leading-snug text-[#F4F2ED]">
-              Chega de pagar mensalidade, quero personalizar meu próprio aplicativo.
+              Coloque seu nome e deixe o resto por nossa conta.
             </p>
           </div>
           <button
