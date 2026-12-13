@@ -1115,3 +1115,32 @@
     filter: none;
   }
 }
+
+/* Cardápios responsivos: nenhuma seção pode deslocar a página lateralmente. */
+html,
+body,
+#root {
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  overflow-x: clip;
+}
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+@supports not (overflow: clip) {
+  html, body, #root { overflow-x: hidden; }
+}
+@media (max-width: 640px) {
+  .intro-shell { width: calc(100% - 32px); }
+  .intro-topbar { min-height: 72px; gap: 12px; }
+  .intro-main { padding: 42px 0 38px; gap: 28px; }
+  .intro-title { font-size: clamp(38px, 10vw, 54px); overflow-wrap: anywhere; }
+  .intro-config { min-width: 0; width: 100%; }
+  .intro-footer { flex-wrap: wrap; }
+}
+@media (max-width: 380px) {
+  .intro-shell { width: calc(100% - 24px); }
+  .intro-wordmark { font-size: 12px; }
+  .intro-title { font-size: clamp(34px, 9.5vw, 42px); }
+}
