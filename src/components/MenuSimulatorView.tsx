@@ -1286,7 +1286,7 @@ export default function MenuSimulatorView({
               >
                 <MessageCircle aria-hidden="true" className="w-5 h-5 shrink-0 opacity-90" />
                 <span className="text-center leading-snug whitespace-nowrap">
-                  Quero criar minha página
+                  Catálogo escolhido
                 </span>
                 <ArrowRight aria-hidden="true" className="w-5 h-5 shrink-0 stroke-[2.2]" />
               </button>
