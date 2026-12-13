@@ -1178,10 +1178,10 @@ export default function MenuSimulatorView({
               <button
                 type="button"
                 onClick={onOpenEditor}
-                className="inline-flex min-h-[58px] w-full max-w-sm items-center justify-center gap-3 rounded-full border border-[#25D366]/40 bg-[#25D366] px-8 py-4 text-base sm:text-lg font-bold text-[#062B16] shadow-lg shadow-[#25D366]/20 transition-all duration-200 hover:bg-[#20BD5A] hover:shadow-xl active:scale-[0.98] cursor-pointer"
+                className="inline-flex min-h-[48px] w-auto min-w-[210px] max-w-xs items-center justify-center gap-2 rounded-full border border-[#25D366]/40 bg-[#25D366] px-6 py-3 text-sm sm:text-base font-bold text-[#062B16] shadow-md shadow-[#25D366]/20 transition-all duration-200 hover:bg-[#20BD5A] hover:shadow-lg active:scale-[0.98] cursor-pointer"
               >
                 <MessageCircle aria-hidden="true" className="h-5 w-5 shrink-0" />
-                <span>Quero meu catálogo</span>
+                <span>Construa minha loja</span>
               </button>
             </div>
           </div>
