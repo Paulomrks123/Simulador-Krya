@@ -982,7 +982,7 @@
 
 /* The streamlined home keeps the title and store configurator together. */
 .intro-page-compact .intro-shell {
-  width: min(440px, 100%);
+  width: min(400px, 100%);
   padding-inline: clamp(12px, 4vw, 20px);
 }
 .intro-page-compact .intro-main {
@@ -990,17 +990,17 @@
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  gap: clamp(20px, 4vw, 28px);
+  gap: clamp(14px, 3vw, 20px);
   min-height: 100svh;
-  padding-top: max(24px, env(safe-area-inset-top));
-  padding-bottom: max(28px, env(safe-area-inset-bottom));
+  padding-top: max(18px, env(safe-area-inset-top));
+  padding-bottom: max(22px, env(safe-area-inset-bottom));
 }
 .intro-card-title {
   width: 100%;
   margin: 0;
   text-align: center;
   font-family: var(--font-display);
-  font-size: clamp(30px, 7.5vw, 46px);
+  font-size: clamp(26px, 7vw, 40px);
   font-weight: 500;
   line-height: 1.15;
   letter-spacing: -0.035em;
@@ -1028,11 +1028,24 @@
 }
 .intro-page-compact .intro-config {
   width: 100%;
-  padding: clamp(16px, 5vw, 30px);
+  padding: clamp(14px, 4vw, 24px);
+  border-radius: 18px;
+}
+.intro-page-compact .intro-form > div {
+  margin-bottom: 12px;
+}
+.intro-page-compact .intro-form input,
+.intro-page-compact .intro-form select {
+  height: 44px;
+  padding-left: 11px;
+}
+.intro-page-compact .intro-select svg {
+  top: 14px;
 }
 .intro-page-compact .intro-form label {
-  font-size: 12px;
+  font-size: 11px;
   line-height: 1.5;
+  margin-bottom: 6px;
 }
 .intro-page-compact .intro-form-assurance,
 .intro-page-compact .intro-contact-note {
@@ -1041,12 +1054,21 @@
 }
 .intro-page-compact .intro-primary,
 .intro-page-compact .intro-secondary {
-  font-size: 14px;
-  gap: 8px;
+  min-height: 48px;
+  padding: 11px 10px;
+  font-size: 13px;
+  gap: 6px;
+}
+.intro-page-compact .intro-primary {
+  margin-top: 18px;
+}
+.intro-page-compact .intro-form-assurance {
+  margin: 9px 0 16px;
 }
 .intro-page-compact .intro-config-kicker {
   flex-wrap: wrap;
   gap: 8px;
+  margin-bottom: 14px;
 }
 .intro-page-compact .intro-light {
   animation: none;
