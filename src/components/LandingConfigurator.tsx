@@ -8,7 +8,6 @@ interface LandingConfiguratorProps {
   onChangeStoreName: (value: string) => void;
   onChangeStoreAddress: (value: string) => void;
   onChangeNiche: (value: StoreNiche) => void;
-  onCreateStore: () => void;
   onOpenBuilderCard: () => void;
 }
 
@@ -19,7 +18,6 @@ export default function LandingConfigurator({
   onChangeStoreName,
   onChangeStoreAddress,
   onChangeNiche,
-  onCreateStore,
   onOpenBuilderCard,
 }: LandingConfiguratorProps) {
   return (
@@ -113,10 +111,16 @@ export default function LandingConfigurator({
                   <ChevronDown size={16} aria-hidden="true" />
                 </div>
               </div>
-              <button type="submit" className="intro-primary">
-                <span>Criar minha loja</span>
-                <ArrowRight size={19} aria-hidden="true" />
-              </button>
+              <a
+                href="https://wa.me/5561993086986"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="intro-primary"
+                aria-label="Falar no WhatsApp"
+              >
+                <MessageCircle size={17} aria-hidden="true" />
+                <span>Falar no WhatsApp</span>
+              </a>
               <p className="intro-form-assurance">
                 <Check size={12} aria-hidden="true" />
                 <span>Grátis para experimentar · Sem cadastro</span>
