@@ -646,7 +646,7 @@ export default function MenuSimulatorView({
     >
       {/* Sticky Top Navigation Bar (Dark Navy Blue above Hero) */}
       <header className="sticky top-0 z-40 border-b border-blue-400/25 bg-[#08152E] text-white">
-        <div className="max-w-7xl mx-auto px-3 sm:px-6 min-h-14 sm:min-h-16 py-2 flex flex-wrap items-center justify-between gap-2 sm:gap-6">
+        <div className="max-w-7xl mx-auto px-3 sm:px-6 min-h-12 sm:min-h-14 py-1.5 flex flex-wrap items-center justify-between gap-1.5 sm:gap-5">
           <div className="flex items-center gap-2 sm:gap-3 min-w-0">
             <button
               type="button"
@@ -725,7 +725,7 @@ export default function MenuSimulatorView({
               type="button"
               onClick={() => setCartOpen(true)}
               aria-label={`Abrir sacola com ${totalCount} itens`}
-              className="cta-blue inline-flex items-center gap-1 sm:gap-2 rounded-xl border border-blue-400/35 px-2.5 sm:px-4 py-2 text-xs sm:text-sm font-semibold text-white shadow-xs transition-opacity whitespace-nowrap shrink-0 min-h-[40px] cursor-pointer"
+              className="cta-blue inline-flex items-center gap-1 sm:gap-2 rounded-xl border border-blue-400/35 px-2.5 sm:px-4 py-1.5 text-xs sm:text-sm font-semibold text-white shadow-xs transition-opacity whitespace-nowrap shrink-0 min-h-[36px] cursor-pointer"
             >
               <ShoppingBag aria-hidden="true" className="w-4 h-4" />
               <span className="hidden min-[360px]:inline">Sacola</span>
