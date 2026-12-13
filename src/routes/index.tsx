@@ -58,18 +58,6 @@ function Index() {
     estimatedMinutes: "35–50 min",
   });
 
-  const handleCreateStore = () => {
-    setActiveConfig((prev) => ({
-      ...prev,
-      ownerName: contactName.trim() || prev.ownerName || "",
-      name: storeName.trim() || "Casa do Sabor",
-      address: storeAddress.trim() || "Rua das Flores, 123",
-      niche,
-      openingHours: NICHE_CATALOGS[niche].defaultHours,
-    }));
-    setView("simulator");
-  };
-
   const handleContactChange = (nextName: string) => {
     setContactName(nextName);
     setActiveConfig((prev) => ({ ...prev, ownerName: nextName.trim() }));
@@ -85,7 +73,6 @@ function Index() {
           onChangeStoreName={setStoreName}
           onChangeStoreAddress={setStoreAddress}
           onChangeNiche={setNiche}
-          onCreateStore={handleCreateStore}
           onOpenBuilderCard={() => setBuilderOpen(true)}
         />
       ) : (
