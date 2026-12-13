@@ -124,17 +124,16 @@ export default function LandingConfigurator({
               <div className="intro-form-divider">
                 <span>Prefere uma mãozinha?</span>
               </div>
-              <a
-                href="https://wa.me/5561993086986"
-                target="_blank"
-                rel="noopener noreferrer"
+              <button
+                type="button"
+                onClick={onOpenBuilderCard}
                 className="intro-secondary intro-whatsapp-secondary"
                 aria-label="Falar no WhatsApp"
               >
                 <MessageCircle size={18} aria-hidden="true" />
                 <span>Falar no WhatsApp</span>
                 <ArrowRight size={16} aria-hidden="true" />
-              </a>
+              </button>
               <p className="intro-contact-note">
                 Deixe seus dados e envie sua ideia pelo WhatsApp.
               </p>
