@@ -620,13 +620,13 @@ export default function MenuSimulatorView({
     >
       {/* Sticky Top Navigation Bar (Dark Navy Blue above Hero) */}
       <header className="sticky top-0 z-40 border-b border-blue-400/25 bg-[#08152E] text-white">
-        <div className="max-w-7xl mx-auto w-full px-2 sm:px-6 h-10 sm:h-12 flex flex-nowrap items-center justify-between gap-1 sm:gap-4">
+        <div className="max-w-7xl mx-auto w-full px-2 sm:px-6 min-h-11 sm:min-h-12 flex flex-nowrap items-center justify-between gap-1.5 sm:gap-4">
           <div className="flex items-center min-w-0 flex-1">
             <button
               type="button"
               onClick={onBack}
               aria-label="Voltar para página principal"
-              className="inline-flex items-center justify-center w-8 h-8 sm:w-9 sm:h-9 rounded-lg text-white hover:bg-white/10 transition-colors cursor-pointer shrink-0"
+              className="inline-flex items-center justify-center w-9 h-9 sm:w-10 sm:h-10 rounded-lg text-white hover:bg-white/10 transition-colors cursor-pointer shrink-0"
             >
               <ArrowLeft aria-hidden="true" className="w-5 h-5 sm:w-[22px] sm:h-[22px]" strokeWidth={3} />
             </button>
@@ -636,9 +636,9 @@ export default function MenuSimulatorView({
             <div
               role="group"
               aria-label="Estilos de layout"
-              className="inline-flex flex-nowrap items-center p-0.5 sm:p-1 rounded-lg gap-0 sm:gap-1 bg-[#062B16] border border-emerald-400/35 shrink-0"
+              className="inline-flex flex-nowrap items-center p-0.5 sm:p-1 rounded-lg gap-0.5 sm:gap-1 bg-[#062B16] border border-emerald-400/35 shrink-0"
             >
-              <span className="px-1 sm:px-2 text-[9px] sm:text-xs font-semibold uppercase tracking-wide text-blue-200">
+              <span className="hidden min-[360px]:inline px-1 sm:px-2 text-[9px] sm:text-xs font-semibold uppercase tracking-wide text-blue-200">
                 Modelos
               </span>
               {LAYOUT_THEMES.map((item) => {
@@ -651,7 +651,7 @@ export default function MenuSimulatorView({
                     aria-pressed={isActive}
                     aria-label={`${item.number}. ${item.label}`}
                     title={`${item.number}. ${item.label}`}
-                    className={`w-7 h-7 sm:w-9 sm:h-9 rounded-md sm:rounded-lg text-[11px] sm:text-sm tabular-nums transition-all cursor-pointer flex items-center justify-center ${
+                    className={`w-8 h-8 sm:w-9 sm:h-9 rounded-md sm:rounded-lg text-xs sm:text-sm tabular-nums transition-all cursor-pointer flex items-center justify-center ${
                       isActive
                         ? "bg-[#25D366] text-[#062B16] font-bold shadow-xs ring-1 ring-emerald-200/70"
                         : "text-emerald-200 hover:text-white hover:bg-emerald-500/20 font-medium"
@@ -667,7 +667,7 @@ export default function MenuSimulatorView({
               type="button"
               onClick={() => setCartOpen(true)}
               aria-label={`Abrir sacola com ${totalCount} itens`}
-              className="cta-blue inline-flex items-center gap-1 sm:gap-2 rounded-xl border border-blue-400/35 px-2 sm:px-4 py-1 text-[11px] sm:text-sm font-semibold text-white shadow-xs transition-opacity whitespace-nowrap shrink-0 min-h-[30px] sm:min-h-[36px] cursor-pointer"
+              className="cta-blue inline-flex items-center gap-1 sm:gap-2 rounded-xl border border-blue-400/35 px-2.5 sm:px-4 py-1.5 text-xs sm:text-sm font-semibold text-white shadow-xs transition-opacity whitespace-nowrap shrink-0 min-h-9 sm:min-h-[40px] cursor-pointer"
             >
               <ShoppingBag aria-hidden="true" className="w-4 h-4" />
               <span className="tabular-nums">({totalCount})</span>
@@ -742,7 +742,7 @@ export default function MenuSimulatorView({
         </section>
       ) : (
         <section id="hero" className="relative overflow-hidden">
-          <div className="relative min-h-[400px] sm:min-h-[520px] lg:min-h-[580px] flex items-end overflow-hidden bg-[#1C1917]">
+          <div className="relative min-h-[420px] min-[420px]:min-h-[460px] sm:min-h-[520px] lg:min-h-[580px] flex items-end overflow-hidden bg-[#1C1917]">
             {!heroImgFailed ? (
               <img
                 src={catalog.heroImage}
@@ -785,10 +785,10 @@ export default function MenuSimulatorView({
             </div>
 
             {/* Bottom-left hero text */}
-            <div className="relative z-10 w-full max-w-7xl mx-auto px-4 sm:px-6 py-8 sm:py-16">
+            <div className="relative z-10 w-full max-w-7xl mx-auto px-4 sm:px-6 py-7 min-[420px]:py-9 sm:py-16">
               <div className="max-w-2xl text-white">
                 <h1
-                  className="mt-2 sm:mt-3 text-3xl sm:text-5xl lg:text-6xl font-semibold tracking-tight leading-[1.08]"
+                  className="mt-2 sm:mt-3 text-[clamp(1.75rem,8vw,3rem)] sm:text-5xl lg:text-6xl font-semibold tracking-tight leading-[1.08] break-words [overflow-wrap:anywhere]"
                   style={{ fontFamily: "var(--font-display)" }}
                 >
                   {config.name}
@@ -840,7 +840,7 @@ export default function MenuSimulatorView({
               className={
                 isMinimal
                   ? "grid grid-cols-1 md:grid-cols-2 gap-3 sm:gap-4"
-                  : "grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-2.5 sm:gap-5"
+                  : "grid grid-cols-1 min-[420px]:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3 sm:gap-5"
               }
             >
               {featuredItems.map((item) => renderProductCard(item))}
@@ -992,7 +992,7 @@ export default function MenuSimulatorView({
               className={
                 isMinimal
                   ? "grid grid-cols-1 md:grid-cols-2 gap-3 sm:gap-4"
-                  : "grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-2.5 sm:gap-5"
+                  : "grid grid-cols-1 min-[420px]:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3 sm:gap-5"
               }
             >
               {filteredItems.map((item) => renderProductCard(item))}
