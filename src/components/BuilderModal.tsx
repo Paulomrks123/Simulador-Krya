@@ -91,7 +91,7 @@ export default function BuilderModal({
         onClick={(e) => e.stopPropagation()}
       >
         <div className="flex items-start justify-between gap-4">
-          <div>
+          <div className="flex-1 text-center">
             <h2
               id="builder-modal-title"
               className="text-[22px] font-bold text-[#F4F2ED] leading-tight"
@@ -99,11 +99,8 @@ export default function BuilderModal({
             >
               Construa sua loja
             </h2>
-            <p className="mt-2 text-lg sm:text-xl font-extrabold leading-tight tracking-wide text-orange-400">
-              Quero personalizar meu cardápio
-            </p>
-            <p className="mt-1 text-sm sm:text-base font-semibold leading-snug text-[#F4F2ED]">
-              Chega de pagar mensalidade, tenha seu próprio aplicativo.
+            <p className="mt-2 text-base sm:text-lg font-semibold leading-snug text-[#F4F2ED]">
+              Chega de pagar mensalidade, quero personalizar meu próprio aplicativo.
             </p>
           </div>
           <button
