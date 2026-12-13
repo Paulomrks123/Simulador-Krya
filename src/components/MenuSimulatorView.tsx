@@ -1246,7 +1246,7 @@ export default function MenuSimulatorView({
             viewBox="0 0 1200 120"
             preserveAspectRatio="none"
             aria-hidden="true"
-            className="absolute bottom-0 left-0 w-full h-full text-[#154DA8]/35"
+            className="absolute bottom-0 left-0 w-[200%] h-full text-[#154DA8]/35 animate-wave-slow"
           >
             <path
               d="M0,56 C150,104 150,8 300,56 C450,104 450,8 600,56 C750,104 750,8 900,56 C1050,104 1050,8 1200,56 L1200,120 L0,120 Z"
@@ -1257,7 +1257,7 @@ export default function MenuSimulatorView({
             viewBox="0 0 1200 120"
             preserveAspectRatio="none"
             aria-hidden="true"
-            className="absolute bottom-0 left-0 w-full h-[88%] text-[#0A162B]"
+            className="absolute bottom-0 left-0 w-[200%] h-[88%] text-[#0A162B] animate-wave-reverse"
           >
             <path
               d="M0,62 C150,14 150,110 300,62 C450,14 450,110 600,62 C750,14 750,110 900,62 C1050,14 1050,110 1200,62 L1200,120 L0,120 Z"
