@@ -102,6 +102,9 @@ export default function BuilderModal({
             <p className="mt-2 text-lg sm:text-xl font-extrabold leading-tight tracking-wide text-orange-400">
               Quero personalizar meu cardápio
             </p>
+            <p className="mt-1 text-sm sm:text-base font-semibold leading-snug text-[#F4F2ED]">
+              Chega de pagar mensalidade, tenha seu próprio aplicativo.
+            </p>
           </div>
           <button
             type="button"
