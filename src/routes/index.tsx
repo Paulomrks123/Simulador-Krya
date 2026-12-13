@@ -40,7 +40,7 @@ function Index() {
   const [storeName, setStoreName] = useState("");
   const [storeAddress, setStoreAddress] = useState("");
   const [niche, setNiche] = useState<StoreNiche>("Hamburgueria");
-  const [layoutTheme, setLayoutTheme] = useState<LayoutThemeId>("padrao");
+  const [layoutTheme, setLayoutTheme] = useState<LayoutThemeId>("luxo");
   const [contactName, setContactName] = useState("");
 
   const [view, setView] = useState<"landing" | "simulator">("landing");
