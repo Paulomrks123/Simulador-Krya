@@ -620,7 +620,7 @@ export default function MenuSimulatorView({
     >
       {/* Sticky Top Navigation Bar (Dark Navy Blue above Hero) */}
       <header className="sticky top-0 z-40 border-b border-blue-400/25 bg-[#08152E] text-white">
-        <div className="max-w-7xl mx-auto px-3 sm:px-6 h-14 sm:h-16 flex items-center justify-between gap-2 sm:gap-6">
+        <div className="max-w-7xl mx-auto px-3 sm:px-6 min-h-14 sm:min-h-16 py-2 flex flex-wrap items-center justify-between gap-2 sm:gap-6">
           <div className="flex items-center gap-2 sm:gap-3 min-w-0">
             <button
               type="button"
@@ -913,9 +913,9 @@ export default function MenuSimulatorView({
         aria-label="Categorias do cardápio"
         className={`border-b transition-colors ${t.switcherBarBg} ${t.switcherBarBorder}`}
       >
-        <div className="max-w-7xl mx-auto px-3 sm:px-6 py-3 sm:py-3.5 flex items-center gap-2 sm:gap-2.5 overflow-x-auto">
+        <div className="max-w-7xl mx-auto px-3 sm:px-6 py-3 sm:py-3.5 flex flex-wrap items-center gap-2 sm:gap-2.5">
           <span
-            className={`text-xs font-semibold whitespace-nowrap shrink-0 pr-1 ${t.sectionSubtext}`}
+            className={`text-xs font-semibold shrink-0 pr-1 ${t.sectionSubtext}`}
           >
             Categorias:
           </span>
@@ -928,7 +928,7 @@ export default function MenuSimulatorView({
             }}
             className={`px-3.5 py-2 text-xs sm:text-sm font-medium ${
               isMinimal ? "rounded-md" : "rounded-xl"
-            } transition-colors whitespace-nowrap shrink-0 min-h-[38px] cursor-pointer ${
+            } transition-colors whitespace-normal text-center min-h-[38px] cursor-pointer ${
               selectedCategory === "all" && !onlyOffers ? t.tabActive : t.tabInactive
             }`}
           >
@@ -1078,14 +1078,14 @@ export default function MenuSimulatorView({
           <div
             role="tablist"
             aria-label="Filtrar por categoria"
-            className={`flex items-center gap-2 overflow-x-auto pb-4 mb-6 border-b ${t.divider}`}
+            className={`flex flex-wrap items-center gap-2 pb-4 mb-6 border-b ${t.divider}`}
           >
             <button
               type="button"
               role="tab"
               aria-selected={selectedCategory === "all"}
               onClick={() => setSelectedCategory("all")}
-              className={`px-4 py-2 text-xs sm:text-sm font-medium rounded-xl transition-colors whitespace-nowrap shrink-0 min-h-[40px] cursor-pointer ${
+              className={`px-4 py-2 text-xs sm:text-sm font-medium rounded-xl transition-colors whitespace-normal text-center min-h-[40px] cursor-pointer ${
                 selectedCategory === "all" ? t.tabActive : t.tabInactive
               }`}
             >
@@ -1282,7 +1282,7 @@ export default function MenuSimulatorView({
             viewBox="0 0 1200 120"
             preserveAspectRatio="none"
             aria-hidden="true"
-            className="animate-wave-slow absolute bottom-0 left-0 w-[200%] h-full text-[#154DA8]/35"
+            className="absolute bottom-0 left-0 w-full h-full text-[#154DA8]/35"
           >
             <path
               d="M0,56 C150,104 150,8 300,56 C450,104 450,8 600,56 C750,104 750,8 900,56 C1050,104 1050,8 1200,56 L1200,120 L0,120 Z"
@@ -1293,7 +1293,7 @@ export default function MenuSimulatorView({
             viewBox="0 0 1200 120"
             preserveAspectRatio="none"
             aria-hidden="true"
-            className="animate-wave-reverse absolute bottom-0 left-0 w-[200%] h-[88%] text-[#0A162B]"
+            className="absolute bottom-0 left-0 w-full h-[88%] text-[#0A162B]"
           >
             <path
               d="M0,62 C150,14 150,110 300,62 C450,14 450,110 600,62 C750,14 750,110 900,62 C1050,14 1050,110 1200,62 L1200,120 L0,120 Z"
