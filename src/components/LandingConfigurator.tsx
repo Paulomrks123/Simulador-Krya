@@ -32,11 +32,11 @@ export default function LandingConfigurator({
 
       <div className="intro-shell">
         <div className="intro-main">
-          <h1 className="intro-card-title">
+          <h1 className="intro-card-title intro-hero-title-motion">
             <span className="intro-card-title-opening">Veja sua loja</span>{" "}
             <span className="intro-card-title-color">pronto</span>
           </h1>
-          <section className="intro-config" aria-label="Dados da loja">
+          <section className="intro-config intro-config-motion" aria-label="Dados da loja">
             <div className="intro-config-shine" aria-hidden="true" />
             <div className="intro-config-kicker">
               <span>COMECE POR AQUI</span>
