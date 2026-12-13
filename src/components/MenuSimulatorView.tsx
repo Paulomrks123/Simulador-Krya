@@ -627,8 +627,9 @@ export default function MenuSimulatorView({
         button.dataset.spotlightActive = "true";
       }}
       onPointerLeave={(event) => {
-        const button = (event.target as HTMLElement).closest("button");
-        if (button) delete button.dataset.spotlightActive;
+        event.currentTarget.querySelectorAll<HTMLButtonElement>('button[data-spotlight-active="true"]').forEach((button) => {
+          delete button.dataset.spotlightActive;
+        });
       }}
       onPointerDown={(event) => {
         const button = (event.target as HTMLElement).closest("button");
