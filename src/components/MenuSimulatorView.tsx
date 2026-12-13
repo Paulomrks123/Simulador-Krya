@@ -636,7 +636,7 @@ export default function MenuSimulatorView({
             <div
               role="group"
               aria-label="Estilos de layout"
-              className="inline-flex flex-nowrap items-center p-0.5 sm:p-1 rounded-lg gap-0 sm:gap-1 bg-[#050D1E] border border-blue-300/25 shrink-0"
+              className="inline-flex flex-nowrap items-center p-0.5 sm:p-1 rounded-lg gap-0 sm:gap-1 bg-[#062B16] border border-emerald-400/35 shrink-0"
             >
               <span className="px-1 sm:px-2 text-[9px] sm:text-xs font-semibold uppercase tracking-wide text-blue-200">
                 Modelos
@@ -653,8 +653,8 @@ export default function MenuSimulatorView({
                     title={`${item.number}. ${item.label}`}
                     className={`w-7 h-7 sm:w-9 sm:h-9 rounded-md sm:rounded-lg text-[11px] sm:text-sm tabular-nums transition-all cursor-pointer flex items-center justify-center ${
                       isActive
-                        ? "bg-white text-[#08152E] font-bold shadow-xs"
-                        : "text-blue-200 hover:text-white hover:bg-white/10 font-medium"
+                        ? "bg-[#25D366] text-[#062B16] font-bold shadow-xs ring-1 ring-emerald-200/70"
+                        : "text-emerald-200 hover:text-white hover:bg-emerald-500/20 font-medium"
                     }`}
                   >
                     {item.number}
