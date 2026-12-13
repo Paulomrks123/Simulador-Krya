@@ -8,19 +8,8 @@ interface BuilderModalProps {
   selectedNiche: StoreNiche;
   storeName: string;
   initialName?: string;
-  initialPhone?: string;
-  onContactChange?: (name: string, phone: string) => void;
+  onContactChange?: (name: string) => void;
   onClose: () => void;
-}
-
-function formatPhoneBR(raw: string): string {
-  const digits = raw.replace(/\D/g, "").slice(0, 11);
-  if (digits.length <= 2) return digits;
-  if (digits.length <= 6) return `(${digits.slice(0, 2)}) ${digits.slice(2)}`;
-  if (digits.length <= 10) {
-    return `(${digits.slice(0, 2)}) ${digits.slice(2, 6)}-${digits.slice(6)}`;
-  }
-  return `(${digits.slice(0, 2)}) ${digits.slice(2, 7)}-${digits.slice(7)}`;
 }
 
 export default function BuilderModal({
@@ -29,26 +18,22 @@ export default function BuilderModal({
   selectedNiche,
   storeName,
   initialName = "",
-  initialPhone = "",
   onContactChange,
   onClose,
 }: BuilderModalProps) {
   const [personName, setPersonName] = useState(initialName);
-  const [personPhone, setPersonPhone] = useState(initialPhone);
   const [error, setError] = useState("");
   const [sentNotice, setSentNotice] = useState(false);
 
   const nameInputRef = useRef<HTMLInputElement>(null);
-  const phoneInputRef = useRef<HTMLInputElement>(null);
 
   useEffect(() => {
     if (isOpen) {
       if (initialName) setPersonName(initialName);
-      if (initialPhone) setPersonPhone(initialPhone);
       setError("");
       setSentNotice(false);
     }
-  }, [isOpen, initialName, initialPhone]);
+  }, [isOpen, initialName]);
 
   useEffect(() => {
     if (!isOpen) return;
@@ -66,23 +51,21 @@ export default function BuilderModal({
     subtitle: "Clássico acolhedor",
   };
 
-  const isWhatsAppReady =
-    personName.trim().length >= 2 && personPhone.replace(/\D/g, "").length >= 8;
+  const isWhatsAppReady = personName.trim().length >= 2;
 
   const whatsappHref = useMemo(() => {
     const lines = [
-      "Escolhi esse catálogo, crie para mim.",
+      `O Layout escolhido: ${activeLayoutSpec.number}. ${activeLayoutSpec.label}`,
       "",
-      `Layout escolhido: ${activeLayoutSpec.number}. ${activeLayoutSpec.label}`,
       `Nicho: ${selectedNiche}`,
-    ];
-    if (storeName.trim()) {
-      lines.push(`Loja: ${storeName.trim()}`);
-    }
-    lines.push(`Nome: ${personName.trim()}`);
-    lines.push(`Telefone: ${personPhone.trim()}`);
+      `Loja: ${storeName.trim()}`,
+      "",
+      `Nome: ${personName.trim()}`,
+      "",
+      "Gostei desse catálogo",
+      "vamos personalizar para ficar a cara da minha empresa",
     return `https://wa.me/5561993086986?text=${encodeURIComponent(lines.join("\n"))}`;
-  }, [activeLayoutSpec, selectedNiche, storeName, personName, personPhone]);
+  }, [activeLayoutSpec, selectedNiche, storeName, personName]);
 
   if (!isOpen) return null;
 
@@ -91,10 +74,6 @@ export default function BuilderModal({
       setError("Informe seu nome.");
       nameInputRef.current?.focus();
       return;
-    }
-    if (personPhone.replace(/\D/g, "").length < 8) {
-      setError("Informe seu telefone com DDD.");
-      phoneInputRef.current?.focus();
     }
   };
 
@@ -120,7 +99,7 @@ export default function BuilderModal({
               Construa sua loja
             </h2>
             <p className="mt-1 text-[13.5px] text-[#A29F97]">
-              Preencha seu nome e telefone para enviar no WhatsApp.
+              Informe seu nome para enviar sua solicitação pelo WhatsApp.
             </p>
           </div>
           <button
@@ -151,36 +130,12 @@ export default function BuilderModal({
               onChange={(e) => {
                 const next = e.target.value;
                 setPersonName(next);
-                onContactChange?.(next, personPhone);
+                onContactChange?.(next);
                 if (error) setError("");
                 if (sentNotice) setSentNotice(false);
               }}
               placeholder="Seu nome completo"
               className="w-full h-[50px] px-4 rounded-[14px] bg-[#0B0B09] border border-[#C6B386]/20 text-[15px] text-[#F4F2ED] placeholder:text-[#8E8C84] focus:outline-none focus:border-[#DFC286]/65 focus:ring-2 focus:ring-[#DFC286]/15"
-            />
-          </div>
-
-          <div>
-            <label
-              htmlFor="modal-person-phone"
-              className="block text-[13.5px] font-semibold text-[#F4F2ED] mb-1.5"
-            >
-              Telefone
-            </label>
-            <input
-              ref={phoneInputRef}
-              id="modal-person-phone"
-              type="tel"
-              value={personPhone}
-              onChange={(e) => {
-                const next = formatPhoneBR(e.target.value);
-                setPersonPhone(next);
-                onContactChange?.(personName, next);
-                if (error) setError("");
-                if (sentNotice) setSentNotice(false);
-              }}
-              placeholder="(61) 99999-9999"
-              className="w-full h-[50px] px-4 rounded-[14px] bg-[#0B0B09] border border-[#C6B386]/20 text-[15px] text-[#F4F2ED] placeholder:text-[#8E8C84] tabular-nums focus:outline-none focus:border-[#DFC286]/65 focus:ring-2 focus:ring-[#DFC286]/15"
             />
           </div>
 
