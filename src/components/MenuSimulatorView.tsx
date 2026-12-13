@@ -638,6 +638,9 @@ export default function MenuSimulatorView({
               aria-label="Estilos de layout"
               className="inline-flex flex-nowrap items-center p-0.5 sm:p-1 rounded-lg gap-0 sm:gap-1 bg-[#050D1E] border border-blue-300/25 shrink-0"
             >
+              <span className="px-1 sm:px-2 text-[9px] sm:text-xs font-semibold uppercase tracking-wide text-blue-200">
+                Modelos
+              </span>
               {LAYOUT_THEMES.map((item) => {
                 const isActive = layoutTheme === item.id;
                 return (
