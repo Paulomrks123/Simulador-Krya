@@ -784,11 +784,6 @@ export default function MenuSimulatorView({
             {/* Bottom-left hero text */}
             <div className="relative z-10 w-full max-w-7xl mx-auto px-4 sm:px-6 py-8 sm:py-16">
               <div className="max-w-2xl text-white">
-                <div className="flex flex-wrap items-center gap-2 text-xs sm:text-sm text-stone-200/90 font-medium">
-                  <span>{config.niche}</span>
-                  <span aria-hidden="true">·</span>
-                  <span>Modo Demonstração</span>
-                </div>
                 <h1
                   className="mt-2 sm:mt-3 text-3xl sm:text-5xl lg:text-6xl font-semibold tracking-tight leading-[1.08]"
                   style={{ fontFamily: "var(--font-display)" }}
