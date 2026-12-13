@@ -616,7 +616,32 @@ export default function MenuSimulatorView({
 
   return (
     <div
-      className={`min-h-screen flex flex-col overflow-x-clip transition-colors duration-200 ${t.pageBg} ${t.pageText}`}
+      className={`menu-spotlight-scope min-h-screen flex flex-col overflow-x-clip transition-colors duration-200 ${t.pageBg} ${t.pageText}`}
+      onPointerMove={(event) => {
+        if (event.pointerType === "touch") return;
+        const button = (event.target as HTMLElement).closest("button");
+        if (!button || !event.currentTarget.contains(button) || button.disabled) return;
+        const rect = button.getBoundingClientRect();
+        button.style.setProperty("--spotlight-x", `${event.clientX - rect.left}px`);
+        button.style.setProperty("--spotlight-y", `${event.clientY - rect.top}px`);
+        button.dataset.spotlightActive = "true";
+      }}
+      onPointerLeave={(event) => {
+        const button = (event.target as HTMLElement).closest("button");
+        if (button) delete button.dataset.spotlightActive;
+      }}
+      onPointerDown={(event) => {
+        const button = (event.target as HTMLElement).closest("button");
+        if (!button || !event.currentTarget.contains(button) || button.disabled) return;
+        const rect = button.getBoundingClientRect();
+        button.style.setProperty("--spotlight-x", `${event.clientX - rect.left}px`);
+        button.style.setProperty("--spotlight-y", `${event.clientY - rect.top}px`);
+        button.dataset.spotlightActive = "true";
+      }}
+      onPointerUp={(event) => {
+        const button = (event.target as HTMLElement).closest("button");
+        if (button) delete button.dataset.spotlightActive;
+      }}
     >
       {/* Sticky Top Navigation Bar (Dark Navy Blue above Hero) */}
       <header className="sticky top-0 z-40 border-b border-blue-400/25 bg-[#08152E] text-white">
