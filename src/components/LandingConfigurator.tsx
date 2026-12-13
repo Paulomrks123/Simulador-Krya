@@ -37,7 +37,7 @@ export default function LandingConfigurator({
             <span className="intro-card-title-color">pronto</span>
           </h1>
           <p className="intro-subtitle-motion mx-auto mt-3 max-w-2xl text-center text-lg font-semibold leading-snug text-orange-400 sm:text-xl md:text-2xl">
-            Chega de pagar mensalidade, tenha seu próprio aplicativo.
+            Coloque seu nome e deixe o resto por nossa conta.
           </p>
           <style>{`
             @keyframes introSubtitleEntrance {
