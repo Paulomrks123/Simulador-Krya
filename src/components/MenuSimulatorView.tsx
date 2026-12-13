@@ -1156,32 +1156,32 @@ export default function MenuSimulatorView({
           </svg>
         </div>
 
-        <div className="bg-linear-to-b from-[#0A162B] to-[#070E1C] text-white px-4 sm:px-6 pt-3 pb-10">
-          <div className="max-w-md mx-auto text-center">
-            <p className="text-xs font-medium text-blue-200/80">
+        <div className="bg-linear-to-b from-[#0A162B] to-[#070E1C] text-white px-4 sm:px-6 pt-5 sm:pt-7 pb-10">
+          <div className="max-w-2xl mx-auto text-center">
+            <p className="text-sm sm:text-base font-semibold tracking-wide text-blue-200/90">
               Layout selecionado: {activeLayoutSpec.number}. {activeLayoutSpec.label}
             </p>
             <h2
-              className="mt-1.5 text-2xl sm:text-3xl font-semibold tracking-tight text-white"
+              className="mt-2 text-3xl sm:text-4xl font-bold tracking-tight text-white"
               style={{ fontFamily: "var(--font-display)" }}
             >
               Gostou desse catálogo?
             </h2>
-            <p className="mt-2 text-base sm:text-lg font-semibold leading-snug text-orange-400">
-              Gostou do modelo? 😃 Faço o seu catálogo digital exclusivo por R$ 450,00, sem mensalidades ou custos extras! 🚀
+            <p className="mx-auto mt-3 max-w-xl text-lg sm:text-xl font-semibold leading-relaxed text-orange-400">
+              😃 Tenha um catálogo digital exclusivo, feito para valorizar sua marca, por apenas R$ 450,00.
+            </p>
+            <p className="mt-1 text-base sm:text-lg font-medium leading-relaxed text-white/85">
+              Sem mensalidades e sem custos extras. Seu negócio merece uma vitrine só dele! 🚀
             </p>
 
-            <div className="mt-6">
+            <div className="mt-6 flex justify-center">
               <button
                 type="button"
                 onClick={onOpenEditor}
-                className="cta-blue w-full min-h-[56px] px-6 py-3 rounded-[16px] border border-[#60A5FA]/30 text-white font-semibold text-[15.5px] flex items-center justify-between gap-3 cursor-pointer transition-all duration-150 active:scale-[0.985]"
+                className="inline-flex min-h-[58px] w-full max-w-sm items-center justify-center gap-3 rounded-full border border-[#25D366]/40 bg-[#25D366] px-8 py-4 text-base sm:text-lg font-bold text-[#062B16] shadow-lg shadow-[#25D366]/20 transition-all duration-200 hover:bg-[#20BD5A] hover:shadow-xl active:scale-[0.98] cursor-pointer"
               >
-                <MessageCircle aria-hidden="true" className="w-5 h-5 shrink-0 opacity-90" />
-                <span className="text-center leading-snug whitespace-nowrap">
-                  Catálogo escolhido
-                </span>
-                <ArrowRight aria-hidden="true" className="w-5 h-5 shrink-0 stroke-[2.2]" />
+                <MessageCircle aria-hidden="true" className="h-5 w-5 shrink-0" />
+                <span>Quero meu catálogo</span>
               </button>
             </div>
           </div>
