@@ -1230,7 +1230,7 @@ body,
 
 /* CTA de WhatsApp no botão inferior da landing. */
 .intro-page-compact .intro-whatsapp-secondary {
-  display: inline-flex;
+  display: flex;
   width: fit-content;
   min-width: 0;
   min-height: 40px;
@@ -1246,6 +1246,7 @@ body,
   box-shadow: inset 0 1px 0 rgba(255,255,255,.35), 0 5px 14px rgba(37,211,102,.2);
   text-decoration: none;
   font-size: 12px;
+  cursor: pointer;
 }
 .intro-page-compact .intro-whatsapp-secondary:hover {
   border-color: #75f5a6;
