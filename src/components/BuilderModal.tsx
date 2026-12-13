@@ -99,8 +99,8 @@ export default function BuilderModal({
             >
               Construa sua loja
             </h2>
-            <p className="mt-1 text-[13.5px] text-[#A29F97]">
-              Informe seu nome para enviar sua solicitação pelo WhatsApp.
+            <p className="mt-2 text-lg sm:text-xl font-extrabold leading-tight tracking-wide text-orange-400">
+              Quero personalizar meu cardápio
             </p>
           </div>
           <button
