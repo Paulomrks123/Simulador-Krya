@@ -55,15 +55,15 @@ export default function BuilderModal({
 
   const whatsappHref = useMemo(() => {
     const lines = [
-      `O Layout escolhido: ${activeLayoutSpec.number}. ${activeLayoutSpec.label}`,
+      `Ola eu gostei do Layout : ${activeLayoutSpec.number}. ${activeLayoutSpec.label}`,
       "",
-      `Nicho: ${selectedNiche}`,
+      `Meu Nicho: ${selectedNiche}`,
       `Loja: ${storeName.trim()}`,
       "",
-      `Nome: ${personName.trim()}`,
-      "",
-      "Gostei desse catálogo",
       "vamos personalizar para ficar a cara da minha empresa",
+      "Fico aguardando resposta",
+      "",
+      `Nome: ${personName.trim()}`,
     ];
     return `https://wa.me/5561993086986?text=${encodeURIComponent(lines.join("\n"))}`;
   }, [activeLayoutSpec, selectedNiche, storeName, personName]);
