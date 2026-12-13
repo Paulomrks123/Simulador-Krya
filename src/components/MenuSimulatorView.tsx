@@ -1164,6 +1164,9 @@ export default function MenuSimulatorView({
             >
               Gostou desse catálogo?
             </h2>
+            <p className="mt-2 text-base sm:text-lg font-semibold leading-snug text-orange-400">
+              Faça um orçamento sem compromisso
+            </p>
 
             <div className="mt-6">
               <button
