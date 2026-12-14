@@ -1342,7 +1342,7 @@ export default function MenuSimulatorView({
           aria-label="Sacola de pedidos"
         >
           <aside
-            className={`w-full max-w-md h-full border-l flex flex-col shadow-2xl ${t.modalBg}`}
+            className={`w-full max-w-md h-[100dvh] max-h-[100dvh] min-h-0 border-l flex flex-col shadow-2xl ${t.modalBg}`}
             onClick={(e) => e.stopPropagation()}
           >
             <div className={`px-6 py-5 border-b flex items-center justify-between ${t.divider}`}>
@@ -1362,7 +1362,7 @@ export default function MenuSimulatorView({
               </button>
             </div>
 
-            <div className="flex-1 overflow-y-auto px-6 py-5 space-y-4">
+            <div className="flex-1 min-h-0 overflow-y-auto overscroll-contain px-6 py-5 space-y-4">
               {cart.length === 0 ? (
                 <div className="py-12 text-center space-y-2">
                   <ShoppingBag aria-hidden="true" className="w-10 h-10 mx-auto opacity-40" />
@@ -1477,7 +1477,7 @@ export default function MenuSimulatorView({
             </div>
 
             {cart.length > 0 && (
-              <div className={`p-6 border-t space-y-3 ${t.divider}`}>
+              <div className={`shrink-0 px-6 pt-4 pb-[calc(1rem+env(safe-area-inset-bottom))] border-t space-y-3 ${t.divider}`}>
                 <div className="space-y-1.5 text-sm">
                   <div className={`flex justify-between ${t.mutedText}`}>
                     <span>Subtotal</span>
