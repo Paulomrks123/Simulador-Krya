@@ -1477,7 +1477,7 @@ export default function MenuSimulatorView({
             </div>
 
             {cart.length > 0 && (
-              <div className={`shrink-0 px-6 pt-4 pb-[calc(1rem+env(safe-area-inset-bottom))] border-t space-y-3 ${t.divider}`}>
+              <div className={`shrink-0 px-6 pt-4 pb-[calc(2.5rem+env(safe-area-inset-bottom))] border-t space-y-3 ${t.divider}`}>
                 <div className="space-y-1.5 text-sm">
                   <div className={`flex justify-between ${t.mutedText}`}>
                     <span>Subtotal</span>
