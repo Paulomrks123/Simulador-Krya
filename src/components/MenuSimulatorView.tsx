@@ -560,7 +560,7 @@ export default function MenuSimulatorView({
           )}
         </button>
 
-        <div className="flex-1 flex flex-col p-3 sm:p-4">
+        <div className="flex-1 flex flex-col p-2 min-[360px]:p-3 sm:p-4">
           <div
             className={`flex items-center gap-1 text-[10px] sm:text-xs truncate ${t.sectionSubtext}`}
           >
@@ -572,26 +572,26 @@ export default function MenuSimulatorView({
           <button
             type="button"
             onClick={() => openItemSheet(item)}
-            className={`mt-1 text-left text-[13.5px] sm:text-base font-semibold leading-snug line-clamp-2 hover:underline underline-offset-2 cursor-pointer ${t.headingText}`}
+            className={`mt-1 text-left text-xs min-[360px]:text-[13.5px] sm:text-base font-semibold leading-snug line-clamp-2 hover:underline underline-offset-2 cursor-pointer ${t.headingText}`}
             style={{ fontFamily: "var(--font-display)" }}
           >
             {item.name}
           </button>
 
           <p
-            className={`mt-1 text-[11.5px] sm:text-sm line-clamp-2 leading-relaxed flex-1 ${t.mutedText}`}
+            className={`mt-1 text-[11px] min-[360px]:text-[11.5px] sm:text-sm line-clamp-2 leading-relaxed flex-1 ${t.mutedText}`}
           >
             {item.description}
           </p>
 
-          <div className={`mt-3 pt-2.5 border-t flex items-end justify-between gap-2 ${t.divider}`}>
+          <div className={`mt-2.5 min-[360px]:mt-3 pt-2 min-[360px]:pt-2.5 border-t flex items-end justify-between gap-1.5 min-[360px]:gap-2 ${t.divider}`}>
             <div className="min-w-0">
               {hasPromo && (
                 <div className={`text-[10px] sm:text-xs tabular-nums line-through ${t.strikeText}`}>
                   {formatBRL(item.price)}
                 </div>
               )}
-              <div className={`text-sm sm:text-base font-semibold tabular-nums ${t.priceText}`}>
+              <div className={`text-xs min-[360px]:text-sm sm:text-base font-semibold tabular-nums whitespace-nowrap ${t.priceText}`}>
                 {formatBRL(effectivePrice)}
               </div>
             </div>
@@ -601,9 +601,9 @@ export default function MenuSimulatorView({
               disabled={!item.available}
               onClick={() => (hasAddons ? openItemSheet(item) : quickAdd(item))}
               aria-label={`Adicionar ${item.name}`}
-              className={`inline-flex items-center justify-center gap-1 rounded-xl w-10 h-10 sm:w-auto sm:h-auto sm:px-3 sm:py-2 text-xs font-medium transition-opacity shrink-0 cursor-pointer disabled:opacity-40 ${t.primaryBtnStyle}`}
+              className={`inline-flex items-center justify-center gap-1 rounded-lg min-[360px]:rounded-xl w-8 h-8 min-[360px]:w-10 min-[360px]:h-10 sm:w-auto sm:h-auto sm:px-3 sm:py-2 text-xs font-medium transition-opacity shrink-0 cursor-pointer disabled:opacity-40 ${t.primaryBtnStyle}`}
             >
-              <Plus aria-hidden="true" className="w-4 h-4 sm:w-3.5 sm:h-3.5" />
+              <Plus aria-hidden="true" className="w-3.5 h-3.5 min-[360px]:w-4 min-[360px]:h-4 sm:w-3.5 sm:h-3.5" />
               <span className="hidden sm:inline whitespace-nowrap">
                 {hasAddons ? "Escolher" : "Adicionar"}
               </span>
@@ -840,7 +840,7 @@ export default function MenuSimulatorView({
               className={
                 isMinimal
                   ? "grid grid-cols-1 md:grid-cols-2 gap-3 sm:gap-4"
-                  : "grid grid-cols-1 min-[420px]:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3 sm:gap-5"
+                  : "grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-2.5 min-[360px]:gap-3 sm:gap-5"
               }
             >
               {featuredItems.map((item) => renderProductCard(item))}
@@ -992,7 +992,7 @@ export default function MenuSimulatorView({
               className={
                 isMinimal
                   ? "grid grid-cols-1 md:grid-cols-2 gap-3 sm:gap-4"
-                  : "grid grid-cols-1 min-[420px]:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3 sm:gap-5"
+                  : "grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-2.5 min-[360px]:gap-3 sm:gap-5"
               }
             >
               {filteredItems.map((item) => renderProductCard(item))}
